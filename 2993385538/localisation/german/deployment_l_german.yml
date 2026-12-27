@@ -170,3 +170,8 @@ DEPLOYMENT_RAIDS_DESC:0	"§YRaids§!\n§TSetzen Sie eine Priorität für die Aus
 DEPLOYMENT_RAIDS_EMPTY:0	"§GKeine aktuellen Anfragen für Raubzüge§!"
 HAS_EXILE_TRANSFER_WITH_TEMPLATE:0	"§RKann diese Vorlage nicht löschen, weil $AMOUNT|H$ Divisionen, die ins Exil fliehen, sie verwenden.§!"
 DEPLOYMENT_VIEW_SPECIAL_FORCES_DETAILS:0	"$USED$/$CAP$"
+DEPLOYMENT_TEMPLATE_ITEM_EDIT_HQ:	"§GZum Bearbeiten der Armee-Hauptquartier-Vorlage hier klicken§!"
+ONLY_ONE_HQ_TEMPLATE_LEFT:	"§RDu kannst deine letzte Armee-Hauptquartier-Vorlage nicht löschen.§!"
+group_hq_title:0	"Hauptquartier"
+DEPLOYMENT_CANNOT_TRAIN_HQ:	"§RArmee-Hauptquartier-Vorlagen können nicht ausgebildet werden§!, sondern nur von einer Armee mit einem §Yzugewiesenen Kommandanten eingesetzt werden. §!"
+SPECIAL_FORCES_CAP_DESC:1	"Sie setzen derzeit $USED|Y$ ein und bilden $IN_TRAINING|Y$ unserer $CAP|Y$ zulässigen Spezialkräftekapazität aus."

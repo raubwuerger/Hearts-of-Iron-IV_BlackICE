@@ -461,3 +461,4 @@ AIR_REINFORCE_OBSOLETE_MIXED:	"Die meisten Geschwader: $AIR_REINFORCE_OBSOLETE_O
 AIR_REINFORCE_ANY_MIXED:	"Die meisten Geschwader: $AIR_REINFORCE_ANY_SHORT$"
 AIR_REINFORCE_ONLY_NEW_MIXED:	"Die meisten Geschwader: $AIR_REINFORCE_ONLY_NEW_SHORT$"
 AIR_REINFORCE_ONLY_SAME_MIXED:	"Die meisten Geschwader: $AIR_REINFORCE_ONLY_SAME_SHORT$"
+AIR_STRATEGIC_PRIORITIES_ITEM:	"Wählen Sie Gebäude aus, bei denen die Wahrscheinlichkeit, dass sie bei Bombenangriffen ins Visier genommen werden, um §G50 %§! erhöht wird."

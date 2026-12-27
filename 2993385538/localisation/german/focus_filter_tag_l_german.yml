@@ -45,3 +45,6 @@ FOCUS_BUILDING_STATE_NEEDED:0	"Acquiring a §Ystate§! will have this focus add 
 FOCUS_BUILDING_COASTAL_NEEDED:0	"Wenn Sie einen §Ycoastal§! Staat erwerben, wird dieser Fokus hinzugefügt §Y[?add] [?building.GetTokenLocalizedKey]§!"
 FOCUS_FILTER_POLITICS:	"Politisch"
 FOCUS_FILTER_ANGER:	"Verärgerung der Verbündeten"
+FOCUS_FILTER_AIR_XP:0	"Luftwaffenerfahrung"
+FOCUS_FILTER_ARMY_XP:0	"Armeeerfahrung"
+FOCUS_FILTER_NAVY_XP:0	"Marineerfahrung"

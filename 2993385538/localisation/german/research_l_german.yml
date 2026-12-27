@@ -4832,3 +4832,7 @@ sp_multi_product_supply_ships_desc:	"Mit dem Einsatz der neu gebauten Versorgung
 sp_standard_tenshioned_replenishment_alongside_method:	"Standardisierte Methode zur Spannungsversorgung am Kai"
 sp_standard_tenshioned_replenishment_alongside_method_desc:	"Die standardisierte Methode zur Spannungsversorgung am Kai (STREAM) ist eine Weiterentwicklung zur Sicherstellung einer stetigen Nachschubversorgung unserer Langstrecken-Marineoperationen"
 UNLOCK_RESEARCH_OF:	"Schaltet die Forschung zu §Y$TECH$§!"
+armor_folder:0	"Panzer"
+air_techs_folder_army:	"Armeeflugzeuge"
+air_techs_folder_navy:	"Marineflugzeuge"
+hq_upgrade_tt:	"\n\n§YDiese Eigenschaft kann über die Kommandodoktrinen in den Landdoktrinen verbessert werden.§!"

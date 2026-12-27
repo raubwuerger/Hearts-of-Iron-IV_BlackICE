@@ -9,6 +9,9 @@
    MAPMODE_NAVY_STRENGTH_MAPMODE_NAME:0 "Navy Strength"
    MAPMODE_NAVY_STRENGTH_MAPMODE_DESCRIPTION:0 "Shows the Absolute Navy Strength of all countries"
    
+   MAPMODE_VICTORY_POINTS_MAPMODE:0 "Victory Points Mapmode"  
+   MAPMODE_VICTORY_POINTS_MAPMODE_NAME:0 "Victory Points"  
+   MAPMODE_VICTORY_POINTS_MAPMODE_DESCRIPTION:0 "Shows the Victory Point Level in every state"
    MAPMODE_AIRBASE_MAPMODE:0 "Airbase Level Mapmode"  
    MAPMODE_AIRBASE_MAPMODE_NAME:0 "Airbases"  
    MAPMODE_AIRBASE_MAPMODE_DESCRIPTION:0 "Shows the Airbase Level in every state"
@@ -26,6 +29,8 @@
    navy_strength_mapmode_tooltip:0 "[FROM.CONTROLLER.navy_strength_mapmode_tt]"
    navy_strength_mapmode_tooltip_delayed:0 ""
    
+   victory_points_mapmode_tooltip:0 "£victory_points  Victory Points in State: [?FROM.vp_value|Y0]"
+   victory_points_mapmode_tooltip_delayed:0 ""
    airbase_mapmode_tooltip:0 "[FROM.airbase_mapmode_tt]"
    airbase_mapmode_tooltip_delayed:0 ""
    anti_air_mapmode_tooltip:0 "[FROM.anti_air_mapmode_tt]"

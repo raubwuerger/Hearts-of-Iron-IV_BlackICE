@@ -1103,7 +1103,14 @@
  
  
  generic.20.t:0 "[From.GetName] gained experience"
- generic.20.d:0 "[From.GetRank] [From.GetName] has gained enough experience recently. The following stats have been increased:"
+ generic.20.d:0 "[From.GetName] has recently gained enough experience. The following stats have been increased:"
+ 
+ attack_skill_level_tt:0 "£trait_attack Attack Skill: [?FROM.attack_level|=+0]"
+ defense_skill_level_tt:0 "£trait_defense Defense Skill: [?FROM.defense_level|=+0]"
+ planning_skill_level_tt:0 "£trait_planning Planning Skill: [?FROM.planning_level|=+0]"
+ logistics_skill_level_tt:0 "£trait_logistics Logistics Skill: [?FROM.logistics_level|=+0]"
+ maneuver_skill_level_tt:0 "£trait_maneuvering Maneuver Skill: [?FROM.maneuvering_level|=+0]"
+ coordination_skill_level_tt:0 "£trait_coordination Coordination Skill: [?FROM.coordination_level|=+0]"
  
  attack_skill_level_up_tt:0 "£trait_attack Attack Skill: [?FROM.attack_skill_gained|=+0]"
  defense_skill_level_up_tt:0 "£trait_defense Defense Skill: [?FROM.defense_skill_gained|=+0]"
@@ -1125,17 +1132,6 @@
  maneuver_skill_display_tt:0 "£trait_maneuvering Maneuver Skill: [?maneuvering_level|+0]"
  coordination_skill_display_tt:0 "£trait_coordination Coordination Skill: [?coordination_level|+0]"
  
- generic.21.t:0 "[Unit_leader.GetName]"
- generic.21.d:0 "One of our [Unit_leader.GetRank]s, [Unit_leader.GetName], has suffered several defeats at the hand of our enemies. His soldiers don't trust him as much as they used to anymore. If [Unit_leader.GetName] doesn't improve [Unit_leader.GetHerHis] battle strategies he can't lead his men effectively."
- generic.22.t:0 "[Unit_leader.GetName]"
- generic.22.d:0 "[Unit_leader.GetName], an experienced [Unit_leader.GetRank]s, who has fought many battles , hasn't seen action since months. Warfare and combat tactics are changing constantly, and it will take some time to come to get back to old strength again."
- generic.23.t:0 "[From.GetName] leveling up"
- generic.23.d:0 "[From.GetRank] [From.GetName] has gained enough experience in the recent battles. He gains a skill increase of 1 to [From.GetUnitLeaderLvlUp]."
- generic.24.t:0 "[Unit_leader.GetName]"
- generic.24.d:0 "[Unit_leader.GetRank] [Unit_leader.GetName] has repeatedly shown his competence and skills in battle, so much that word of his victories spread to our population."
- generic.25.t:0 "[Unit_leader.GetName]"
- generic.25.d:0 "While advancing into enemy territory [Unit_leader.GetRank] [Unit_leader.GetName] divisions have encountered an enemy fort."
-
  japan_border_conflict.1.t:0 "Japanese Provocation at our border"
  japan_border_conflict.1.desc:0 "As part of maintaining the demarkation line on the border between us and [JAP.GetNameDef], a work party was sent out to check the demarcation markers near Lake Khasan. When approaching the border, the work party was taken under fire by a local Japanese outpost. \n\n We have lodged a formal diplomatic protest, but the Japanese ambassador maintains that the work party was sent to move the markers to allow us to claim more territory.\n\nThe Japanese have assured us that they will respect the border but will not allow any \"tampering\" with the current demarcation and will respond with force should we attempt to do so.\n\n This effectively means that we can no longer move freely about our territory in the area."
  japan_border_conflict.1.a:0 "Unacceptable."

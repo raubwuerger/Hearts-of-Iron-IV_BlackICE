@@ -332,6 +332,12 @@
  sp_land_fuel_cans_desc: "$fuel_cans_desc$"
  sp_land_fuel_cans_early_tt:0 "Reduces the technology requirements for the §Y$fuel_cans$§! special project significantly."
  
+ #Standardized Truck design
+ sp_land_standardized_mass_production_truck: "Standardized Truck Design"
+ sp_land_standardized_mass_production_truck_desc: "A shared, standardized base design and spare parts allowing massive industrial scaleability, straightforward maintenance and uncomplicated deployment."
+ standardized_truck_design: "$sp_land_standardized_mass_production_truck$"
+ standardized_truck_design_desc: "$sp_land_standardized_mass_production_truck_desc$"
+ 
  #Commando Teams
  sp_land_commando_team: "Commando Teams"
  sp_land_commando_team_desc: "A specialized, highly trained unit designed for rapid, aggressive, and often unconventional operations behind enemy lines."

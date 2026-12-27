@@ -61,3 +61,8 @@ ai_building_built_score_tooltip:0	"[?FROM.ai_built@air_base] GEBAUT | [?FROM.bui
 MAPMODE_AI_DEFENSE_MAPMODE:0	"KI-Verteidigung"
 MAPMODE_AI_DEFENSE_MAPMODE_NAME:0	"KI-Verteidigung"
 ai_defense_mapmode_tooltip:0	"mapmode modding ist echt garbonzo"
+MAPMODE_VICTORY_POINTS_MAPMODE:0	"Siegpunkt-Kartenmodus"
+MAPMODE_VICTORY_POINTS_MAPMODE_NAME:0	"Siegpunkte"
+MAPMODE_VICTORY_POINTS_MAPMODE_DESCRIPTION:0	"Zeigt die Siegpunktzahl in jedem Bundesstaat an"
+victory_points_mapmode_tooltip:0	"£victory_points  Siegpunkte im Bundesstaat: [?FROM.vp_value|Y0]"
+victory_points_mapmode_tooltip_delayed:0	""

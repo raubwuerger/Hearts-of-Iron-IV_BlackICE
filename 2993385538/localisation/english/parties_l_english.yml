@@ -7,22 +7,22 @@
  democratic_desc:0 "Democratic Regime"
  conservatism:0 "Conservative" #Conservatist
  conservative:0 "Conservative"
- conservatism_drift:0 "£boost_popularity_texticon Daily Conservative Support" #Drift towards Conservatism
+ conservatism_drift:0 "£conservatism  Daily Conservative Support" #Drift towards Conservatism
  conservatism_desc:0 "Conservative Democracy"
  conservatism_noun:0 "Conservative Democracy"
  liberal:0 "Liberal"
  liberalism_noun:0 "Liberal Democracy"
  liberalism:0 "Liberal" #Liberalist
- liberalism_drift:0 "£boost_popularity_texticon Daily Liberal Support" #Drift towards Liberalism
+ liberalism_drift:0 "£liberalism  Daily Liberal Support" #Drift towards Liberalism
  liberalism_desc:0 "Liberal Democracy"
  socialism:0 "Social Democracy" #Socialist
- socialism_drift:0 "£boost_popularity_texticon Daily Social-Democratic Support" #Drift towards Socialism #Daily Socialist Support
+ socialism_drift:0 "£socialism  Daily Social-Democratic Support" #Drift towards Socialism #Daily Socialist Support
  socialism_desc:0 "Social Democracy"
  socialism_noun:0 "Social Democracy"
  agrarianism:0 "Agrarianism"
  agrarianism_noun:0 "Agrarian Democracy"
  agrarianism_desc:0 "Agrarian Democracy"
- agrarianism_drift:0 "£boost_popularity_texticon Daily Agrarian support"
+ agrarianism_drift:0 "£agrarianism  Daily Agrarian support"
  agrarian:0 "Agrarian"
  fascism:0 "Fascist"
  fascism_noun:0 "Fascism"
@@ -33,7 +33,7 @@
  monarchism:0 "Monarchist"
  monarchism_noun:0 "Absolute Monarchy" #Monarchism
  monarchism_desc:0 "Absolute Monarchy"  #Monarchist Regime
- monarchism_drift:0 "£boost_popularity_texticon Daily Monarchist Support" 
+ monarchism_drift:0 "£monarchism  Daily Monarchist Support" 
  #subideologies
  classical_liberalism:0 "Classical Liberalism"
  classical_liberalism_desc:0 "Classical liberalism is a political ideology which advocates civil liberties and emphasizes economic freedoms found in free market capitalism."

@@ -870,6 +870,9 @@
  lar_operative_event.19.e: "[?From.attache_targets^4.GetName]"
  lar_operative_event.19.f: "[?From.attache_targets^5.GetName]"
  
+ lar_operative_event.20.t: "Operation concluded"
+ lar_operative_event.20.desc: "The operation '[?operation_type.GetTokenLocalizedKey]' has been concluded."
+ 
  operative_linguist_tt: "Chance to acquire foreign Nationality: §G+20%§!"
  
  lar_operative_event.100.t: "Fuel Silo Sabotaged!"

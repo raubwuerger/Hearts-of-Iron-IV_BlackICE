@@ -68,7 +68,8 @@
  ALLIED_ANGER_INCREASE_EXTRA_TT:0 "§RAllied Anger§! will increase by §R+[?anger|0]§! as well as an extra [?extra_anger|0=R] due to our §YRecent Land Acqusitions§! ([?recent_major_land_acquisition] Days ago)"
  ALLIED_ANGER_INCREASE:0 "§RAllied Anger§! will increase by §R+[?anger|0]§!"
 			
-
+ true: "£trigger_yes"
+ false: "£trigger_no"
  TRIGGER_NO:0 "£trigger_no"
  TRIGGER_YES:0 "£trigger_yes"
  TRIGGER_NO1:0 "£trigger_no"
@@ -170,7 +171,7 @@
  
  TOTAL_FAC_TT:0 "§YFactories§!\nCivilian Factories: [?num_of_civilian_factories|Y0]\n §LAvailable Factories for Projects: [?num_of_civilian_factories_available_for_projects]§!\nMilitary Factories: [?num_of_military_factories|Y0]\nNaval Dockyards: [?num_of_naval_factories|Y0]\n\nAir Assembly Plants: [?num_air_assembly|Y0]\nTank Assembly Plants: [?num_tank_assembly|Y0]\nEngine Assembly Plants: [?num_engine_assembly|Y0]\nArtillery Assembly Plants: [?num_artillery_assembly|Y0]"
  
- STORAGE_TOPBAR_TEXT:0 "§Y[?v.GetTokenLocalizedKey] Storage§!\n\nCurrent Stockpile: [?storage@var:v|Y0][GetStorageIcon] \n    - Daily Gain: [GetStorageInput] \n    - Daily Output: [?storage_output@var:v|0-] ([?global.resource_cost@var:v|Y0] per Storage)\n\nMax Storage Capacity: [?max_storage@var:v|Y0]\n    Capital: [?storage_base|Y0]\n    [?num_owned_civilian_factories|0] Civilian Factories: [GetStorageCivilian]\n    [?num_storage@var:v] Storage Buildings: [GetStorageBuildingMax]\n    Resource Production: §Y[GetStorageFromResource]§!\n\n[GetStorageEstimate]"
+ STORAGE_TOPBAR_TEXT:0 "§Y[?v.GetTokenLocalizedKey] Storage§!\n\nCurrent Stockpile: [?storage@var:v|Y0][GetStorageIcon] \n    - Daily Gain: [GetStorageInput] \n    - Daily Output: [?storage_output@var:v|0-] ([?global.storage_output_mult@var:v@var:v|Y0] per Storage)\n\nMax Storage Capacity: [?max_storage@var:v|Y0]\n    Capital: [?storage_base|Y0]\n    [?num_owned_civilian_factories|0] Civilian Factories: [GetStorageCivilian]\n    [?num_storage@var:v] Storage Buildings: [GetStorageBuildingMax]\n    Resource Production: §Y[GetStorageFromResource]§!\n\n[GetStorageEstimate]"
  STORAGE_TOPBAR_TOOLTIP_DELAYED:0 "[GetStorageSettingTT]"
   
  STORAGE_ESTIMATE_EMPTY_TEXT:0 "We estimate our Stockpiles to run out in [?m|R0] days"
@@ -228,6 +229,9 @@
  cp_atleast_10:0 "£command_power §H10§!"
  cp_atleast_10_blocked:0 "£command_power §R10§!"
  cp_atleast_10_tooltip:0 "\nIt costs 10£command_power to select this."
+ cp_atleast_20:0 "£command_power §H20§!"
+ cp_atleast_20_blocked:0 "£command_power §R20§!"
+ cp_atleast_20_tooltip:0 "\nIt costs 20£command_power to select this."
  cp_atleast_25:0 "£command_power §H25§!"
  cp_atleast_25_blocked:0 "£command_power §R25§!"
  cp_atleast_25_tooltip:0 "\nIt costs 25£command_power to select this."
@@ -273,6 +277,10 @@
  navy_xp_50_blocked:0 "£navy_experience_large §R50§!"
  navy_xp_50_tooltip:0 "It costs 50£navy_experience to select this"
  
+ tractor_cost_200:0 " §Y200§! £tractor"
+ tractor_cost_200_blocked:0 "§R200§! £tractor"
+ tractor_cost_200_tooltip:0 "It costs §Y200§! £tractor  to select this"
+ 
  tractor_cost_500:0 " §Y500§! £tractor"
  tractor_cost_500_blocked:0 "§R500§! £tractor"
  tractor_cost_500_tooltip:0 "It costs §Y500§! £tractor  to select this"
@@ -289,6 +297,14 @@
  tractor_cost_2500_blocked:0 "§R2500§! £tractor"
  tractor_cost_2500_tooltip:0 "It costs §Y2500§! £tractor  to select this"
  
+ tractor_cost_5000:0 " §Y5000§! £tractor"
+ tractor_cost_5000_blocked:0 "§R5000§! £tractor"
+ tractor_cost_5000_tooltip:0 "It costs §Y5000§! £tractor  to select this"
+ 
+ tractor_cost_6000:0 " §Y6000§! £tractor"
+ tractor_cost_6000_blocked:0 "§R6000§! £tractor"
+ tractor_cost_6000_tooltip:0 "It costs §Y6000§! £tractor  to select this"
+ 
  tractor_cost_farm_tractors:0 "§Y[?sov.farm_tractors]§! £tractor"
  tractor_cost_farm_tractors_blocked:0 "§R[?sov.farm_tractors]§! £tractor"
  tractor_cost_farm_tractors_tooltip:0 "It costs §Y[?sov.farm_tractors]§! £tractor  to select this"
@@ -296,6 +312,10 @@
  tractor_cost_resource_tractors:0 "§Y[?sov.resource_tractors]§! £tractor"
  tractor_cost_resource_tractors_blocked:0 "§R[?sov.resource_tractors]§! £tractor"
  tractor_cost_resource_tractors_tooltip:0 "It costs §Y[?sov.resource_tractors]§! £tractor  to select this"
+ 
+ civilian_factory_cost_2: "£cic_icon_texticon §Y2§!"
+ civilian_factory_cost_2_blocked: "£cic_icon_texticon §R2§!"
+ civilian_factory_cost_2_tooltip: "It costs £cic_icon_texticon §Y2§! to select this"
  
  cp_10_army_learns:0 "£command_power §H10§!  £army_experience_large §H[?ROOT.army_learns]§!"
  cp_10_army_learns_blocked:0 "£command_power §R10§!  £army_experience_large §R[?ROOT.army_learns]§!"
@@ -362,7 +382,7 @@
  population_TT:0 "§YPopulation§!\nTotal Population: §Y[Root.GetPopulationValue1]§!\nTotal Population in Cores:  §Y[Root.GetPopulationValue2]§!"
  country_population_TT:0 "§YCore Population§!"
  states_TT:0 "There are currently [?num_controlled_states|Y0] States under §Y[Root.GetAdjective]§! control.\n§Y[Root.GetNameWithFlag]:§! [Root.GetOwnedStates][Root.GetOwnedControlledStates][Root.GetOccupiedStates][Root.GetCoreStates]\n\n"
- core_states_TT:0 "\n\nOut of the total [?num_core_states|0Y] [Root.GetAdjective] cores :[Root.GetOwnedCoreStates][Root.GetControlledCoreStates]"
+ core_states_TT:0 "\n\nOut of the total [?num_core_states|0Y] [Root.GetAdjective] cores:[Root.GetOwnedCoreStates][Root.GetControlledCoreStates]"
  occupied_states_TT:0 "\n occupies [?num_occupied_states|0Y] States of a foreign country"
  owned_states_TT:0 "\n owns [?num_owned_states|0Y] States"
  owned_core_states:0 "\n we own [?num_owned_core_states|0Y] States"
@@ -415,45 +435,36 @@
 
  MEFO_DONE_TT:0 "£trigger_yes §YMEFO§!"
 
- SPECIAL_FORCES_TT:0 "§YSpecial Forces§!\nWe are currently fielding [?num_specialised|Y0] of our [?special_forces_cap|Y0] allowed special forces weight. [GetSpecialForcesLimitRatio]\nThe limit is [?special_forces_ratio|Y%] of our Army Strength ([?army_strength|Y0]), with a minimum of [?modifier@special_forces_min|Y0]\n[Root.GetSpecialForcesComp][!special_forces_background_click]"
- SPECIAL_FORCES_TT_TEXT_ONLY:0 "We are currently fielding [?num_specialised|Y0] of our [?special_forces_cap|Y0] allowed special forces weight. [GetSpecialForcesLimitRatio]\nThe limit is [?special_forces_ratio|Y%] of our Army Strength ([?army_strength|Y0]), with a minimum of [?modifier@special_forces_min|Y0]\n[Root.GetSpecialForcesComp][!special_forces_background_click]"
+ SPECIAL_FORCES_TT:0 "§YSpecial Forces§!\nWe are currently fielding [?num_specialised|Y0] of our [?special_forces_cap|Y0] allowed special forces weight. [GetSpecialForcesLimitRatio]\nThe limit is [?special_forces_ratio|Y%] of our Army Strength ([?army_strength|Y0]), with a minimum of [?special_forces_min|Y0]\n[Root.GetSpecialForcesComp][!special_forces_background_click]"
  SPECIAL_FORCES_RATIO_BAD: "§R([?ratio|%1])§!"
  SPECIAL_FORCES_RATIO_GOOD: "§Y([?ratio|%1])§!"
  
  SPECIAL_FORCES_COMP:0 "\nOur §YSpecial Forces§! consist of:\n" 
- SPECIAL_FORCES_MOUNTAINEER:0 "- [?num_battalions_with_type@mountaineers|Y0] Mountaineer Battalions (Weight: [?weight|R1])\n"
- SPECIAL_FORCES_SS_MOUNTAINEER:0 "- [?num_battalions_with_type@ss_mountaineers|Y0] SS Gebirgsjäger Battalions (Weight: [?weight|R1])\n"
- SPECIAL_FORCES_GURKHA:0 "- [?num_battalions_with_type@gurkha|Y0] Gurkha Battalions (Weight: [?weight|R1])\n"
- SPECIAL_FORCES_MARINES:0 "- [?num_battalions_with_type@marine|Y0] Marine Battalions (Weight: [?weight|R1])\n"
- SPECIAL_FORCES_MARINES_ASSAULT:0 "- [?num_battalions_with_type@marine_assault|Y0] Assault Marine Battalions (Weight: [?weight|R1])\n"
+ SPECIAL_FORCES_MOUNTAINEER:0 "- [?num_battalions_with_type@mountaineers|Y0] $mountaineers$ (Weight: [?weight|R2])\n"
+ SPECIAL_FORCES_SS_MOUNTAINEER:0 "- [?num_battalions_with_type@ss_mountaineers|Y0] $ss_mountaineers$ (Weight: [?weight|R2])\n"
+ SPECIAL_FORCES_GURKHA:0 "- [?num_battalions_with_type@gurkha|Y0] $gurkha$ (Weight: [?weight|R2])\n"
+ SPECIAL_FORCES_MARINES:0 "- [?num_battalions_with_type@marine|Y0] $marine$ (Weight: [?weight|R2])\n"
+ SPECIAL_FORCES_MARINES_ASSAULT:0 "- [?num_battalions_with_type@marine_assault|Y0] $marine_assault$ (Weight: [?weight|R2])\n"
  
- SPECIAL_FORCES_AMPH_MECH:0 "- [?num_battalions_with_type@amphibious_mechanized|Y0] Amtrac Battalions (Weight: [?weight|R1])\n"
- SPECIAL_FORCES_AMPH_MECH_ASSAULT:0 "- [?num_battalions_with_type@amphibious_mechanized_assault|Y0] Assault Amtrac Battalions (Weight: [?weight|R1])\n"
+ SPECIAL_FORCES_AMPH_MECH:0 "- [?num_battalions_with_type@amphibious_mechanized|Y0] $amphibious_mechanized$ (Weight: [?weight|R2])\n"
+ SPECIAL_FORCES_AMPH_MECH_ASSAULT:0 "- [?num_battalions_with_type@amphibious_mechanized_assault|Y0] $amphibious_mechanized_assault$ (Weight: [?weight|R2])\n"
+ SPECIAL_FORCES_AMPH_TANK: "- [?num_battalions_with_type@trm_amphibious_armor|Y0] $trm_amphibious_armor$ (Weight: [?weight|R2])\n"
+ SPECIAL_FORCES_AMPH_TANK_RECON: "- [?num_battalions_with_type@trm_amphibious_armor_recon|Y0] $trm_amphibious_armor_recon$ (Weight: [?weight|R2])\n"
  
- SPECIAL_FORCES_AMPH_MECH_US:0 "- [?num_battalions_with_type@american_amph_lv|Y0] LVT Battalions (Weight: [?weight|R1])\n"
- SPECIAL_FORCES_AMPH_MECH_ASSAULT_US:0 "- [?num_battalions_with_type@american_amph_lv_assault|Y0] Assault LVT Battalions (Weight: [?weight|R1])\n"
- SPECIAL_FORCES_PARATROOPER:0 "- [?num_battalions_with_type@paratrooper|Y0] Paratrooper Battalions (Weight: [?weight|R1])\n"
- SPECIAL_FORCES_PARA_TANK:0 "- [?num_battalions_with_type@trm_para_airborne_armor|Y0] $trm_para_airborne_armor$ Battalions (Weight: [?weight|R1])\n"
- SPECIAL_FORCES_COMMANDO:0 "- [?num_battalions_with_type@commando|Y0] Commando Battalions (Weight: [?weight|R1])\n"
+ SPECIAL_FORCES_AMPH_MECH_US:0 "- [?num_battalions_with_type@american_amph_lv|Y0] $american_amph_lv$ (Weight: [?weight|R2])\n"
+ SPECIAL_FORCES_AMPH_MECH_ASSAULT_US:0 "- [?num_battalions_with_type@american_amph_lv_assault|Y0] $american_amph_lv_assault$ (Weight: [?weight|R2])\n"
+ SPECIAL_FORCES_PARATROOPER:0 "- [?num_battalions_with_type@paratrooper|Y0] $paratrooper$ (Weight: [?weight|R2])\n"
+ SPECIAL_FORCES_PARA_TANK:0 "- [?num_battalions_with_type@trm_para_airborne_armor|Y0] $trm_para_airborne_armor$ Battalions (Weight: [?weight|R2])\n"
+ SPECIAL_FORCES_PARA_RECON_TANK: "- [?num_battalions_with_type@trm_para_armor_recon|Y0] $trm_para_armor_recon$ Battalions (Weight: [?weight|R2])\n"
+ SPECIAL_FORCES_COMMANDO:0 "- [?num_battalions_with_type@commando|Y0] $commando$ (Weight: [?weight|R2])\n"
  
- SPECIAL_FORCES_DIV_HQ_airborne:0 "- [?num_battalions_with_type@DIV_HQ_airborne|Y0] HeadQuartes Detachment (Airb.) (Weight: [?weight|R1])\n"
- SPECIAL_FORCES_MOUNT_SUPPORT:0 "- [?num_battalions_with_type@mount_support|Y0] Mountaineer Support (Weight: [?weight|R1])\n"
- SPECIAL_FORCES_AMPH_SUPPORT:0 "- [?num_battalions_with_type@amph_support|Y0] Amphibious Support (Weight: [?weight|R1])\n"
- SPECIAL_FORCES_PARA_SUPPORT:0 "- [?num_battalions_with_type@para_support|Y0] Airborne Support (Weight: [?weight|R1])\n"
+ SPECIAL_FORCES_DIV_HQ_airborne:0 "- [?num_battalions_with_type@DIV_HQ_airborne|Y0] $DIV_HQ_airborne$ (Weight: [?weight|R2])\n"
+ SPECIAL_FORCES_MOUNT_SUPPORT:0 "- [?num_battalions_with_type@mount_support|Y0] $mount_support$ (Weight: [?weight|R2])\n"
+ SPECIAL_FORCES_AMPH_SUPPORT:0 "- [?num_battalions_with_type@amph_support|Y0] $amph_support$ (Weight: [?weight|R2])\n"
+ SPECIAL_FORCES_PARA_SUPPORT:0 "- [?num_battalions_with_type@para_support|Y0] $para_support$ (Weight: [?weight|R2])\n"
  GET_NAME:0 "[This.GetName]"
  V_GET_NAME:0 "[?v.GetTokenKey]" 
  V_GET_NAME_LOCALISED:0 "[?v.GetTokenLocalizedKey]"
- SPECIAL_FORCES_OVER_LIMIT:0 "§RWe are fielding too many special forces! Deployment of additional units is disabled and we suffer the following penalties:§!"
- SPECIAL_FORCES_MODIFIERS_TEXT: "\n\n§Y[Root.GetSpecialForcesOverLimit]§!"
- SPECIAL_FORCES_MODIFIERS_TT: "§YOur Special forces receive the following modifiers:§!\n"
- SPECIAL_FORCES_MODIFIER_1:0 "Division Attack Factor: [?modifier@special_forces_attack_factor|=+%]   [Root.GetSpecialForcesOverLimitDebuff]\n"
- SPECIAL_FORCES_MODIFIER_2:0 "Division Defense Factor: [?modifier@special_forces_defence_factor|=+%]   [Root.GetSpecialForcesOverLimitDebuff]\n"
- SPECIAL_FORCES_MODIFIER_3:0 "Training Time Factor: [?modifier@special_forces_training_time_factor|=Y%]\n"
- SPECIAL_FORCES_MODIFIER_4:0 "Extra Supply Grace: [?modifier@special_forces_no_supply_grace|=+1] Hours\n"
- SPECIAL_FORCES_MODIFIER_5:0 "Out of Supply: [?modifier@special_forces_out_of_supply_factor|=+%]\n"
- SPECIAL_FORCES_MODIFIER_6:0 "Marines Extra Supply Grace: [?modifier@extra_marine_supply_grace|=+1] Hours\n"
- SPECIAL_FORCES_MODIFIER_7:0 "Paratroopers Extra Supply Grace: [?modifier@extra_paratrooper_supply_grace|=+1] Hours\n"
- SPECIAL_FORCES_MODIFIER_8:0 "Paradrop Efficiency: [?special_forces_para_debuff|=+%]   ([?special_forces_para_debuff|=+%])\n"
  mountainous_country:0 "Mountainous Country"
  
  coastal_state:0 "Has at least 1 §YCoastal§! State"
@@ -462,7 +473,7 @@
  #######################################################
  ################ RESEARCH SLOTS 
  #######################################################
- SLOT_title:0 "\n§C[?temp_tt]. Research Slot§! - §Y[?target_state.GetName]§!: [GetResearchSlotEditOrGain]"
+ SLOT_title:0 "§C[?temp_tt]. Research Slot§! - §Y[?target_state.GetName]§!: [GetResearchSlotEditOrGain]"
  SLOT_EDIT_TT:0 "\nThis Research Slot gains §Cadditional capability§! to research the following folders:\n"
  SLOT_GAIN_TT:0 "\nAdd §Y1 Research Centre§!\nThis Research Slot will be able to research the following folders:\n"
  SLOT_infantry_folder:0 "§YInfantry§!\n"
@@ -485,21 +496,27 @@
  SLOT_electronics_folder:0 "§YElectronics§!\n"
  SLOT_nuclear_folder:0 "§YNuclear Techs§!\n"
 
+ NEXT_RESEARCH_STATE: "£research_icon [?BI_research_centre_list^0.GetName]"
  NEXT_RESEARCH_STATE_TOOLTIP:0 "Next Research Centre Location: §Y[?BI_research_centre_list^0.GetName]§!"
  NEXT_RESEARCH_STATE_TOOLTIP_DELAYED:0 "Because of its suitable location §Y[?BI_research_centre_list^0.GetName]§! will be chosen as the state for our next £tech_mod §YResearch Centre§!, unless stated otherwise in the effect. [GetPossibleResearchCentreStates]"
  NEXT_RESEARCH_STATE_POSSIBLE_STATES:0 "Other potential states include §Y[?BI_research_centre_list^1.GetName]§! and §Y[?BI_research_centre_list^2.GetName]§!."
+ RESEARCH_CENTRE_UNDER_CONSTRUCTION: "Research Centres under Construction:\n§Y[?ROOT.research_centre_under_construction^0.GetName][GetResearchSlotConstruction2][GetResearchSlotConstruction3]§!"
+ RESEARCH_CENTRE_CONSTRUCTION_2: "\n[?ROOT.research_centre_under_construction^1.GetName]"
+ RESEARCH_CENTRE_CONSTRUCTION_3: "\n[?ROOT.research_centre_under_construction^2.GetName]"
  RESEARCH_IDEA_GROUPS_TOOLTIP:0 "§YNational Spirits§!, §YLaws§! and §YMinisters§! which affect our £tech_mod research speed in a specific field will be listed here.\nWhen our country is part of a §YResearch Sharing§! group the bonuses will be listed here as well."
-  
  RESEARCH_SPEED: "Research speed:"
  LIMITED_RESEARCH_BONUS: "Limited bonuses:"
- allowed_research_TT:0 "[This.research_infantry][This.research_support][This.research_artillery][This.research_tank_techs][This.research_armor][This.research_air_techs_army][This.research_air_techs_navy][This.research_air_techs][This.research_naval][This.research_naval_techs][This.research_ww1_doctrine][This.research_doctrine][This.research_naval_doctrine][This.research_air_doctrine][This.research_electronics][This.research_industry][This.research_raw_materials][This.research_nuclear][This.research_special_forces]"
+ RESEARCH_SLOT_RIGHTS_ITERATION: "\nThis £tech_mod §YResearch Slot§! can research the following technology folders:\n\n[GetResearchSlotRightsEntry]" # (TItleEntry:[?entry])
+ RESEARCH_SLOT_RIGHTS_ENTRY: "£GFX_research_[?research_rights@ROOT^entry.GetTokenKey]  [?research_rights@ROOT^entry.GetTokenLocalizedKey]\n\n[GetResearchSlotRightsEntry]"
+ RESEARCH_SLOT_TEXT_RIGHTS_ITERATION: "[GetResearchSlotTextRightsEntry]" # (TItleEntry:[?entry])
+ RESEARCH_SLOT_TEXT_RIGHTS_ENTRY: "£GFX_research_[?research_rights@ROOT^entry_text.GetTokenKey] [GetResearchSlotTextRightsEntry]"
+ RESEARCH_SLOT_TEXT_SMALL_RIGHTS_ITERATION: "[GetResearchSlotTextSmallRightsEntry]" # (TItleEntry:[?entry])
+ RESEARCH_SLOT_TEXT_SMALL_RIGHTS_ENTRY: "£GFX_research_[?research_rights@ROOT^entry_text_small.GetTokenKey] [GetResearchSlotTextSmallRightsEntry]"
  BI_RESEARCH_CENTRE_STATE_TOOLTIP:0 "\nThis £tech_mod §YResearch Slot§! is located in §Y[This.GetName]§!"
  RESEARCH_CENTRE_OVERLAY_TOOLTIP:0 "§YClick§! to select this £tech_mod §YResearch Slot§!"
  RESEARCH_CENTRE_OVERLAY_TOOLTIP_DELAYED:0 "§YRight-Click§! to move the camera over §Y[This.GetName]§!, where this Research Slot is located"
  RESEARCH_CENTRE_LOST_TOOLTIP:0 "§RWe have lost control of [This.GetName] and can not use this £tech_mod Research Slot §!"
  RESEARCH_CENTRE_INVALID_RIGHTS: "§RResearch not permitted with the currently selected Research Slot§!"
- BI_ALLOWED_RESEARCH_TOOLTIP:0 "\nThis £tech_mod §YResearch Slot§! can research the following technology folders: [This.research_infantry_TT][This.research_support_TT][This.research_artillery_TT][This.research_tank_techs_TT][This.research_armor_TT][This.research_air_techs_army_TT][This.research_air_techs_navy_TT][This.research_air_techs_TT][This.research_naval_TT][This.research_naval_techs_TT][This.research_ww1_doctrine_TT][This.research_doctrine_TT][This.research_naval_doctrine_TT][This.research_air_doctrine_TT][This.research_electronics_TT][This.research_industry_TT][This.research_raw_materials_TT][This.research_nuclear_TT][This.research_special_forces_TT]"
- BI_ALLOWED_RESEARCH_LIST:0 "[This.research_infantry_TT][This.research_support_TT][This.research_artillery_TT][This.research_tank_techs_TT][This.research_armor_TT][This.research_air_techs_army_TT][This.research_air_techs_navy_TT][This.research_air_techs_TT][This.research_naval_TT][This.research_naval_techs_TT][This.research_ww1_doctrine_TT][This.research_doctrine_TT][This.research_naval_doctrine_TT][This.research_air_doctrine_TT][This.research_electronics_TT][This.research_industry_TT][This.research_raw_materials_TT][This.research_nuclear_TT][This.research_special_forces_TT]"
  BI_BASE_RESEARCH_TOOLTIP:0 "\nThis £tech_mod §YResearch Slot§! can research any technology."
  UNLOCK_infantry_folder: "§YResearch Slot§! capable of researching §GInfantry Techs§!"
  UNLOCK_tank_techs_folder: "§YResearch Slot§! capable of researching §GTank Techs§!"
@@ -508,47 +525,7 @@
  UNLOCK_air_techs_folder: "§YResearch Slot§! capable of researching §GAircraft Techs§!"
  UNLOCK_air_techs_folder_army: "§YResearch Slot§! capable of researching §GArmy Aircraft§!"
  UNLOCK_air_techs_folder_navy: "§YResearch Slot§! capable of researching §GNavy Aircraft§!"
- RESEARCH_CENTRE_STATE_UNKNOWN:0 "We do not know if there is a £tech_mod §YResearch Centre§! in §Y[This.GetName]§!"
- research_allowed_infantry_TT:0 "\n\n £research_infantry Infantry"
- research_allowed_support_TT:0 "\n\n £research_support Support"
- research_allowed_artillery_TT:0 "\n\n £research_artillery Artillery"
- research_allowed_tank_techs_TT:0 "\n\n £research_tank_techs Tank Techs"
- research_allowed_armor_TT:0 "\n\n £research_armour Armor"
- research_allowed_air_techs_TT:0 "\n\n £research_air_techs Aircraft"
- research_allowed_air_techs_army_TT:0 "\n\n £research_air_techs_army Army Air"
- research_allowed_air_techs_navy_TT:0 "\n\n £research_air_techs_navy Navy Air"
- research_allowed_naval_TT:0 "\n\n £research_naval Naval"
- research_allowed_naval_techs_TT:0 "\n\n £research_naval_techs Naval Techs"
- research_allowed_industry_TT:0 "\n\n £research_industry Industry"
- research_allowed_raw_materials_TT:0 "\n\n £research_raw_materials Raw Materials"
- research_allowed_ww1_doctrine_TT:0 "\n\n £research_ww1 Great War Doctrine"
- research_allowed_doctrine_TT:0 "\n\n £research_ww2 Land Doctrine"
- research_allowed_naval_doctrine_TT:0 "\n\n £research_naval_doctrine Naval Doctrine"
- research_allowed_air_doctrine_TT:0 "\n\n £research_air_doctrine Air Doctrine"
- research_allowed_electronics_TT:0 "\n\n £research_electronics Electronics"
- research_allowed_nuclear_TT:0 "\n\n £research_nuclear Nuclear"
- research_allowed_special_forces_TT:0 "\n\n £research_special_forces "
-
- research_allowed_infantry:0 "£research_infantry "
- research_allowed_support:0 "£research_support "
- research_allowed_artillery:0 "£research_artillery "
- research_allowed_tank_techs:0 "£research_tank_techs "
- research_allowed_armor:0 "£research_armour "
- research_allowed_air_techs:0 "£research_air_techs "
- research_allowed_air_techs_army:0 "£research_air_techs_army "
- research_allowed_air_techs_navy:0 "£research_air_techs_navy "
- research_allowed_naval:0 "£research_naval "
- research_allowed_naval_techs:0 "£research_naval_techs "
- research_allowed_industry:0 "£research_industry "
- research_allowed_raw_materials:0 "£research_raw_materials "
- research_allowed_ww1_doctrine:0 "£research_ww1 "
- research_allowed_doctrine:0 "£research_ww2 "
- research_allowed_naval_doctrine:0 "£research_naval_doctrine "
- research_allowed_air_doctrine:0 "£research_air_doctrine "
- research_allowed_electronics:0 "£research_electronics "
- research_allowed_nuclear:0 "£research_nuclear "
- research_allowed_special_forces:0 "£research_special_forces "
-
+ 
  selected_slot_name:0 "SELECTED SLOT: [?selected_research_slot.GetName]"
  selected_slot_name_base:0 "SELECTED SLOT: Base"
 
@@ -590,7 +567,7 @@
  ROCKET_INTERCEPTOR_EQUIPMENT_WEIGHT:0 "Rocket Interceptor: §Y1.0§!\n\n"
  
  COUNTRY_STRENGTH_NEXT_LEVEL: "\n§YModifiers for the next level:§!"
- ARMY_STRENGTH_TITLE:0 "§YArmy Strength§!\nOur current Army Strength is [?army_strength|1Y]\nStrength required for next level: §Y[Root.GetArmyStrengthNextLevel]§!\n\n§YBattalions§! contribute different amounts to our Strength depending on their type.\n$INFANTRY_WEIGHT$$LIGHT_INFANTRY_WEIGHT$$GARRISON_WEIGHT$$MILITIA_WEIGHT$$IRREGULAR_WEIGHT$$PACK_ARTILLERY_WEIGHT$$LIGHT_ARTILLERY_WEIGHT$$MEDIUM_ARTILLERY_WEIGHT$$HEAVY_ARTILLERY_WEIGHT$$ANTI_TANK_WEIGHT$$HEAVY_ANTI_TANK_WEIGHT$$ANTI_AIR_WEIGHT$$HEAVY_ANTI_AIR_WEIGHT$$MOUNTAINEER_WEIGHT$$MARINE_WEIGHT$$PARATROOPER_WEIGHT$$CAVALRY_WEIGHT$$SEMI_MOTORIZED_WEIGHT$$MOTORIZED_WEIGHT$$MECHANIZED_WEIGHT$$LIGHT_ARMOR_WEIGHT$$MEDIUM_ARMOR_WEIGHT$$HEAVY_ARMOR_WEIGHT$$ARMY_STRENGTH_MULTIPLICATOR$"
+ ARMY_STRENGTH_TITLE:0 "§YArmy Strength§!\nOur current Army Strength is [?army_strength|1Y]\nStrength required for next level: §Y[Root.GetArmyStrengthNextLevel]§!\n\n§YBattalions§! contribute different amounts to our Strength depending on their type.\n$INFANTRY_WEIGHT$$LIGHT_INFANTRY_WEIGHT$$GARRISON_WEIGHT$$MILITIA_WEIGHT$$IRREGULAR_WEIGHT$$PACK_ARTILLERY_WEIGHT$$ROCKET_ARTILLERY_WEIGHT$$LIGHT_ARTILLERY_WEIGHT$$MEDIUM_ARTILLERY_WEIGHT$$HEAVY_ARTILLERY_WEIGHT$$ANTI_TANK_WEIGHT$$HEAVY_ANTI_TANK_WEIGHT$$ANTI_AIR_WEIGHT$$HEAVY_ANTI_AIR_WEIGHT$$MOUNTAINEER_WEIGHT$$MARINE_WEIGHT$$PARATROOPER_WEIGHT$$CAVALRY_WEIGHT$$SEMI_MOTORIZED_WEIGHT$$MOTORIZED_WEIGHT$$MECHANIZED_WEIGHT$$LIGHT_ARMOR_WEIGHT$$MEDIUM_ARMOR_WEIGHT$$HEAVY_ARMOR_WEIGHT$$ARMY_STRENGTH_MULTIPLICATOR$"
  ARMY_STRENGTH_MULTIPLICATOR:0 "Multiplied by current §YField Strength§! ([?field_strength|Y%0])\n\n"
  ARMY_STRENGTH_IDEA:0 "£army_experience  Land Doctrine Research Speed: §Y[Root.GetArmyStrengthResearchValue]§!"
  INFANTRY_WEIGHT:0 "\nInfantry: §Y1.00§!\n"
@@ -599,6 +576,7 @@
  MILITIA_WEIGHT:0 "Militia: §Y0.25§!\n"
  IRREGULAR_WEIGHT:0 "Irregulars: §Y0.70§!\n"
  PACK_ARTILLERY_WEIGHT:0 "Pack Artillery: §Y1.00§!\n"
+ ROCKET_ARTILLERY_WEIGHT:0 "Rocket Artillery: §Y1.00§!\n"
  LIGHT_ARTILLERY_WEIGHT:0 "Light Artillery: §Y1.00§!\n"
  MEDIUM_ARTILLERY_WEIGHT:0 "Medium Artillery: §Y1.50§!\n"
  HEAVY_ARTILLERY_WEIGHT:0 "Heavy Artillery: §Y2.00§!\n"
@@ -1101,6 +1079,7 @@
  MOBILIZE_EVENT_DESC:0 "Now that the threat of war has increased more and more rapidly in recent times, there are growing voices in favor of putting the military in a state of general mobilization. The High Command has made all the necessary preparations in this regard and awaits your decision."
 
  MOBILIZE_EVENT_MOBILIZE:0 "[!mobilize_button_click]"
+ MOBILIZE_EVENT_DISABLE: "No longer show this popup. This can be reenabled in the notification settings in the Decision tab"
  
  BI_open_foreign_agency_TT:0 "§YClick§! to view the §YIntelligence Agency§! of §Y[From.GetNameWithFlag]§!\n\n[!BI_open_foreign_agency_click_enabled]"
 
@@ -1443,6 +1422,8 @@
  THEORIST_NAVY_LIMIT_TOOLTIP:0 "£chief_and_theorist_strip|2 §CNavy Theorist§!\n[!theorist_navy_limit_click]"
   
  ADVISOR_SLOT_ENTRY_NAME:0 "    -[This.GetName]"
+ ADVISOR_LEVEL_UP_TRAIT_TO_3: "§YGain the following when this Leader reaches Level 8:§!"
+ ADVISOR_LEVEL_UP_TRAIT_TO_2: "§YGain the following when this Leader reaches Level 6:§!"
  
  HIGH_COMMAND_LIMIT_REACHED:0 "\n §RWe cannot assign any more High Commands with this type!§!"
  HIGH_COMMAND_LEFT_SLOT_1:0 "\n We can assign §Y1§! more High Commands with this type"
@@ -1486,6 +1467,7 @@
  AI_DIFF_MOD_NAVY:0 "§YNavy§!"
  AI_DIFF_MOD_INDUSTRY:0 "§YIndustry§!"
  AI_DIFF_MOD_SPECIAL:0 "§YAI Modifiers§!"
+ AI_DIFF_NONE: "§YNone§!"
  
  AI_DIFF_DIV_SPAWN_VERY_LOW:0 "§YVery Low§!\n\nThe AI will receive a very low amount of units each month based on lack of units until it has §Y75%§! of its target army size."
  AI_DIFF_DIV_SPAWN_LOW:0 "§YLow§!\n\nThe AI will receive a low amount of units each month based on lack of units until it has §Y80%§! of its target army size."
@@ -1624,7 +1606,7 @@
  MODIFIER_TRADE_OPINION_FACTOR_TITLE:0 "£boost_popularity_texticon  Trade Influence Multiplier: [?modifier@trade_opinion_factor|%+=0]"
  TRADE_SUBJECT_TOGGLE_TOOLTIP: "§YToggle§! between showing or hiding §YTrade Cost§! towards your §YSubjects§!"
  TRADE_COST_ENTRY_TOOLTIP: "§Y[This.GetName]:§!\n    §Y[?trade_bonus_token^i.GetTokenLocalizedKey]§!, which grants:\n        £trade_texticon  Trade Cost for us: [?trade_bonus_value^i|%0-]"
- TRADE_COST_ENTRY_DELAYED_TOOLTIP: "§Y[This.GetNameDef]§! exports the following resources:\n£resources_strip|1 Oil: [?resource_exported@oil|+0]\n£resources_strip|2 Aluminium: [?resource_exported@aluminium|+0]\n£resources_strip|3 Rubber: [?resource_exported@rubber|+0]\n£resources_strip|4 Tungsten: [?resource_exported@tungsten|+0]\n£resources_strip|5 Steel: [?resource_exported@steel|+0]\n£resources_strip|6 Alloying Metals: [?resource_exported@chromium|+0]\n£resources_strip|7 Bauxite: [?resource_exported@bauxite|+0]\n£resources_strip|8 Coal: [?resource_exported@coal|+0]\n£resources_strip|9 Iron: [?resource_exported@iron|+0]\n£resources_strip|10 Food: [?resource_exported@food|+0]"
+ TRADE_COST_ENTRY_DELAYED_TOOLTIP: "§Y[This.GetNameDefCap]§! exports the following resources:\n£resources_strip|1 Oil: [?resource_exported@oil|+0]\n£resources_strip|2 Aluminium: [?resource_exported@aluminium|+0]\n£resources_strip|3 Rubber: [?resource_exported@rubber|+0]\n£resources_strip|4 Tungsten: [?resource_exported@tungsten|+0]\n£resources_strip|5 Steel: [?resource_exported@steel|+0]\n£resources_strip|6 Alloying Metals: [?resource_exported@chromium|+0]\n£resources_strip|7 Bauxite: [?resource_exported@bauxite|+0]\n£resources_strip|8 Coal: [?resource_exported@coal|+0]\n£resources_strip|9 Iron: [?resource_exported@iron|+0]\n£resources_strip|10 Food: [?resource_exported@food|+0]"
  TRADE_IMPORT_IC_TOOLTIP: "Amount of §YCivilian Factories§! used for §CImports§!"
  ##--- BASE / RECIPES
  
@@ -1824,7 +1806,7 @@
  
  ENERGY_INPUT_COAL_TEXT: "[GetEnergyRealCoalInput]"
  ENERGY_INPUT_FUEL_TEXT: "[GetEnergyRealFuelInput]"
- ENERGY_INPUT_HYDRO_TEXT: "[?num_hydro_power]"
+ ENERGY_INPUT_HYDRO_TEXT: "[?num_hydro_power|0]"
  
  ENERGY_RATIO_COAL_TEXT: "[?energy_ratio_coal|%0]"
  ENERGY_RATIO_COAL_TEXT_TT: "§Y[?energy_ratio_coal|%0]§! of our §YPower Plants§! use §YCoal§! to generate electricity. You can adjust ratio to fit your resource capacity."
@@ -1837,17 +1819,20 @@
  ENERGY_PRODUCED_FUEL_TEXT: "[?energy_produced@fuel|Y=0]"
  ENERGY_PRODUCED_HYDRO_TEXT: "[?energy_produced@hydro|Y=0]"
  
- TOPBAR_ENERGY_TOOLTIP: "§YEnergy§!\n\n[GetTextForRatio]\n\nMax Energy Production Capacity: [?max_energy_production|G0]\n\nTotal Energy Produced: [?energy_produced|G0]\n    Base: §Y200§!\n[GetEnergyDemandBrokenDown]\n\nTotal Energy Consumed: [?energy_cost|R0]\n    Civilian: [?energy_cost@energy_civilian|Y0]\n    Military: [?energy_cost@energy_military|Y0]\n    Naval: [?energy_cost@energy_naval|Y0]\n    Resources: [?energy_cost@energy_conversion|Y0]"
+ TOPBAR_ENERGY_TOOLTIP: "§YEnergy§!\n\n[GetTextForRatio]\n\nMax Energy Production Capacity: [?max_energy_production|G0]\n\nTotal Energy Produced: [?energy_produced|G0]\n    Base: §Y200§!\n[GetEnergyDemandBrokenDown]\n\nTotal Energy Consumed: [?energy_cost|R0]\n    Civilian: [?energy_cost@energy_civilian|Y0]\n    Military: [?energy_cost@energy_military|Y0]\n    Naval: [?energy_cost@energy_naval|Y0]\n    Resources: [?energy_cost@energy_conversion|Y0]\n[GetPowerPlantDamaged][GetHydroPlantDamaged]"
  GetEnergyDemandBrokenDown: "    Power Plants: [?t|Y0]\n    Hydro Plants: [?h|Y0]"
  ENERGY_CONSUMPTION_TITLE: "Energy Consumption"
  ENERGY_CONSUMPTION_TEXT: "§R-[?energy_cost|0]§!"
  ENERGY_CONSUMPTION_FACTOR_TEXT: "[?t|%0=-]"
  ENERGY_CONSUMPTION_FACTOR_TOOLTIP: "§YEnergy Need factor§!\nModifies how much Energy is required by buildings."
  ENERGY_CONSUMPTION_FACTOR_TOOLTIP_DELAYED: "With each building our total Energy needs increase, currently amounting to [?energy_scalar|%=-]"
+ ENERGY_POWER_PLANT_DAMAGED: "\nDamaged Power Plants: [?num_power_plant_damaged|R0]£repairing  \n    Operating at [?modifier@power_plant_resilience|%0O] Efficiency\n    Energy Loss: [?damaged|R0]\n"
+ ENERGY_HYDRO_PLANT_DAMAGED: "\nDamaged Hydro Plants: [?num_hydro_power_damaged|R0]£repairing  \n    Operating at [?modifier@power_plant_resilience|%0O] Efficiency\n    Energy Loss: [?damaged|R0]"
+ 
 
- NotEnoughEnergy: "You are currently [?x|1R%] above your capacity! ([?t|R0])"
- EnoughEnergy: "You are currently at [GetColorEnergy] used energy capacity, allowing a spare energy capacity of [?d|G%1] ([?t|G0])"
- ExactlyMatched: "You are at full capacity, with no spare nor unmet demand."
+ NotEnoughEnergy: "We are currently [?x|1R%] above your capacity! ([?t|R0])"
+ EnoughEnergy: "We are currently at [GetColorEnergy] used energy capacity, allowing a spare energy capacity of [?d|G%1] ([?t|G0])"
+ ExactlyMatched: "We are at full capacity, with no spare nor unmet demand."
  ENERGY_CIVILIAN_INPUT_TEXT: "§R-[?energy_cost@energy_civilian|0]§!"
  ENERGY_CIVILIAN_EFFICIENCY_TEXT: "[GetEnergyCostCiv]"
  
@@ -1865,20 +1850,21 @@
  # energy tooltips
  
  energy: "Energy"
- energy_desc: "Energy is the lifeblood of our economy. Without Energy our Factories, Assemblies and Refineries cannot operate. Energy is produced by §YPower Plants§!, requiring either §YCoal§! or §YFuel§!, as well as §YHydroelectric Plants§!, which can not be manually built but provide Energy with no resource requirements."
+ energy_desc: "Energy is the lifeblood of our economy, without it our Factories, Assemblies and Refineries cannot operate. Energy is produced by §YPower Plants§!, requiring either §YCoal§! or §YFuel§!, as well as §YHydroelectric Plants§!, which can not be manually built but provide Energy with no resource requirements."
    
  ENERGY_SURPLUS_TOOLIP: "[!available_production_click]"
  ENERGY_SURPLUS_BASE: "§YMax Energy Production§!\nCurrent value: [?max_energy_production|G0]\n    Base: §Y+200§!"
- ENERGY_SURPLUS_POWER_PLANT: "    [?num_power_plant|0] Power Plants: [?t|Y0=]"
- ENERGY_SURPLUS_HYDRO_POWER: "    [?num_hydro_power|0] Hydroelectric Plants: [?t|Y0=]"
+ ENERGY_SURPLUS_POWER_PLANT: "    [?c|0] Power Plants: [?t|Y0=]"
+ ENERGY_SURPLUS_HYDRO_POWER: "    [?c|0] Hydroelectric Plants: [?t|Y0=]"
+ ENERGY_SURPLUS_DAMAGE: "[GetPowerPlantDamaged][GetHydroPlantDamaged]"
  ENERGY_SURPLUS_SUPLUS: "\nWith our current production of [?energy_produced|Y0]£electricity_medium we have a §Ysurplus§! of [?surplus|G0], which is [?surplus_factor|G%0] of our total Energy Production capacity."
  ENERGY_SURPLUS_SUPLUS_BAD: "\nWith our current production of [?energy_produced|Y0]£electricity_medium we have a §Ysurplus§! of [?surplus|R0]."
  ENERGY_PRODUCTION_TOOLIP: "[!production_click]"
  ENERGY_PRODUCTION_BASE: "§YCurrent Energy Production§!\nCurrent value: [?energy_produced|Y0]\n    Base: §Y+200§!"
- ENERGY_PRODUCTION_POWER_PLANT: "    Power Plants: [?t|Y=0]"
+ ENERGY_PRODUCTION_POWER_PLANT: "    [?c|0] Power Plants: [?t|Y=0]"
  ENERGY_PRODUCTION_COAL: "        From [?energy_input@coal] Coal: [?energy_produced@coal|Y0]"
  ENERGY_PRODUCTION_FUEL: "        From [?t|0] Fuel: [?energy_produced@fuel|Y0]"
- ENERGY_PRODUCTION_HYDRO_POWER: "    Hydroelectric Plants: [?energy_produced@hydro|Y=0]"
+ ENERGY_PRODUCTION_HYDRO_POWER: "    [?c|0] Hydroelectric Plants: [?energy_produced@hydro|Y=0]"
  ENERGY_PRODUCTION_DESC: "\nEnergy Production automatically adapts to match our Energy Needs, currently leading to [?production_factor|Y0%] of our total production capacity being used."
  ENERGY_PRODUCTION_DESC_BAD: "\nEnergy Production automatically adapts to match our Energy Needs, currently leading to [?production_factor|R0%] of our total production capacity being used.\n\nWe need [?need|Y0] additional §YPower Plants§! to fill our current needs."
  ENERGY_CONSUMPTION_TOOLTIP: "[!deficit_click]"
@@ -1898,7 +1884,7 @@
  ENERGY_FROM_FUEL_TOOLTIP: "§G24§! units of £fuel_texticon Fuel is capable of producing [?energy_from_fuel|Y0]£electricity_medium §YEnergy§!"
 
  ENERGY_HYDRO_INPUT_TOOLTIP: "[!hydro_input_text_click]"
- ENERGY_HYDRO_INPUT_BASE: "We currently operate [?num_hydro_power|Y0] £energy_hydro_icon Hydroelectric Plants, producing [?energy_produced@hydro|Y0]£electricity_medium §YEnergy§!"
+ ENERGY_HYDRO_INPUT_BASE: "We currently operate [?t|Y0] £energy_hydro_icon Hydroelectric Plants, producing [?energy_produced@hydro|Y0]£electricity_medium §YEnergy§!\n[GetHydroPlantDamaged]"
  ENERGY_HYDRO_INPUT_DEFICIT: "\n§RRequires §Y[?t|0]K§! additional £energy_hydro_icon Fuel in Storage (atleast 5% filled) for full efficiency! §!"
  ENERGY_HYDRO_INPUT_TOOLTIP_DELAYED: "[!hydro_input_text_right_click]"
  ENERGY_FROM_HYDRO_TOOLTIP: "§G1§! Hydroelectric Plant is capable of producing [?energy_from_hydro|Y0]£electricity_medium §YEnergy§! without any requirements, but they can not be built normally."
@@ -1908,6 +1894,56 @@
  ENERGY_OIL_RATIO_TOOLTIP: "§YClick§! to increase the ratio of £fuel_texticon §YFuel§! used in §YEnergy Production§! by §Y5%§!"
  ENERGY_OIL_RATIO_TOOLTIP_DELAYED: "[?energy_ratio_fuel|0%Y] of our [?num_power_plant|Y0] Power Plants are producing §YEnergy§! with £fuel_texticon §YFuel§!\n\nOur Power Plants are suited for a maximum of [?modifier@energy_fuel_fraction_cap|Y%1] £fuel_texticon §YFuel§! usage in §YEnergy Production§!"
  ENERGY_OIL_CAPPED_TOOLTIP: "Our energy plants are not suited for a higher % £fuel_texticon §YFuel§! used in §YEnergy Production§!"
+ 
+ hydro_tt: "Energy produced with Water"
+ ENERGY_INPUT_HYDRO_TEXT_TT: "This is the amount of Hydroplants. They use §CWater§! to produce electricity and as such are the most cost efficient source of energy. They cannot be normally built."
+ ENERGY_PRODUCED_COAL_TEXT_TT: "Energy produced with Coal"
+ ENERGY_PRODUCED_FUEL_TEXT_TT: "Energy produced with Fuel"
+ ENERGY_PRODUCTION_TEXT_TT: "Total Energy production"
+ ENERGY_PRODUCTION_TITLE_TT: "Energy is produced by §YPower Plants§! which can be either §CHydro§! or §OThermal§!. The latter type needs §YCoal§! or §YFuel§! to operate."
+ power_plant_icon_tt: "This is the amount of §YPower Plants§! we currently posses. They can be built like any other building. They consume §YCoal§! or §YFuel§!. \n\nEnergy Production Capacity per §YPower Plant§!: [GetPowerPlantCapacity]£electricity_medium \n[GetPowerPlantDamaged]"
+ ENERGY_NUM_POWER_PLANTS_DAMAGED: "£repairing  [?num_power_plant_damaged|0R]"
+ 
+ ENERGY_CONSUMPTION_TITLE_TT: "Energy is constantly consumed by our nation. Required by every aspect of the economy, without sufficient energy, §Yproduction and construction§! can be seriously compromised."
+ 
+ ENERGY_CIVILIAN_EFFICIENCY_TEXT_TT: "Our Civilian Factories are operating at [GetEnergyCostCiv] efficiency. You can §Yincrease or decrease§! the priority of energy allocation with the buttons on the right."
+ ENERGY_CIVILIAN_INPUT_TEXT_TT: "This is how much energy our Civilian Factories need for §Yconstruction§!."
+ ENERGY_CIVILIAN_INPUT_TEXT_TT_DELAYED: "[!civilian_1_click]"
+ 
+ ENERGY_BUILDING_BREAKDOWN_DYNAMIC: "[?t|0] $SOURCE$: [?use|Y0]"
+ ENERGY_BUILDING_BREAKDOWN: "[?$NUM$|0] $SOURCE$: [?use|Y0]"
+ 
+ ENERGY_MILITARY_EFFICIENCY_TEXT_TT: "Our Military Factories and Assemblies are operating at [GetEnergyCostMil] efficiency. You can §Yincrease or decrease§! the priority of energy allocation with the buttons on the right."
+ ENERGY_MILITARY_INPUT_TEXT_TT: "This is how much energy our Military Factories and Assemblies need for §Yproduction§!."
+ ENERGY_MILITARY_INPUT_TEXT_TT_DELAYED: "[!civilian_2_click]"
+ 
+ ENERGY_NAVAL_EFFICIENCY_TEXT_TT: "Our Naval Dockyards and Shipyards are operating at [GetEnergyCostNav] efficiency. You can §Yincrease or decrease§! the priority of energy allocation with the buttons on the right."
+ ENERGY_NAVAL_INPUT_TEXT_TT: "This is how much energy our Naval Dockyards and Shipyards need for §Yproduction§! and §Yrepairs§!."
+ ENERGY_NAVAL_INPUT_TEXT_TT_DELAYED: "[!civilian_3_click]"
+ 
+ ENERGY_CONVERSION_EFFICIENCY_TEXT_TT: "Our Refineries are operating at [GetEnergyCostRes] efficiency. You can §Yincrease or decrease§! the priority of energy allocation with the buttons on the right." 
+ ENERGY_CONVERSION_INPUT_TEXT_TT: "This is how much energy our Refineries need to §Yproduce§!, §Ysynthesize§! and §Yconvert§! resources."
+ ENERGY_CONVERSION_INPUT_TEXT_TT_DELAYED: "[?num_refinery_assigned@steel|0] out of [?num_refinery@steel|0] Steel Refineries: [?energy_cost_@steel|Y0]\n[?num_refinery_assigned@aluminium|0] out of [?num_refinery@aluminium|0] Aluminium Refineries: [?energy_cost_@aluminium|0Y]\n[?num_refinery_assigned@rubber|0] out of [?num_refinery@rubber|0] Rubber Refineries: [?energy_cost_@rubber|0Y]\n[?num_refinery_assigned@fuel|0] out of [?num_refinery@fuel|0] Fuel Refineries: [?energy_cost_@fuel|0Y]"
+ 
+ prio_1: "Energy efforts can be prioritized and redirected. Assignments with higher priority will always try to be filled first. The spare will go to the rest in a stepwise manner."
+ prio_2: "Energy efforts can be prioritized and redirected. Assignments with higher priority will always try to be filled first. The spare will go to the rest in a stepwise manner."
+ prio_3: "Energy efforts can be prioritized and redirected. Assignments with higher priority will always try to be filled first. The spare will go to the rest in a stepwise manner."
+ prio_1_tt: "§RLowest Priority§!"
+ prio_2_tt: "§YMedium Priority§!"
+ prio_3_tt: "§GHighest Priority§!"
+ 
+ DAMAGE_CIC_RATIO: "[?cic|-%0]"
+ DAMAGE_MIC_RATIO: "[?mic|-%0]"
+ DAMAGE_NIC_RATIO: "[?nics|-%0]"
+ NO_DAMAGE_RATIO: "§Y0%§!"
+ DAMAGE_CIC_RATIO_TOOLTIP: "[?cic|-%0] of our §YCivilian Factories§! are damaged."
+ DAMAGE_MIC_RATIO_TOOLTIP: "[?mic|-%0] of our §YMilitary Factories§! are damaged."
+ DAMAGE_NIC_RATIO_TOOLTIP: "[?nics|-%0] of our §YDockyards§! are damaged."
+ DAMAGE_FACTORY_LIST: "[?d|R0] of our §Y[?damage_list^entry.GetTokenLocalizedKey]§! are damaged. \n[GetDamagedBuildingList]"
+ DAMAGE_FACTORY_TEXT: "[?damage@var:v|0]"
+ DAMAGE_FACTORY_TOOLTIP: "[?damage@var:v|R0] of our §Y[?v.GetTokenLocalizedKey]§! are damaged."
+ DAMAGE_FACTORY_LIST_DESC: "§YFactories§!, §YAssemblies§!, §YRefineries§! and §YPower Plants§! show up here when damaged."
+ 
  # production tab
  MILITARY_ENERGY_TEXT: "Energy: [GetEnergyCostMil]"
  MILITARY_ENERGY_TOOLTIP: "[!military_energy_icon_click]"
@@ -1935,18 +1971,19 @@
  
  MANPOWER_IN_QUEUE_TOOLTIP: "Manpower in Deployment"
  ## LAWS
- LAW_COST_TRUE: "Cost (£pol_power ): [?cost|Y0]"
- LAW_COST_FALSE: "Cost (£pol_power ): [?cost|R0]"
- LAW_COST_BASE: "    Base: [?base_cost|Y0]"
- LAW_COST_LEVEL: "    Cost of previous law: [?level_cost|Y0]"
+ LAW_COST_TRUE: "Cost (£pol_power ): [?selected_laws_cost^i|Y0]"
+ LAW_COST_FALSE: "Cost (£pol_power ): [?selected_laws_cost^i|R0]"
+ LAW_COST_BASE: "    Base: [?global.law_cost@var:v|Y0]" #selected_laws_cost_base^i
+ LAW_COST_LEVEL: "    Cost of previous law: [?selected_laws_cost_previous^i|=Y0]"
  LAW_COST_MODIFIER: "    Modifiers: [?modifiers|-0=%]"
- LAW_DISCOUNT_APPLIES: "    One-time discount: [?law_cost_discount@var:law_category|%G]"
+ LAW_DISCOUNT_APPLIES: "        One-time discount: [?law_cost_discount@var:law_category|%G]"
  LAW_SHARE_DISCOUNT_APPLIES: "        [?best_discount_country.GetFlag][?best_discount_country.GetName] has the same law: [?best_discount|%-=]"
  LAW_DISCOUNT_TOOLTIP: "The next time we change §Y$LAW_TYPE$§! we get a cost discount of £pol_power §G$DISCOUNT$%§!"
  SELECT_LAW_TOOLTIP: "[!select_law_click] \n[!select_law_click_enabled]\n[!cost_click]"
  
  LAW_TITLE_TEXT:0 "[GetLawTitleSelected]"
- SELECT_LAW_COST_TEXT: "[GetLawTrigger] [GetLawCost]"
+ SELECT_LAW_COST_TEXT: "[GetLawTrigger] [GetLawCost] [GetLawCostShare]"
+ SELECT_LAW_COST_SHARE_TEXT: "[?best_discount_country.GetFlag]"
  SELECT_LAW_COST_PP_TRUE: " £pol_power [?selected_laws_cost^i|Y0]"
  SELECT_LAW_COST_PP_FALSE: " £pol_power [?selected_laws_cost^i|R0]"
  SELECT_LAW_COST_BUDGET_TRUE: "£law_budget  [?selected_laws_budget_cost^i|Y0]"
@@ -2059,7 +2096,7 @@
  edu_soviets_stats: "£research_speed_texticon §R-3%§!"
  edu_low_stats: "£research_speed_texticon §Y+0%§!"
  edu_high_stats: "£research_speed_texticon §G+4%§!   £stability_texticon  §G+0.10%§!"
- edu_excellent_stats: "£research_speed_texticon §G+8%§!   £stability_texticon  §G+0.10%§!  £war_support_texticon §R-0.10%§!"
+ edu_excellent_stats: "£research_speed_texticon §G+8%§!   £stability_texticon  §G+0.15%§!  £war_support_texticon §R-0.10%§!"
  foreign_isolationism_stats: " "
  foreign_neutral_stats: " "
  foreign_cooperative_stats: " "
@@ -2211,6 +2248,7 @@
  age_11: "$age_laws$: $age_11_name$"
  age_10: "$age_laws$: $age_10_name$"
  labor_none: "$labor_laws$: $labor_none_name$"
+ labor_training: "Training Women in Workforce"
  labor_allowed: "$labor_laws$: $labor_allowed_name$"
  labor_encouraged: "$labor_laws$: $labor_encouraged_name$"
  labor_homefront: "$labor_laws$: $labor_homefront_name$"
@@ -2354,7 +2392,15 @@
  extravagant_diet_name: "Extravagant Diet"
  
  SPIRIT_EFFECT_TT: "[!select_spirit_click] \n\n[!select_spirit_click_enabled]"
- SPIRIT_COST_TEXT: "[GetSpiritArmyCost][GetSpiritAirCost][GetSpiritNavyCost]"
+ SPIRIT_DESC_TT: "[!select_spirit_right_click]"
+ SPIRIT_COST_TEXT: "[GetSpiritIdeologyFascism][GetSpiritIdeologyCommunism][GetSpiritIdeologyConservatism][GetSpiritIdeologyLiberalism][GetSpiritIdeologySocialism][GetSpiritIdeologyMonarchism][GetSpiritIdeologyNeutrality][GetSpiritArmyCost][GetSpiritAirCost][GetSpiritNavyCost]"
+ SPIRIT_IDEOLOGY_FASCISM: "£fascism  "
+ SPIRIT_IDEOLOGY_COMMUNISM: "£communism  "
+ SPIRIT_IDEOLOGY_CONSERVATISM: "£conservatism  "
+ SPIRIT_IDEOLOGY_LIBERALISM: "£liberalism  "
+ SPIRIT_IDEOLOGY_SOCIALISM: "£socialism  "
+ SPIRIT_IDEOLOGY_MONARCHISM: "£monarchism  "
+ SPIRIT_IDEOLOGY_NEUTRALITY: "£neutrality  " 
  
  SPIRIT_COST_ARMY_TRUE: "£army_experience [?army_xp_cost|Y0] "
  SPIRIT_COST_AIR_TRUE: "£air_experience [?air_xp_cost|Y0] "
@@ -2373,83 +2419,6 @@
  NAVAL_COMMAND_SPIRIT_TT: "[!naval_command_spirit_click]"
  AIR_FORCE_SPIRIT_TT: "[!air_force_spirit_click]"
  AIR_FORCE_COMMAND_SPIRIT_TT: "[!air_force_command_spirit_click]"
- 
- professional_officer_corps_spirit_ww1_doctrine: "$ww1_doctrine_research$: [?0.05|%+=]"
- professional_officer_corps_spirit_land_doctrine: "$land_doctrine_research$: [?0.05|%+=]"
- 
- jeune_ecole_spirit_dd_tech_tt: "$dd_tech_research$: [?0.1|%+=]"
- jeune_ecole_spirit_naval_battery_light_tt: "$naval_battery_light_research$: [?0.05|%+=]"
- 
- big_gun_club_spirit_bb_tech_tt: "$bb_tech_research$: [?0.05|%+=]"
- big_gun_club_spirit_bc_tech_tt: "$bc_tech_research$: [?0.05|%+=]"
- big_gun_club_spirit_naval_battery_heavy_tt: "$naval_battery_heavy_research$: [?0.05|%+=]"
- 
- aviation_enthusiasts_spirit_cv_tech_tt: "$cv_tech_research$: [?0.1|%+=]"
- 
- cruiser_warfare_spirit_cl_tech_tt: "$cl_tech_research$: [?0.05|%+=]"
- cruiser_warfare_spirit_ca_tech_tt: "$ca_tech_research$: [?0.05|%+=]"
- cruiser_warfare_spirit_naval_battery_medium_tt: "$naval_battery_medium_research$: [?0.05|%+=]"
- 
- wolfpacks_spirit_ss_tech_tt: "$ss_tech_research$: [?0.1|%+=]"
- wolfpacks_spirit_naval_sub_equipment_tt: "$naval_sub_equipment_research$: [?0.05|%+=]"
- 
- integrated_designers_spirit_naval_firecontrol_tt: "$naval_firecontrol_research$: [?0.05|%+=]"
- integrated_designers_spirit_naval_engine_tt: "$naval_engine_research$: [?0.05|%+=]"
- integrated_designers_spirit_naval_antiair_tt: "$naval_antiair_research$: [?0.05|%+=]"
- integrated_designers_spirit_naval_battery_light_tt: "$ss_tech_research$: [?0.05|%+=]"
- integrated_designers_spirit_naval_battery_medium_tt: "$naval_battery_medium_research$: [?0.05|%+=]"
- integrated_designers_spirit_naval_battery_heavy_tt: "$naval_battery_heavy_research$: [?0.05|%+=]"
- integrated_designers_spirit_naval_shell_design_tt: "$naval_shell_design_research$: [?0.05|%+=]"
- 
- industrial_destruction_spirit_heavy_air_tt: "$heavy_air_research$: [?0.05|%+=]"
- industrial_destruction_spirit_cat_strategic_destruction_tt: "$cat_strategic_destruction_research$: [?0.05|%+=]"
- 
- dive_bombing_spirit_cas_bomber_tt: "$cas_bomber_research$: [?0.05|%+=]"
- dive_bombing_spirit_cat_battlefield_support_tt: "$cat_battlefield_support_research$: [?0.05|%+=]"
- 
- material_destruction_spirit_tactical_bomber_tt: "$tactical_bomber_research$: [?0.05|%+=]"
- material_destruction_spirit_cat_operational_integrity_tt: "$cat_operational_integrity_research$: [?0.05|%+=]"
- 
- industry_liasons_spirit_air_equipment_tt: "$air_equipment_research$: [?0.03|%+=]"
- 
-hydro_tt: "Energy produced with Water"
-ENERGY_INPUT_HYDRO_TEXT_TT: "This is the amount of Hydroplants. They use §CWater§! to produce electricity and as such are the most cost efficient source of energy. They cannot be normally built."
-ENERGY_PRODUCED_COAL_TEXT_TT: "Energy produced with Coal"
-ENERGY_PRODUCED_FUEL_TEXT_TT: "Energy produced with Fuel"
-ENERGY_PRODUCTION_TEXT_TT: "Total Energy production"
-ENERGY_PRODUCTION_TITLE_TT: "Energy is produced by §YPower Plants§! which can be either §CHydro§! or §OThermal§!. The latter type needs §YCoal§! or §YFuel§! to operate."
-power_plant_icon_tt: "This is the amount of §OThermal§! §YPower Plants§! you currently posses. They can be built like any other building. They consume §YCoal§! or §YFuel§!. \n\nEnergy Production Capacity per §YPower Plant§!: [GetPowerPlantCapacity]£electricity_medium"
-ENERGY_CONSUMPTION_TITLE_TT: "Energy is constantly consumed by your nation. Required by every aspect of the economy, without sufficient energy, §Yproduction and construction§! can be seriously compromised."
-
-ENERGY_CIVILIAN_EFFICIENCY_TEXT_TT: "Your Civilian Factories are operating at [GetEnergyCostCiv] efficiency. You can §Yincrease or decrease§! the priority of energy allocation with the buttons on the right."
-ENERGY_CIVILIAN_INPUT_TEXT_TT: "This is how much energy your Civilian Factories need for §Yconstruction§!."
-ENERGY_CIVILIAN_INPUT_TEXT_TT_DELAYED: "[!civilian_1_click]"
-Civ_Energy_TT: "Civilian Energy Consumption\n\n[?t2|0] Civilian Factories: [?t|0]"
-
-
-ENERGY_MILITARY_EFFICIENCY_TEXT_TT: "Your Military Factories and Assemblies are operating at [GetEnergyCostMil] efficiency. You can §Yincrease or decrease§! the priority of energy allocation with the buttons on the right."
-ENERGY_MILITARY_INPUT_TEXT_TT: "This is how much energy your Military Factories and Assemblies need for §Yproduction§!."
-ENERGY_MILITARY_INPUT_TEXT_TT_DELAYED: "[!civilian_2_click]"
-Mil_Energy_TT: "Military Energy Consumption\n\n[?t_u] Military Factories: [?t]\n[?t2_u] Air Assemblies: [?t2]\n[?t3_u] Tank Assemblies: [?t3]\n[?t4_u] Engine Assemblies: [?t4]\n[?t5_u] Artillery Assemblies: [?t5]"
-
-
-ENERGY_NAVAL_EFFICIENCY_TEXT_TT: "Your Naval Dockyards and Shipyards are operating at [GetEnergyCostNav] efficiency. You can §Yincrease or decrease§! the priority of energy allocation with the buttons on the right."
-ENERGY_NAVAL_INPUT_TEXT_TT: "This is how much energy your Naval Dockyards and Shipyards need for §Yproduction§! and §Yrepairs§!."
-ENERGY_NAVAL_INPUT_TEXT_TT_DELAYED: "[!civilian_3_click]"
-Naval_Energy_TT: "Naval Energy Consumption\n\n[?t_u] Dockyards: [?t]\n[?t2_u] Capital Shipyards: [?t2]\n[?t3_u] Shipyards: [?t3]\n[?t4_u] Submarine Yards: [?t4]"
-
-
-
-ENERGY_CONVERSION_EFFICIENCY_TEXT_TT: "Your Refineries are operating at [GetEnergyCostRes] efficiency. You can §Yincrease or decrease§! the priority of energy allocation with the buttons on the right." 
-ENERGY_CONVERSION_INPUT_TEXT_TT: "This is how much energy your Refineries need to §Yproduce§!, §Ysynthesize§! and §Yconvert§! resources."
-ENERGY_CONVERSION_INPUT_TEXT_TT_DELAYED: "Resource Energy Consumption\n\n[?num_refinery_assigned@steel|Y0] out of [?num_refinery@steel] Steel Refineries: [?energy_cost_@steel]\n[?num_refinery_assigned@aluminium|Y0] out of [?num_refinery@aluminium] Aluminium Refineries: [?energy_cost_@aluminium]\n[?num_refinery_assigned@rubber|Y0] out of [?num_refinery@rubber] Rubber Refineries: [?energy_cost_@rubber]\n[?num_refinery_assigned@fuel|Y0] out of [?num_refinery@fuel] Fuel Refineries: [?energy_cost_@fuel]"
-
-prio_1: "Energy efforts can be prioritized and redirected. Assignments with higher priority will always try to be filled first. The spare will go to the rest in a stepwise manner."
-prio_2: "Energy efforts can be prioritized and redirected. Assignments with higher priority will always try to be filled first. The spare will go to the rest in a stepwise manner."
-prio_3: "Energy efforts can be prioritized and redirected. Assignments with higher priority will always try to be filled first. The spare will go to the rest in a stepwise manner."
-prio_1_tt: "§RLowest priority§!"
-prio_2_tt: "§YMiddle priority§!"
-prio_3_tt: "§GHighest priority§!"
 
 
 BI_steel_conversion_container_TT: "£resources_strip|5 §YSteel§! is produced by £refinery §YSteel Refineries§!, which demand £resources_strip|9 §YIron§!, £resources_strip|8 §YCoal§! and £electricity_small §YEnergy§!."
@@ -2526,10 +2495,11 @@ RUBBER_OUTPUT_TEXT_TT: "This is how much §Ototal§! £resources_strip|3 §YRubb
  LACK_OF_FUEL_2_TOOLTIP: "[!lack_of_fuel_bg_click][!lack_of_fuel_2_click]"
  LACK_OF_FUEL_3_TOOLTIP: "[!lack_of_fuel_bg_click][!lack_of_fuel_3_click]"
  
- DIFFICULTY_DESC: "Following countries have opened the Country Bonuses Window:\n[GetDifficultyUIOpenerEntry]"
+ DIFFICULTY_DESC: "Following countries have opened the Country Bonuses Window:\n[?global.player_adjusting_difficulty^0.GetNameWithFlag]\n[GetDifficultyUIOpener]"
  DIFFICULTY_DESC_ENTRY: "[?global.player_adjusting_difficulty^entry.GetNameWithFlag]\n[GetDifficultyUIOpener]"
  INVASION_WARNING_TEXT: "Forces of §Y[?notification_sender^i.GetNameWithFlag]§! have successfully conducted a §CNaval Invasion§! at [?notification_target^i.GetName]!"
  INVASION_WARNING_DISABLE: "No longer show Enemy Invasions with this popup. This can be reenabled in the notification settings in the Decision tab"
+ GARRISON_SHARING_DESC: "We have sent §Y[?notification_sender^i.GetNameWithFlag]§! a shipment of §YGarrison Equipment§! because their stockpile compared to their occupation needs is low. This is done automatically for all subjects and can be disabled in the §CSubjects Window§!."
  
  ai_global_map_radar_states_tooltip: "§RRed§!: preset radar states\n§GGreen§!: New dynamic radar states\n§CBlue§!: radar added by effects / focus / event"
  ai_global_map_front_states_tooltip: "§RRed§!: front states\n§GGreen§!: nearby front states (100px)\n§CBlue§! nearby front states (150px)"
@@ -2549,7 +2519,7 @@ RUBBER_OUTPUT_TEXT_TT: "This is how much §Ototal§! £resources_strip|3 §YRubb
  MAIN_MENU_DLC_AAT: "§YArms Against Tyranny§!\n\nGain access to the §YInternational Equipment Market§! as well as to §YMilitary Industrial Organisation§!. While the Market is barely modable and thus mostly unchanged compared to Vanilla, the MIOs have been adjusted with BICE specific trees."
  MAIN_MENU_DLC_NSB: "§YNo Step Back§!\n\nGain access to a custom §YTank Designer§!, vastly expanded compared to vanilla."
  
- MAIN_MENU_STEAM_PREVIOUS_LINK:0 "§Chttps://steamcommunity.com/sharedfiles/filedetails/?id=3688379334§! "
+ MAIN_MENU_STEAM_PREVIOUS_LINK:0 "§Chttps://steamcommunity.com/sharedfiles/filedetails/?id=3677835361§! "
  MAIN_MENU_STEAM_TEST_LINK:0 "§Chttps://steamcommunity.com/sharedfiles/filedetails/?id=1851181613§! "
  MAIN_MENU_DISCORD_LINK:0 "§Chttps://discord.gg/kYYbrAA§!"
  MAIN_MENU_GUIDE_LINK:0 "§Chttps://steamcommunity.com/sharedfiles/filedetails/?id=2366487639§!"
@@ -2557,7 +2527,7 @@ RUBBER_OUTPUT_TEXT_TT: "This is how much §Ototal§! £resources_strip|3 §YRubb
  
  MAIN_MENU_NO_UPDATES: "This workshop will remain on the 1.16.10 HOI4 version until PDX is done with their post-launch updates for 'No Compromise, No Surrender'. If you want to play BICE on the new patch use the Test Version."
  MAIN_MENU_EXPECT_UPDATES: "Expect frequent updates in the near future depending on PDX - if they release an update a BICE update may follow shortly after. Save your files locally if you want to continue savegames."
- MAIN_MENU_PREVIOUS_VERSION: "Previous version, BlackICE 10.0.12 for HOI4 1.17.4:\n$MAIN_MENU_STEAM_PREVIOUS_LINK$"
+ MAIN_MENU_PREVIOUS_VERSION: "Previous version, BlackICE 9.2.0 for HOI4 1.16.10:\n$MAIN_MENU_STEAM_PREVIOUS_LINK$"
  MAIN_MENU_NATO_ICONS: "The setting for NATO / Toy icons has changed. Please check that you are running your preferred settings."
  MAIN_MENU_OVERVIEW: "This update introduces a reworked industry system. These new systems consist of new resources, technologies, buildings and mechanics, allowing for a more immersive industrial simulation. The lack of resources or refining capacity can cripple your war effort, to avoid that and assist you with the new version let us take a quick look at BICE Industry Rework."
  MAIN_MENU_FOOD: "Secure §YFood§! by conquest or set up stable imports to automatically produce §YRations§!, consumed daily by both your population and your armed forces. Consistent income is required as each day a percentage of our stockpiled Rations §Rdecay§!. Running out of Rations increases the §RLack of Food§! modifier, displayed in the §CPolitical tab§!."
@@ -2593,8 +2563,8 @@ RUBBER_OUTPUT_TEXT_TT: "This is how much §Ototal§! £resources_strip|3 §YRubb
  alert_food_deficit_desc: "\n§YCurrent Penalties from Lack of Food:§!"
  
  alert_energy_lack_capacity: "§YLack of Power Plants§!"
- alert_energy_lack_capacity_desc: "We do not have sufficient capacity to produce enough §YEnergy§! for our current demand. Construct additional §YPower Plants§! to alleviate the issue."
- alert_energy_lack_capacity_need: "\nWe need [?need|Y0] additional §YPower Plants§! to fill our current needs."
+ alert_energy_lack_capacity_desc: "We do not have sufficient capacity to produce enough §YEnergy§! for our current demand. Construct additional §YPower Plants§! or repair existing ones to alleviate the issue."
+ alert_energy_lack_capacity_need: "\nWe need [?need|Y0] additional §YPower Plants§! to fill our current need of [?def|R0]"
  alert_energy_lack_capacity_penalties: "\n§YCurrent Penalties from Lack of Energy:§!"
  alert_energy_lack_civilian: "[?token:production_speed_buildings_factor.GetTokenLocalizedKey]: [?lack_of_energy@energy_civilian|+%]"
  alert_energy_lack_military: "[?token:industrial_capacity_factory_factor.GetTokenLocalizedKey]: [?lack_of_energy@energy_military|+%]"
@@ -2627,7 +2597,17 @@ RUBBER_OUTPUT_TEXT_TT: "This is how much §Ototal§! £resources_strip|3 §YRubb
  power_plant_tooltip: "§Y[?token:power_plant.GetTokenLocalizedKey]§!\n[!power_plant_click]"
  hydro_power_tooltip: "§Y[?token:hydro_power.GetTokenLocalizedKey]§!\n[!hydro_power_click]"
  shipyard_capital_building_tooltip: "§Y[?token:shipyard_capital_building.GetTokenLocalizedKey]§!\n[!shipyard_capital_building_click]"
- research_centre_building_tooltip: "§YResearch Centre§!\nResearch Centres provide your Nation with £tech_mod §YResearch Slots§!. They can be gained by §YFocuses§! and §YEvents§!. Loosing a State with a §YResearch Centre§! will result in the loss of a £tech_mod §YResearch Slot§!. \n\n£trigger_no This building is §Runbuildable.§!"
+ research_centre_building_tooltip: "§YResearch Centre§!\nResearch Centres provide your Nation with £tech_mod §YResearch Slots§!. They can be gained by §YFocuses§! and §YEvents§!. Loosing a State with a §YResearch Centre§! will result in the loss of a £tech_mod §YResearch Slot§!.\n\n£trigger_no This building is §Runbuildable.§!"
+ storage_tooltip: "§Y[?token:storage.GetTokenLocalizedKey]§!\n[!storage_click]"
+ storage_capacity: "\nStorage Capacity:\n    One of:\n"
+ storage_capacity_value_rubber: "        £resources_strip|3 Rubber: [?global.storage_capacity_mult@rubber|Y0]"
+ storage_capacity_value_steel: "        £resources_strip|5 Steel: [?global.storage_capacity_mult@steel|Y0]"
+ storage_capacity_value_aluminium: "        £resources_strip|2 Aluminium: [?global.storage_capacity_mult@aluminium|Y0]"
+ storage_capacity_value_tungsten: "        £resources_strip|4 Tungsten: [?global.storage_capacity_mult@tungsten|Y0]"
+ storage_capacity_value_chromium: "        £resources_strip|6 Chromium: [?global.storage_capacity_mult@chromium|Y0]"
+ storage_capacity_value_iron: "        £resources_strip|9 Iron: [?global.storage_capacity_mult@iron|Y0]"
+ storage_capacity_value_bauxite: "        £resources_strip|7 Bauxite: [?global.storage_capacity_mult@bauxite|Y0]"
+ storage_capacity_value_coal: "        £resources_strip|8 Coal: [?global.storage_capacity_mult@coal|Y0]"
  
  building_unbuildable_tooltip: "\n£trigger_no This building is §Runbuildable.§!" 
  building_requirement_tooltip: "§RRequires Technology ([?tech.GetTokenLocalizedKey])§!"
@@ -2760,9 +2740,9 @@ tR01120:0 "[?t|R0=]"
 totalvols0Y5793:0 "[?total_vols|0Y]"
 change06234:0 "[?change|0+=]"
 t09938:0 "[?t|%0=-]"
-t0R6456:0 "[?t|%0R=]"
-t0G1578:0 "[?t|%0G=]"
-t0Y8772:0 "[?t|%0Y]"
+t0R6456:0 "[?modifier@minimum_training_level|%0R=]"
+t0G1578:0 "[?modifier@minimum_training_level|%0G=]"
+t0Y8772:0 "[?modifier@minimum_training_level|%0Y]"
 ROOTuinumbuildingownedvarparent08396:0 "[?ROOT.ui_num_building_owned@var:parent|0]"
 ROOTuinumbuildingoccupiedvarparent04582:0 "[?ROOT.ui_num_building_occupied@var:parent|0]"
 t06525:0 "[?t|=0+]"
@@ -4000,13 +3980,8 @@ GetTTIconEffectsourceGetTokenLocalizedKeytemp2131:0 "[GetTTIconEffect] [?source.
  ai_difficulty_speed_75: "£attacker_speed_texticon  Non-Combat Division Speed: §G+75%§!"
  ai_difficulty_3_tooltip: "Allow AI to design §YLand Equipment Variants§!\nGain acess to §YArmor§! and §YAircraft§! technologies §Y6§! months earlier"
  ai_difficulty_4_tooltip: "Allow AI to design §YLand§! and §YAir Equipment Variants§!\nGain acess to §YArmor§! and §YAircraft§! technologies §Y12§! months earlier"
- GAIN_TEMPLATE: "Receive the §Y$NAME$§! division template containing the following:"
+
  
- TEMPLATE_SUPPORT: "    $UNIT$"
- TEMPLATE_REGIMENT: "    §Y$AMOUNT$x§! $UNIT$"
- create_unit_in: "Create §Y[Root.GetAdjective]§! unit in §Y[This.GetName]§!"
- SPAWN_UNIT: "Create §G$AMOUNT$§! §Y[Root.GetAdjective]§! units with the aforementioned template"
- SPAWN_UNIT_WITH_STATS: "Create §G$AMOUNT$§! §Y[Root.GetAdjective]§! units with the aforementioned template, with [?$XP$|%0Y] Experience and [?$EQ$|%0Y] Equipment."
  SELECTED_EXILE_LEGITIMACY: "Legitimacy: §Y[?legitimacy_value|0]§!"
  SUBJECT_GARRISON_NUM_OCCUPIED: "[?average_amount]"
  SUBJECT_GARRISON_NUM_RESISTANCE: "[?mtth:resistance_average|%%0]"
@@ -4027,3 +4002,21 @@ GetTTIconEffectsourceGetTokenLocalizedKeytemp2131:0 "[GetTTIconEffect] [?source.
  SUBJECT_GARRISON_BALANCE_TT: "Garrison Equipment in stock: [?num_equipment@garrison_equipment|0]\n\nDesired Garrison Equipment Buffer: [?garrison_equipment_target|0]\n    - Garrison Equipment Buffer: [?garrison_share_buffer?0.25|%Y0]"
  SUBJECT_GARRISON_BUFFER_TT: "§Y[This.GetNameDefCap]§! will request §YGarrison Equipment§! until they have this much equipment in stock compared to in Garrisons."
  SUBJECT_GARRISON_BUFFER_OVERLORD_TT: "We will send §YGarrison Equipment§! to our subjects as long as we have more than this much equipment in stock compared to our Garrisons."
+
+ INFO_TOOLTIP_DIVISION_DESIGNER: "§CDivision Design§!\n\n - Combat Width of all terrain is §Y75§! + §Y25§! for each direction, meaning that §Y25§! and §Y37.5§! width templates are recommended.\n\n - There can be up to §Y10§! Support Companies, but as they reduce §YOrganisation§! it might not always be wise to fill them all.\n\n - Some Support Companies have different variants using different equipments, for example using §YCars§! or §YMotorized Equipment§! instead of being on foot or horse. They can be researched in the §YSupport Tech Tab§! and provide better bonuses and maximum speed.\n\n - A Division requiring fuel suffers §Yharsh penalties§! to its stats and speed when it receives none. The main §YInfantry§! template should thus not need fuel unless its guaranteed there wont be shortages."
+ INFO_TOOLTIP_PRODUCTION: "§CEquipment Production§!\n\n -"
+ 
+ NOTIFICATION_DISABLE: "Disable this notification"
+ NOTIFICATION_DISABLE_DESC: "Disables this notification until it is reenabled again in the §YDecision Tab§!"
+ SHOW_EVENT_SETTINGS: "§YShow Notification Settings§!"
+ 
+ unit_leader_infantry_assign_logistics: "Select a Unit Leader to receive 400 XP and the following:"
+ unit_leader_infantry_assign_logistics_value: "£logistics_texticon +1 Logistics"
+ unit_leader_armor_assign_attack: "Select a Unit Leader to receive 400 XP and the following:"
+ unit_leader_armor_assign_attack_value: "£attack_texticon +1 Attack"
+ unit_leader_assign_trait: "Select a Unit Leader to receive the following trait and 400 XP:" 
+ unit_leader_assign_war_games: "Select a Unit Leader to lead the following exercise:"
+ SELECT_UNIT_LEADER_LIST_TT: "[!select_leader_click_enabled]\n[!select_leader_click]"
+ 
+ REQUEST_ARMOR_TOOLTIP: "[!flag_click_enabled][!flag_click]"
+ REQUEST_ARMOR_DESC: "§YRequest Foreign Armor Research§!"

@@ -134,6 +134,8 @@
  POL_volunteer_corps:0 "Volunteer Corps"
  POL_volunteer_corps_desc:0 "Freedom cannot be enforced by the unwilling, or it would become a travesty. Those who take arms for liberty by choice must be given the means to do so, however."
  POL_militarism_focus:0 "Polish Militarism"
+ POL_never_surrender: "Poland is not yet lost"
+ POL_never_surrender_desc: ""
  POL_authoritarianism_focus:0 "Authoritarianism"
  POL_polish_revanchism_focus:0 "Polish Revanchism"
  POL_internationalism_focus:0 "Internationalism"

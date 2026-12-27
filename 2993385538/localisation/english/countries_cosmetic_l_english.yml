@@ -740,8 +740,8 @@
  ECU_SOA_communism_DEF:0 "South America"
  ECU_SOA_communism_ADJ:0 "South America"
  
- CZE_reichskommissariat:0 "Böhmen und Mähren"
- CZE_reichskommissariat_DEF:0 "Böhmen und Mähren"
+ CZE_reichskommissariat:0 "Protektorat Böhmen und Mähren"
+ CZE_reichskommissariat_DEF:0 "Protektorat Böhmen und Mähren"
  
  SIA_thailand_fascism: "Thailand"
  SIA_thailand_fascism_DEF: "Thailand"

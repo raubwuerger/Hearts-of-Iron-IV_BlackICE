@@ -228,7 +228,7 @@
  alert_out_of_fuel_delayed_subentry_navy_torpedo: "Submarine Torpedo Attack: $NAVAL_TORPEDO_PENALTY|R1%$"
  alert_headquarter_admiral_instant: "An admiral can be assigned to the naval headquarter(s):"
  alert_headquarter_admiral_location: "  $LOCATION|Y$"
- alert_headquarter_admiral_delayed: "Assign an admiral to increase effectivness of §YTask Forces§! operating within the range of Naval Headquarters"
+ alert_headquarter_admiral_delayed: "Assign an admiral to increase effectiveness of §YTask Forces§! operating within the range of Naval Headquarters"
  alert_lack_of_power_instant:"§HInsufficient Machine Tools§!"
  alert_lack_of_power_delayed_header:"We have $COAL|R$£resources_strip|4 Tungsten \nOur Industry currently has access to $PERCENTAGE|.0H%$ of their required tools leading to the following effects:"
  alert_lack_of_power_delayed_civ:"Each £civ_factory Civilian Factory provides $VALUE|H$ £civ_factory_output  less and the Construction Speed modifier is reduced by $PERCENTAGE|.0R%$"

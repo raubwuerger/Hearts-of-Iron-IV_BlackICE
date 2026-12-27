@@ -4151,3 +4151,7 @@ britain.58.t:	"Großbritannien verliert Territorium – [?lost_colony_state.GetN
 britain.58.d:	"Wir haben den Staat [?lost_colony_state.GetName] an Formationen von [From.GetNameDef] verloren, was dazu führt, dass unsere verbleibenden Kolonien an unserer Fähigkeit zweifeln, sie vor feindlichen Kräften zu schützen."
 britain.58.b:	"Kamera zu [?lost_colony_state.GetName] bewegen"
 GER_eastern_front_winter:	"Auf den langen Krieg vorbereiten"
+JAP_warlords_will_join:0	"Chinesische Kriegsherren mit einer Unterstützung von über §Y30 % £fascism für den Faschismus§! werden versuchen, sich unserem Krieg gegen [CHI.GetName] anzuschließen."
+usa.102.t:	"Wiederinsetzung von [FRA.GetNameDef]"
+usa.102.desc:	"Nachdem Paris und weite Teile des Landes befreit sind, ist es an der Zeit, [FRA.GetNameDef] unter der Führung von [FRA.GetLeader] offiziell wieder einzusetzen. [ENG.GetNameDefCap], [SOV.GetNameDef] und [USA.GetNameDef] haben die französische Provisorische Regierung offiziell als die Regierung Frankreichs anerkannt und erwarten sie heute in Paris, um ihnen das befreite Land zu übergeben."
+news.134.b:	"Es lebe Frankreich!"

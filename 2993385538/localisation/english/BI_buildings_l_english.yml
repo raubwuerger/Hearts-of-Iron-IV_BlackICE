@@ -24,7 +24,7 @@
  storage: "Resource Storage"
  storage_plural: "Resource Storages"
  storage_desc: "This building provides the state with means to store §YResources§!. After its construction it can be assigned to §Y1§! specific resource.$storage_effect$"
- storage_effect: "\n\nMax Level: §Y1§!\nBuilding Health: §Y1§!\nInfrastructure Effect: §GYes§!\n\nStorage Capacity: §Y+50§! units of §YImport§!"
+ storage_effect: "\n\nMax Level: §Y1§!\nBuilding Health: §Y1§!\nInfrastructure Effect: §GYes§!"
  
  farm:0 "Industrial Farm"
  farm_plural:0 "Industrial Farms"
@@ -34,7 +34,7 @@
  food_storage: "Food Storage"
  food_storage_plural: "Food Storages"
  food_storage_desc: "This building provides the state with means to store §YFood§!.$food_storage_effect$"
- food_storage_effect: "\n\nMax Level: §Y4§!\nBuilding Health: §Y1§!\nInfrastructure Effect: §GYes§!\n\nStorage Capacity (K): §Y+300.00§!"
+ food_storage_effect: "\n\nMax Level: §Y4§!\nBuilding Health: §Y1§!\nInfrastructure Effect: §GYes§!\n\nStorage Capacity (K): §Y+300.00§!\nFood Rations Decay: §G-10%§! applied multiplicatively"
  
  power_plant: "Power Plant"
  power_plant_plural: "Power Plants"

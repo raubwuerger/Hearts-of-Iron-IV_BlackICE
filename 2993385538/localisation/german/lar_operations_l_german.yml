@@ -821,3 +821,5 @@ lar_operative_event.105.desc:	"Feindliche Agenten, die sich unrechtmäßig auf d
 lar_operative_event.106.t:	"Militärattaché getötet!"
 lar_operative_event.106.desc:	"Feindliche Agenten, die unrechtmäßig auf dem Gebiet von [?FROM.attache_target@ROOT.GetNameDef] operieren, haben unseren Militärattaché getötet!"
 lar_operative_event.105.tt:	"Der Attaché wird sich in [?FROM.operation_target_attache_damage@ROOT|Y0] Tagen von seinen Verletzungen erholt haben."
+lar_operative_event.20.t:	"Vorgang abgeschlossen"
+lar_operative_event.20.desc:	"Der Vorgang "[?operation_type.GetTokenLocalizedKey]" wurde abgeschlossen."

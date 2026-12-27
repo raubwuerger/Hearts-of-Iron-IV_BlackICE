@@ -49,7 +49,7 @@
  TRADE_ROUTE_DELIVERY_TYPE_LOCKED:0 "§RDelivery blocked§!"
  TRADE_ROUTE_DELIVERY_TYPE_LAND:0 "§TDelivering $VAL|H$ by §Hland§!§!"
  TRADE_ROUTE_DELIVERY_TYPE_SEA:0 "§TDelivering $VAL|H$ by §Hsea§! using $CON|H$ convoys out of the $TOT|H$ needed.§!"
- CONVOYS_USAGE_DESC:1 "§TWe have $TOT|H$ convoys.\nUsed total: $USED|H$\nUse/Need:\n - For naval invasion battle plans: $INVASION_USE|H$/$INVASION_NEED|H$\n - For transferring troops: $TRANSFER_USE|H$/$TRANSFER_NEED|H$\n - For trade: $TRADE_USE|H$/$TRADE_NEED|H$\n - For supply: $SUPPLY_USE|H$/$SUPPLY_NEED|H$\n$UNDERWAY_REPLENISHMENT_IF_UNLOCKED$Remains unused: $LEFT|H$§!"
+ CONVOYS_USAGE_DESC:1 "§TWe have $TOT|H$ convoys.\nUsed total: $USED|H$\nUse/Need:\n - For naval invasion battle plans: $INVASION_USE|H$/$INVASION_NEED|H$\n - For transferring troops: $TRANSFER_USE|H$/$TRANSFER_NEED|H$\n - For trade: $TRADE_USE|H$/$TRADE_NEED|H$\n - For lend-lease: $LENDLEASE_USE|H$/$LENDLEASE_NEED|H$\n - For supply: $SUPPLY_USE|H$/$SUPPLY_NEED|H$\n$UNDERWAY_REPLENISHMENT_IF_UNLOCKED$Remains unused: $LEFT|H$§!"
  CONVOYS_USAGE_UNDERWAY_REPLENISHMENT: " - For underway replenishment: $CONVOY_USE|0H$/$CONVOY_NEED|0H$\n"
  CONVOYS:0 "Convoys"
  NO_IMPORT_TO_CANCEL: "§RCannot cancel imports of $RESOURCE|H$ since nothing is imported.§!"

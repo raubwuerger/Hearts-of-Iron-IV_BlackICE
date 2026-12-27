@@ -1,0 +1,27 @@
+﻿l_english:
+ GAIN_TEMPLATE: "Receive the §Y$NAME$§! division template containing the following:"
+ GAIN_TEMPLATE_LOCKED: "Receive the £locked_small §Y$NAME$§! division template containing the following:"
+ TEMPLATE_SUPPORT: "    $UNIT$"
+ TEMPLATE_REGIMENT: "    §Y$AMOUNT$x§! $UNIT$"
+ create_unit_in: "Create §Y[Root.GetAdjective]§! unit in §Y[This.GetName]§!"
+ SPAWN_UNIT: "Create §G$AMOUNT$§! §Y[Root.GetAdjective]§! units with the aforementioned template"
+ SPAWN_UNIT_WITH_STATS: "Create §G$AMOUNT$§! §Y[Root.GetAdjective]§! units with the aforementioned template, with [?$XP$|%0Y] Experience and [?$EQ$|%0Y] Equipment."
+ SPAWN_UNIT_WITH_STATS_AND_MODS: "Create §G$AMOUNT$§! §Y[Root.GetAdjective]§! units with the aforementioned template, with [?$XP$|%0Y] Experience and [?$EQ$|%0Y] Equipment, as well as the following modifiers:\n"
+ SPAWN_UNIT_WITH_STATS_AND_TEMPLATE: "Create §G$AMOUNT$§! §Y[Root.GetAdjective]§! units with the '§Y$TEMPLATE$§!' template, with [?$XP$|%0Y] Experience and [?$EQ$|%0Y] Equipment."
+ SPAWN_UNIT_WITH_STATS_IN_STATE: "Create §G$AMOUNT$§! §Y[Root.GetAdjective]§! units in §Y[?$STATE$.GetName]§! with the aforementioned template, with [?$XP$|%0Y] Experience and [?$EQ$|%0Y] Equipment."
+ SPAWN_UNIT_WITH_STATS_AND_TEMPLATE_IN_STATE: "Create §G$AMOUNT$§! §Y[Root.GetAdjective]§! units in §Y[?$STATE$.GetName]§! with the '§Y$TEMPLATE$§!' template, with [?$XP$|%0Y] Experience and [?$EQ$|%0Y] Equipment."
+ SPAWN_AIR_UNIT: "Creates an air squadron with §Y$AMOUNT$§! $CREATOR$ §Y$TYPE$§!"
+ CHANGE_TEMPLATE: "Change division template of units using §Y$OF$§! to §Y$TO$§!"
+ CHANGE_TEMPLATE_OF_UNIT: "Change division template of §Y$OF$§! to §Y$TO$§!"
+ DELETE_UNIT: "Disbands §Y$UNIT$§!"
+ DAMAGE_UNITS: "Damages enemy units in §Y[$STATE$.GetName]§!:\n    Organization: [?$ORG$|%R0]\n    Strength: [?$STR$|%R0]"
+ CHANCE_TOOLTIP_TITLE: "\n§YThe following will increase our Success Chance:§!"
+ CHANCE_TOOLTIP: "$trigger$ $condition$: [?$outcome$|%%G=0]"
+ 
+ UNIT_LEADER_BECOME_MARSHAL_WITH_STATS: "§Y$character$§! becomes a Field Marshal with:\n £experience_neutral_texticon  [?$skill$|+0]  £trait_attack [?$attack_skill$|+0]  £trait_defense [?$defense_skill$|+0]  £trait_planning [?$planning_skill$|+0]  £trait_logistics [?$logistics_skill$|+0]"
+ UNIT_LEADER_BECOME_ARMY_WITH_STATS: "§Y$character$§! becomes a General with:\n £experience_neutral_texticon  [?$skill$|+0]  £trait_attack [?$attack_skill$|+0]  £trait_defense [?$defense_skill$|+0]  £trait_planning [?$planning_skill$|+0]  £trait_logistics [?$logistics_skill$|+0]"
+ UNIT_LEADER_BECOME_NAVY_WITH_STATS: "§Y$character$§! becomes an Admiral with:\n £experience_neutral_texticon  [?$skill$|+0]  £trait_attack [?$attack_skill$|+0]  £trait_defense [?$defense_skill$|+0]  £trait_maneuvering [?$maneuvering_skill$|+0]  £trait_coordination [?$coordination_skill$|+0]"
+ 
+ UNIT_LEADER_REMOVE_ARMY_WITH_STATS: "stops being a General. Currently he has: $ARMY_LEADER_STATS_SHORT$"
+ ARMY_LEADER_STATS_SHORT: "£experience_neutral_texticon [?skill|+0]  £trait_attack [?attack_level|+0]  £trait_defense [?defense_level|+0]  £trait_planning [?planning_level|+0]  £trait_logistics [?logistics_level|+0]"
+ 

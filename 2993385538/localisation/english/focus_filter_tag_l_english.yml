@@ -1,5 +1,5 @@
 ﻿l_english:
- FOCUS_ALTERNATE_ICONS:0 "§0Alternate Icons§!"
+ FOCUS_ALTERNATE_ICONS:0 "§YAlternate Icons§!"
  FOCUS_FILTER_POLITICAL:0 "Political"
  FOCUS_FILTER_POLITICS: "Political"
  FOCUS_FILTER_RESEARCH:0 "Research"
@@ -7,6 +7,9 @@
  FOCUS_FILTER_AIRFORCE:0 "Air Force"
  FOCUS_FILTER_ARMY:0 "Army"
  FOCUS_FILTER_NAVY:0 "Navy"
+ FOCUS_FILTER_AIR_XP:0 "Air Experience"
+ FOCUS_FILTER_ARMY_XP:0 "Army Experience"
+ FOCUS_FILTER_NAVY_XP:0 "Navy Experience"
  FOCUS_FILTER_CP:0 "Command Power"
  FOCUS_FILTER_FORTIFICATION:0 "Fortification"
  FOCUS_FILTER_ICCOST_REDUCTION:0 "Build IC Cost Reduction"

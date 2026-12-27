@@ -9,7 +9,7 @@
  Arab_oil_Found_tt:0 "Oil Found!"
  Arab_invite:0 "Invite [Root.GetName]"
  Arab_invite_desc:0 "We will send an invitation to [Root.GetName] to join the Arab League"
- Arab_invite_build:0 "sponser building projects in [Root.GetName]"
+ Arab_invite_build:0 "Sponsor building projects in [Root.GetName]"
  Arab_invite_build_desc:0 "It seems that [Root.GetName] is intrested in the Arab League but will need us to sweeten the deal somehow"
  Arab_invite_bribe:0 "Supply Arms to [Root.GetName]"
  Arab_invite_bribe_desc:0 "It seems that [Root.GetName] is intrested in the Arab League but will need us to sweeten the deal somehow"
@@ -36,8 +36,8 @@
   BMP_hunt_Riots_West:0 "Hunt down the rioters in the West Bank"
   BMP_hunt_Riots_gaza:0 "Hunt down the rioters in Gaza"
   BMP_hunt_Riots_israel:0 "Hunt down the rioters in Palestine"
-  Arab_riot_aid:0 "Aid our Arab brethern in the riots"
-  Arab_riot_aid_desc:0 "Too long have our brethern suffered under British rule, we shall lend our support and bring down the Mandate"
+  Arab_riot_aid:0 "Aid our Arab brethren in the riots"
+  Arab_riot_aid_desc:0 "Too long have our brethren suffered under British rule, we shall lend our support and bring down the Mandate"
   BMP_Irgun_raids:0 "Suspected Irgun activity"
   BMP_Police_Patrol:0 "Strengthen Police Patrols"
   BMP_Police_Patrol_desc:0 "There has been some underground activity since the signing of the white papers, we may need extra police to handle any trouble"
@@ -55,7 +55,7 @@
   axis_arab_operatives:0 "Establish a taskforce for the Middle East"
   axis_arab_operatives_desc:0 "Our presence in Arab nations is low and the imperials control almost all of the oil, our new taskforce shall seek to change this\n (§HTaking this decision will open up a path of desicions allowing an attempt to gain power in the Arab states§!)"
   axis_arab_infiltrate:0 "Send operatives to infiltrate [From.GetName]"
-  axis_arab_infiltrate_desc:0 "Our trained operatives will intergrate themselves into [From.GetName] society"
+  axis_arab_infiltrate_desc:0 "Our trained operatives will integrate themselves into [From.GetName] society"
   axis_arab_training:0 "Offer training to the [From.GetName] military"
   axis_arab_training_desc:0 "Our modern military is vasty superior to [From.GetName]'s so they will glady accept our help"
   axis_arab_establish:0 "Establish an embassy in [From.GetName]"
@@ -71,15 +71,15 @@
   axis_arab_ally_desc:0 "With our relationship stronger than either now is the time to form a new ally"
   axis_white_tt:0 "The British must not have signed the white papers"
   GER_help_per:0 "Aid Persian Industry"
-  GER_help_per_desc:0 "The Iranian People have delevoped a friendship with our great nation and have benefited greatly from our intial investments, perhapes aiding them further will provide a long term ally?"
+  GER_help_per_desc:0 "The Iranian People have developed a friendship with our great nation and have benefited greatly from our intiial investments, perhaps aiding them further will provide a long term ally?"
   ITA_help_per:0 "Aid Persian Industry"
-  ITA_help_per_desc:0 "The Iranian People have delevoped a friendship with our great nation, perhapes aiding them further will provide a long term ally?"
+  ITA_help_per_desc:0 "The Iranian People have developed a friendship with our great nation, perhapes aiding them further will provide a long term ally?"
   
   #ENG
   ENG_operation_exporter:0 "Operation Exporter"
   ENG_operation_exporter_desc:0 "A British Bristol Blenheim bomber crew, flying a reconnaissance mission over Palmyra in central Syria, spotted a Junkers Ju 90 transport taking off, with more German and Italian aircraft seen later that day; an attack on the airfield was authorised later that evening"
   #IRAQ
-  IRQ_smuggle_oil_bag:0 "Smuggle Oil from Bagdad"
+  IRQ_smuggle_oil_bag:0 "Smuggle Oil from Baghdad"
   IRQ_smuggle_oil_bag_desc:0 "The English are taking Oil that is rightfully ours, thankfully with the power of Bureaucracy we can ensure some shipments are 'delayed' with almost no risk of being caught"
   IRQ_smuggle_oil_mos:0 "Smuggle Oil from Mosul"
   IRQ_smuggle_oil_mos_desc:0 "The English are taking Oil that is rightfully ours, thankfully with the power of Bureaucracy we can ensure some shipments are 'delayed' with almost no risk of being caught"
@@ -87,7 +87,7 @@
   #IEA
   IEA_resist:0 "Resist the Imperialists"
   YEM_aid_ITA:0 "Aid the Italian's"
-  YEM_aid_ITA_desc:0 "Because of the Italian support with the Treaty of San'a in recognition of our claims over Aden, a number of our fighters wish to aid them in their war against the Ethopians"
+  YEM_aid_ITA_desc:0 "Because of the Italian support with the Treaty of San'a in recognition of our claims over Aden, a number of our fighters wish to aid them in their war against the Ethiopians"
   
   #Iranian
   develop_seman_steel_deposits:0 "Develop Seman Steel Deposits"
@@ -96,7 +96,7 @@
   PER_train_command_max:0 "Improve Our Max Command"
   PER_train_training:0 "Improve Our Training"
   PER_seize_oil:0 "Seize the Oil Fields"
-  FRA_recall_trainers:0 "Recall Military Personel from Iran"
+  FRA_recall_trainers:0 "Recall Military Personnel from Iran"
   FRA_recall_trainers_desc:0 "With the threat of war looming we can no longer afford to have our military train others in far away places"
   
   
