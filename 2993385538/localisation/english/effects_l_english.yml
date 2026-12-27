@@ -133,7 +133,7 @@
  EFFECT_SEND_EQUIPMENT_NO_SORT:0 "Send $AMOUNT|Y$ of $EQUIPMENT_NAME|Y$ to $COUNTRY|Y$."
  EFFECT_SEND_EQUIPMENT_NEW:0 "Send $AMOUNT|Y$ of $EQUIPMENT_NAME|Y$ to $COUNTRY|Y$. New ones go first."
  EFFECT_SEND_EQUIPMENT_OLD:0 "Send $AMOUNT|Y$ of $EQUIPMENT_NAME|Y$ to $COUNTRY|Y$. Old ones go first."
- EFFECT_SEND_EQUIPMENT_FRACTION:0 "Send $FRACTION|Y1%$ of all stockpile to $COUNTRY|Y$."
+ EFFECT_SEND_EQUIPMENT_FRACTION:0 "Send $FRACTION|Y1%$ of all equipment stockpile to $COUNTRY|Y$."
  EFFECT_ADD_RESOURCE:0 "Add production of $RESOURCE|H$ in $STATE$."
  EFFECT_REMOVE_RESOURCE:0 "Remove production of $RESOURCE|H$ in $STATE$."
  EFFECT_ADD_TEMPORARY_RESOURCE:0 "Add production of $RESOURCE|H$ in $STATE$ for $DAYS|H$ days."
@@ -214,10 +214,10 @@
  NO_EFFECT:0 "Nothing happens"
  EFFECT_ADD_COUNTRY_LEADER_TRAIT:0 "$LEADER|H$ gains: $TRAIT$"
  EFFECT_REMOVE_COUNTRY_LEADER_TRAIT:0 "$LEADER|H$ loses: $TRAIT$"
- EFFECT_ADD_EQUIPMENT_TO_STOCKPILE_FOREIGN_PRODUCER:0 "$AMOUNT|Y*$ units of $PRODUCER$ $EQUIPMENT|Y$ are added to the national stockpile."
- EFFECT_REMOVE_EQUIPMENT_FROM_STOCKPILE_FOREIGN_PRODUCER:0 "$AMOUNT|Y*$ units of $PRODUCER$ $EQUIPMENT|Y$ are removed from the national stockpile."
- EFFECT_ADD_EQUIPMENT_TO_STOCKPILE:0 "$AMOUNT|Y*$ units of $EQUIPMENT|Y$ are added to the national stockpile."
- EFFECT_REMOVE_EQUIPMENT_FROM_STOCKPILE:0 "$AMOUNT|Y*$ units of $EQUIPMENT|Y$ are removed from the national stockpile."
+ EFFECT_ADD_EQUIPMENT_TO_STOCKPILE_FOREIGN_PRODUCER:0 "Add $AMOUNT|Y*$ units of $PRODUCER$ $EQUIPMENT|Y$."
+ EFFECT_REMOVE_EQUIPMENT_FROM_STOCKPILE_FOREIGN_PRODUCER:0 "Remove $AMOUNT|Y*$ units of $PRODUCER$ $EQUIPMENT|Y$."
+ EFFECT_ADD_EQUIPMENT_TO_STOCKPILE:0 "Add $AMOUNT|Y*$ units of $EQUIPMENT|Y$."
+ EFFECT_REMOVE_EQUIPMENT_FROM_STOCKPILE:0 "Remove $AMOUNT|Y*$ units of $EQUIPMENT|Y$."
  EFFECT_DAMAGE_BUILDING:0 "The $BUILDING|Y$ receives $AMOUNT|-$ levels of damage."
  EFFECT_ADD_COUNTRY_TO_TECH_SHARING_GROUP:0 "@$TAG$$COUNTRY|H$ joins $GROUPNAME|Y$."
  EFFECT_REMOVE_COUNTRY_FROM_TECH_SHARING_GROUP:0 "@$TAG$$COUNTRY|H$ leaves $GROUPNAME|Y$."
@@ -389,7 +389,7 @@
  EFFECT_CHARACTER_LIST_SKILL:0 "Skill"
  EFFECT_CHARACTER_LIST_IN_SERVICE:0 "currently in service"
 
- 
+
  EFFECT_CHANGE_LAW_recruitment_laws:0 "Add $NAME|Y$' to Recruitment Law which grants ($DESC$)."
  EFFECT_CHANGE_LAW_conscription:0 "Add $NAME|Y$' to Conscription Law which grants ($DESC$)."
  EFFECT_CHANGE_LAW_education:0 "Add $NAME|Y$' to Education Law which grants ($DESC$)."
@@ -453,7 +453,7 @@
  EFFECT_MARKET_CREATE_PURCHASE_CONTRACT:0 "Creating purchase contract of $BUYER|H$ buying $EQUIPMENT$ for $CIVS|H$ civilian factories from $SELLER|H$."
  EFFECT_MARKET_CANCEL_PURCHASE_CONTRACT:0 "Canceling purchase contract of $BUYER|H$ buying $EQUIPMENT$ for $CIVS|H$ civilian factories from $SELLER|H$."
  EFFECT_MARKET_ADD_EQUIPMENT_SUBSIDY:0 "Adding an equipment subsidy to $COUNTRY|H$ with $CIC|H$ £GFX_civ_factory_output, for $TYPE|H$, targeting $SELLERS|H$"
- 
+
  EFFECT_ADD_POWER_BALANCE:1 "$POWER_BALANCE|Y$ begins in [root.GetName] with $SIDE1|Y$ and $SIDE2|Y$ sides. It starts with $VALUE|%0Y$ progress towards $TRENDING_SIDE|Y$."
  EFFECT_REMOVE_POWER_BALANCE:0 "$POWER_BALANCE|Y$ ends in [root.GetName]"
  EFFECT_ADD_POWER_BALANCE_SIDE:0 "$SIDE|Y$ is added to $POWER_BALANCE|Y$"
@@ -476,10 +476,10 @@
  EFFECT_ADD_UNITS_TO_DIVISION_TEMPLATE:0 "Adds units to template $TEMPLATE_NAME|Y$ in $COUNTRY|Y$"
  diff_normal_player:0 "Difficulty"
  EFFECT_MARKET_GIVE_MARKET_ACCESS:0 "Give $COUNTRY|Y$ market access."
- EFFECT_TEMPORARY_REPAIR_SPEED_MODIFIER:0 "The $BUILDING|H$ get $FACTOR|+%0$ repair speed until fully repaired."
+ EFFECT_TEMPORARY_REPAIR_SPEED_MODIFIER:0 "    $FACTOR|+%0$ repair speed until fully repaired."
  EFFECT_ADD_DESIGN_TEMPLATE_BONUS:0 "Gain $DISCOUNT|2%Y$ discount for $USES|Y$ design template(s). Can be used for: $NAME|Y$"
  ADD_DESIGN_TEMPLATE_BONUS_DESC:0 "Has $DISCOUNT|2%Y$ discount on this design"
- 
+
  REDUCE_FOCUS_DAYS_EFFECT: "Reduce $FOCUS|Y$ focus by $DAYS|0Y$ days"
  REDUCE_FOCUS_DAYS_MULTIPLE_HEADER: "Reduce the focus time by $DAYS|0Y$ days for:"
  REDUCE_FOCUS_DAYS_EFFECT_NEGATIVE: "Increase $FOCUS|Y$ focus by $DAYS|0Y$ days"
@@ -493,5 +493,5 @@
  ON_WAR_FROM_SUBJECT_JOIN: "§RAll subjects of §Y[From.GetNameWithFlag]§! will join this war immediately!§!"
  ON_WAR_NAVAL_TREATY_DISSOLVED: "The §YNaval Treaty§! will be dissolved for all participants:"
  ON_WAR_POL_TOO_WEAK: "The [POL.GetAdjective] Army has been shattered by the Germans, they will not pose much of a threat. §YArmy Purge Debuffs§! do not apply."
- 
+
  TARGETED_MODIFIER_TITLE: "§YModifiers for targeted country:§!"

@@ -2,3 +2,11 @@
 
 operation_bosnian_uprising:0 "Establish the §YRepublic of Bihać§!"
 operation_serbian_uprising:0 "Establish the §YRepublic of Užice§!"
+inflitrate_norweign_government: "Infiltrate Norwegian Government"
+inflitrate_norweign_government_desc: "Bring the government into our orbit"
+NOR_INFILTRATE_OUTCOME: "\n    Base: [?base|%+=]\n    [?ROOT.current_party_ideology_group.GetTokenLocalizedKey] Support: [?ideology|+=%]"
+
+operation_false_flag_navy: "Spread Rumours of British Patrols"
+operation_false_flag_navy_desc: ""
+operation_false_flag_army: "Spread Rumours of German Recon units"
+operation_false_flag_army_desc: ""

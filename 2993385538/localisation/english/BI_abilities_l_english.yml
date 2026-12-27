@@ -1,5 +1,5 @@
 ﻿l_english:
- unlock_ability_TT:0 "Unlocks §YAbility§!: "
+ unlock_ability_TT:0 "Unlocks §YAbility§!: §Y$ABILITY$§!"
  ABILITY_ADAPTIVE:0 "Ad Ogni Costo"
  ABILITY_ADAPTIVE_TOOLTIP:0 "Ad Ogni Costo ($LEADER$)"
  ABILITY_ADAPTIVE_DESC:0 "Your armies will ignore most of the terrain penalties and gain a small offensive boost while suffering slightly more attrition and damage."
@@ -9,7 +9,3 @@
  ABILITY_ABILITY_ENCIRCLEMENT_BREAKOUT_DESC:0 "Your units will prepare for a breakout from their miserable position."
  makeshift_bridges_trigger_TT:0 "£trigger_no Requires 25 Bridges & Assault Boats to activate. \n     Command Power Cost will lower with triggers fulfilled"
  ABILITY_TOOLTIP_COST:0 "£command_power_texticon  Command Power Cost: $VALUE|H$"
- 
- 
- 
- 

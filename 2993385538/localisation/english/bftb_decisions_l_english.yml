@@ -73,7 +73,7 @@
  GRE_debt_0:0 "§Y0%§!"
  GRE_no_debt_paid:0 "§YNo debt has been paid§!."
 
- 
+
  GRE_small_installment_payment_ENG:0 "Small Debt Repayment to the [FROM.GetAdjective]"
  GRE_small_installment_payment_FRA:0 "Small Debt Repayment Payment to the [FROM.GetAdjective]"
  GRE_small_installment_payment_ITA:0 "Small Debt Repayment Payment to the [FROM.GetAdjective]s"

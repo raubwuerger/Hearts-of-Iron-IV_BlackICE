@@ -135,6 +135,18 @@
  SAVE_TASK_FORCE_COMPOSITION_TEMPLATE_INVALID_NAME:0 "Cannot use this name to save the composition"
  CLEAR_TASK_FORCE_COMPOSITION_TEMPLATE:0 "Reset all requirements to zero"
  DISCARD_TASK_FORCE_COMPOSITION_TEMPLATE:0 "Discard the selected template"
+ TASK_FORCE_COMPOSITION_TEMPLATE_LIBRARY_FULL: "You have reached the maximum number of saved task force templates. Delete an existing template before saving a new one."
+ TASK_FORCE_COMPOSITION_TEMPLATE_ENTRIES_DROPPED: "Some ship requirements in this template were skipped because they are not available with your current mods and DLC."
+ TASK_FORCE_COMPOSITION_TEMPLATE_OVERWRITE_TITLE: "Overwrite Template"
+ TASK_FORCE_COMPOSITION_TEMPLATE_OVERWRITE_BODY: "A template named §Y$NAME$§! already exists. Do you want to overwrite it?"
+ TASK_FORCE_COMPOSITION_TEMPLATE_DELETE_TITLE: "Delete Template"
+ TASK_FORCE_COMPOSITION_TEMPLATE_DELETE_BODY: "Are you sure you want to delete the template §Y$NAME$§!?"
+ TASK_FORCE_COMPOSITION_TEMPLATE_SAVE_TITLE: "Save Template"
+ TASK_FORCE_COMPOSITION_TEMPLATE_SAVE_BODY: "Enter a name to save this task force composition template."
+ TASK_FORCE_COMPOSITION_TEMPLATE_SAVE_NAME_LABEL: "Name"
+ OPEN_TASK_FORCE_COMPOSITION_EDITOR_BULK: "Open the task force composition editor for all selected task forces"
+ TASK_FORCE_COMPOSITION_EDITOR_BULK_DESC: "Allows you to set targets for the number of ships of each class you want to maintain, applying the same template to every selected task force at once.\nRequires §YAutomatic reinforcement§! to be enabled."
+ CANNOT_OPEN_TASK_FORCE_COMPOSITION_EDITOR_BULK: "§RNone of the selected task forces can have their composition edited§!"
  APPLY_TASK_FORCE_COMPOSITION:0 "Apply the new requirements and close"
  APPLY_TASK_FORCE_COMPOSITION_AUTO_REINFORCE_ON:0 "Automatic reinforcement will be enabled for the task force."
  APPLY_TASK_FORCE_COMPOSITION_EXCESS_TO_RESERVE:0 "Excess ships above the reinforcement requests will return to the reserve fleet."
@@ -184,6 +196,7 @@
  SELECTED_TASK_FORCES_ARE_ALREADY_RESERVE_FLEET:0 "§RThe selected task forces are already reserve fleets§!"
  AUTO_BALANCE_SHIPS_IN_TASK_FORCES:0 "Distribute selected ships in balanced task forces"
  AUTO_BALANCE_SHIPS_IN_TASK_FORCES_DETACHED:0 "§RCannot distribute ships in detached task forces§!"
+ AUTO_BALANCE_SHIPS_IN_TASK_FORCES_IN_COMBAT: "§RCannot distribute ships of a task force that is in combat§!"
  AUTO_BALANCE_SHIPS_IN_TASK_FORCES_TOO_FEW:0 "§RYou must have more than one valid ship selected§!"
  CREATE_NEW_TASK_FORCE_FROM_SELECTION:0 "Create a new task force"
  ENABLE_TASK_FORCE_AUTO_REINFORCEMENT:0 "§GClick§! to §HEnable§! the §HAutomatic reinforcement§! of the selected task forces"
@@ -204,6 +217,7 @@
  TASK_FORCE_MEMBER_OF_FLEET:0 "Member of the fleet $FLEET|H$"
  TASK_FORCE_IS_RESERVE_FLEET:0 "Reserve fleet"
  RESERVE_FLEETS_FOR_THIS_THEATER:0 "Reserve fleets for this theater"
+ RIGHT_CLICK_TO_RESERVE_ALL_TASK_FORCES: "§GRight-Click§! to move all task forces of this theater to reserve"
  RESERVE_FLEETS_FOR_THIS_THEATER_DESC:0 "Ships that go out of production and do not have a specific §YDeploy target§! will automatically be assigned to reserve.\nShips in the reserve fleet will automatically move to reinforce task forces which have §YAutomatic reinforcement§! enabled and are not meeting their set requirements.\nLikewise, if a task force has more ships than its set requirements, some will detach and move to the closest port and to reserve."
  RESERVE_FLEET_NOT_REINFORCING:0 "§RNot ready to issue reinforcements§!"
  RESERVE_FLEET_COMPLETING_MOVE_ORDER:0 "- §RIs moving§!"
@@ -346,7 +360,7 @@
  modern_sp_artillery_brigade:0 "Allied Modern Self-Propelled Artillery"
  cavalry:0 "Cavalry"
  cavalry_desc:0 "Horse mounted infantry. More expensive, but with good mobility."
- camelry:0 "Camelry" 
+ camelry:0 "Camelry"
  camelry_desc:0 "Camelry mounted infantry."
  light_armor:0 "Allied Light Tank"
  light_armor_desc:0 "Lightly armored tanks."
@@ -365,7 +379,8 @@
  motorized_assault:0 "Motorized Assault Infantry"
  motorized_assault_desc:0 "Motorized assault infantry transportation, such as military 4x4 trucks and motorcycles."
  mechanized_assault:0 "Mechanized Assault Infantry"
- mechanized_assault_desc:0 "Lightly armored assault infantry transportation." modern_armor_desc:0 "Modern Tanks have evolved to deal with most battlefield situations. Powerful guns and sloped armor have eliminated the need for specialized tanks."
+ mechanized_assault_desc:0 "Lightly armored assault infantry transportation."
+ modern_armor_desc:0 "Modern Tanks have evolved to deal with most battlefield situations. Powerful guns and sloped armor have eliminated the need for specialized tanks."
  infantry:0 "Infantry"
  infantry_desc:0 "Line Battalion of Standard Infantry."
  infantry_assault:0 "Assault Infantry"
@@ -422,7 +437,7 @@
  hq_paratrooper_desc: "Allows an HQ to join an airborne invasion directly, along with providing additional security."
  hq_mountaineers: "Mountaineer HQ Security"
  hq_mountaineers_desc: "A smaller mountaineers battalion, dedicated towards HQ security in mountain operations."
- hq_marines: "Marines HQ security"
+ hq_marines: "Marines HQ Security"
  hq_marines_desc: "Allows an HQ to join an amphibious invasion directly, along with providing additional security."
  hq_light_armor: "Light Armor HQ Security"
  hq_light_armor_desc: "Armored battalions lets the HQ unit move quicker on the field as well as survive longer in combat, if the circumstances require it."
@@ -451,7 +466,7 @@
  amphibious_armor_desc:0 "A battalion of amphibious tanks."
  amphibious_armor_axis:0 "Axis Amphibious Tank"
  amphibious_armor_axis_desc:0 "A battalion of amphibious tanks."
- 
+
  amphibious_mechanized:0 "Amphibious Mechanized Infantry"
  amphibious_mechanized_desc:0 "An armored infantry unit in amphibious vehicles."
  amphibious_mechanized_assault_desc:0 "An armored assault infantry unit in amphibious vehicles."
@@ -475,15 +490,17 @@
  trm_light_amphibious_armor:0 "Amphibious Light Tank"
  trm_light_armor_recon:0 "Light Tank Recon"
  trm_light_amphibious_armor_recon:0 "Amphibious Light Tank Recon"
- 
+
  trm_para_armor:0 "Airborne Tank"
  trm_para_airborne_armor:0 "Airborne Tank (Glider)"
  trm_para_armor_recon:0 "Airborne Tank Recon"
  trm_para_airborne_armor_recon:0 "Airborne Tank Recon (Glider)"
- 
+ trm_para_airborne_armor_recon_paratroopers3:0 "£trigger_no Research §Y$tech_trm_tank_recon$§! to unlock §YAirborne Tank Recon (Glider)§!"
+ trm_para_airborne_armor_recon_tech_trm_tank_recon:0 "£trigger_no Research §Y$paratroopers3$§! to unlock §YAirborne Tank Recon (Glider)§!"
+
  trm_amphibious_armor:0 "Amphibious Tank"
  trm_amphibious_armor_recon:0 "Amphibious Tank Recon"
- 
+
  trm_cavalry_armor:0 "Cavalry Tank"
  trm_cavalry_cs_armor:0 "Cavalry CS Tank"
  trm_cavalry_tank_destroyer:0 "Cavalry Tank Destroyer"
@@ -493,15 +510,15 @@
  trm_cavalry_amphibious_armor:0 "Amphibious Cavalry Tank"
  trm_cavalry_armor_recon:0 "Cavalry Tank Recon"
  trm_cavalry_amphibious_armor_recon:0 "Amphibious Cavalry Tank Recon"
- 
+
  trm_medium_armor:0 "Medium Tank"
  trm_medium_cs_armor:0 "Medium CS Tank"
  trm_medium_tank_destroyer:0 "Medium Tank Destroyer"
  trm_medium_assault_gun:0 "Medium Assault Gun"
  trm_medium_sp_artillery:0 "Medium Self-Propelled Artillery"
- trm_medium_sp_anti_air_support:0 "Medium Self-Propelled Anti-Air" 
+ trm_medium_sp_anti_air_support:0 "Medium Self-Propelled Anti-Air"
  trm_medium_amphibious_armor:0 "Amphibious Medium Tank"
- 
+
  trm_medium_advanced_armor:0 "Advanced Medium Tank"
  trm_medium_advanced_cs_armor:0 "Advanced Medium CS Tank"
  trm_medium_advanced_tank_destroyer:0 "Advanced Medium Tank Destroyer"
@@ -509,15 +526,15 @@
  trm_medium_advanced_sp_artillery:0 "Advanced Medium Self-Propelled Artillery"
  trm_medium_advanced_sp_anti_air_support:0 "Advanced Medium Self-Propelled Anti-Air"
  trm_medium_advanced_amphibious_armor:0 "Amphibious Advanced Medium Tank"
- 
+
  trm_infantry_armor:0 "Infantry Tank"
  trm_infantry_cs_armor:0 "Infantry CS Tank"
  trm_infantry_tank_destroyer:0 "Infantry Tank Destroyer"
  trm_infantry_assault_gun:0 "Infantry Assault Gun"
  trm_infantry_sp_artillery:0 "Infantry Self-Propelled Artillery"
- trm_infantry_sp_anti_air_support:0 "Infantry Self-Propelled Anti-Air" 
+ trm_infantry_sp_anti_air_support:0 "Infantry Self-Propelled Anti-Air"
  trm_infantry_amphibious_armor:0 "Amphibious Infantry Tank"
- 
+
  trm_heavy_armor:0 "Heavy Tank"
  trm_heavy_cs_armor:0 "Heavy CS Tank"
  trm_heavy_tank_destroyer:0 "Heavy Tank Destroyer"
@@ -525,7 +542,7 @@
  trm_heavy_sp_artillery:0 "Heavy Self-Propelled Artillery"
  trm_heavy_sp_anti_air_support:0 "Heavy Self-Propelled Anti-Air"
  trm_heavy_amphibious_armor:0 "Amphibious Heavy Tank"
- 
+
  trm_superheavy_armor:0 "Superheavy Tank"
  trm_superheavy_cs_armor:0 "Superheavy CS Tank"
  trm_superheavy_tank_destroyer:0 "Superheavy Tank Destroyer"
@@ -540,63 +557,63 @@
  trm_ss_light_assault_gun:0 "SS Light Assault Gun"
  trm_ss_light_sp_artillery:0 "SS Light Self-Propelled Artillery"
  trm_ss_light_sp_anti_air_support:0 "SS Light Self-Propelled Anti-Air"
- 
+
  trm_ss_medium_armor:0 "SS Medium Tank"
  trm_ss_medium_cs_armor:0 "SS Medium CS Tank"
  trm_ss_medium_tank_destroyer:0 "SS Medium Tank Destroyer"
  trm_ss_medium_assault_gun:0 "SS Medium Assault Gun"
  trm_ss_medium_sp_artillery:0 "SS Medium Self-Propelled Artillery"
- trm_ss_medium_sp_anti_air_support:0 "SS Medium Self-Propelled Anti-Air" 
- 
+ trm_ss_medium_sp_anti_air_support:0 "SS Medium Self-Propelled Anti-Air"
+
  trm_ss_medium_advanced_armor:0 "SS Advanced Medium Tank"
  trm_ss_medium_advanced_cs_armor:0 "SS Advanced Medium CS Tank"
  trm_ss_medium_advanced_tank_destroyer:0 "SS Advanced Medium Tank Destroyer"
  trm_ss_medium_advanced_assault_gun:0 "SS Advanced Medium Assault Gun"
  trm_ss_medium_advanced_sp_artillery:0 "SS Advanced Medium Self-Propelled Artillery"
  trm_ss_medium_advanced_sp_anti_air_support:0 "SS Advanced Medium Self-Propelled Anti-Air"
- 
+
  trm_ss_heavy_armor:0 "SS Heavy Tank"
  trm_ss_heavy_cs_armor:0 "SS Heavy CS Tank"
  trm_ss_heavy_tank_destroyer:0 "SS Heavy Tank Destroyer"
  trm_ss_heavy_assault_gun:0 "SS Heavy Assault Gun"
  trm_ss_heavy_sp_artillery:0 "SS Heavy Self-Propelled Artillery"
  trm_ss_heavy_sp_anti_air_support:0 "SS Heavy Self-Propelled Anti-Air"
- 
+
  trm_ss_superheavy_armor:0 "SS Superheavy Tank"
  trm_ss_superheavy_cs_armor:0 "SS Superheavy CS Tank"
  trm_ss_superheavy_tank_destroyer:0 "SS Superheavy Tank Destroyer"
  trm_ss_superheavy_assault_gun:0 "SS Superheavy Assault Gun"
  trm_ss_superheavy_sp_artillery:0 "SS Superheavy Self-Propelled Artillery"
  trm_ss_superheavy_sp_anti_air_support:0 "SS Superheavy Self-Propelled Anti-Air"
- 
+
  trm_guards_light_armor:0 "Guards Light Tank"
  trm_guards_light_cs_armor:0 "Guards Light CS Tank"
  trm_guards_light_tank_destroyer:0 "Guards Light Tank Destroyer"
  trm_guards_light_assault_gun:0 "Guards Light Assault Gun"
  trm_guards_light_sp_artillery:0 "Guards Light Self-Propelled Artillery"
  trm_guards_light_sp_anti_air_support:0 "Guards Light Self-Propelled Anti-Air"
- 
+
  trm_guards_medium_armor:0 "Guards Medium Tank"
  trm_guards_medium_cs_armor:0 "Guards Medium CS Tank"
  trm_guards_medium_tank_destroyer:0 "Guards Medium Tank Destroyer"
  trm_guards_medium_assault_gun:0 "Guards Medium Assault Gun"
  trm_guards_medium_sp_artillery:0 "Guards Medium Self-Propelled Artillery"
- trm_guards_medium_sp_anti_air_support:0 "Guards Medium Self-Propelled Anti-Air" 
- 
+ trm_guards_medium_sp_anti_air_support:0 "Guards Medium Self-Propelled Anti-Air"
+
  trm_guards_medium_advanced_armor:0 "Guards Advanced Medium Tank"
  trm_guards_medium_advanced_cs_armor:0 "Guards Advanced Medium CS Tank"
  trm_guards_medium_advanced_tank_destroyer:0 "Guards Advanced Medium Tank Destroyer"
  trm_guards_medium_advanced_assault_gun:0 "Guards Advanced Medium Assault Gun"
  trm_guards_medium_advanced_sp_artillery:0 "Guards Advanced Medium Self-Propelled Artillery"
  trm_guards_medium_advanced_sp_anti_air_support:0 "Guards Advanced Medium Self-Propelled Anti-Air"
- 
+
  trm_guards_heavy_armor:0 "Guards Heavy Tank"
  trm_guards_heavy_cs_armor:0 "Guards Heavy CS Tank"
  trm_guards_heavy_tank_destroyer:0 "Guards Heavy Tank Destroyer"
  trm_guards_heavy_assault_gun:0 "Guards Heavy Assault Gun"
  trm_guards_heavy_sp_artillery:0 "Guards Heavy Self-Propelled Artillery"
  trm_guards_heavy_sp_anti_air_support:0 "Guards Heavy Self-Propelled Anti-Air"
- 
+
 # ENG_trm_cavalry_armor:0 "Cruiser Tank (TRM)"
 # ENG_trm_cavalry_cs_armor:0 "Cruiser CS Tank (TRM)"
 # ENG_trm_cavalry_tank_destroyer:0 "Cruiser Tank Destroyer (TRM)"
@@ -616,7 +633,7 @@
 # CAN_trm_cavalry_amphibious_armor:0 "Amphibious Cruiser Tank (TRM)"
 # CAN_trm_cavalry_armor_recon:0 "Cruiser Tank Recon (TRM)"
 # CAN_trm_cavalry_amphibious_armor_recon:0 "Amphibious Cruiser Tank Recon (TRM)"
-# 
+#
 # AST_trm_cavalry_armor:0 "Cruiser Tank (TRM)"
 # AST_trm_cavalry_cs_armor:0 "Cruiser CS Tank (TRM)"
 # AST_trm_cavalry_tank_destroyer:0 "Cruiser Tank Destroyer (TRM)"
@@ -626,7 +643,7 @@
 # AST_trm_cavalry_amphibious_armor:0 "Amphibious Cruiser Tank (TRM)"
 # AST_trm_cavalry_armor_recon:0 "Cruiser Tank Recon (TRM)"
 # AST_trm_cavalry_amphibious_armor_recon:0 "Amphibious Cruiser Tank Recon (TRM)"
-# 
+#
 # NZL_trm_cavalry_armor:0 "Cruiser Tank (TRM)"
 # NZL_trm_cavalry_cs_armor:0 "Cruiser CS Tank (TRM)"
 # NZL_trm_cavalry_tank_destroyer:0 "Cruiser Tank Destroyer (TRM)"
@@ -636,7 +653,7 @@
 # NZL_trm_cavalry_amphibious_armor:0 "Amphibious Cruiser Tank (TRM)"
 # NZL_trm_cavalry_armor_recon:0 "Cruiser Tank Recon (TRM)"
 # NZL_trm_cavalry_amphibious_armor_recon:0 "Amphibious Cruiser Tank Recon (TRM)"
-# 
+#
 # RAJ_trm_cavalry_armor:0 "Cruiser Tank (TRM)"
 # RAJ_trm_cavalry_cs_armor:0 "Cruiser CS Tank (TRM)"
 # RAJ_trm_cavalry_tank_destroyer:0 "Cruiser Tank Destroyer (TRM)"
@@ -646,7 +663,7 @@
 # RAJ_trm_cavalry_amphibious_armor:0 "Amphibious Cruiser Tank (TRM)"
 # RAJ_trm_cavalry_armor_recon:0 "Cruiser Tank Recon (TRM)"
 # RAJ_trm_cavalry_amphibious_armor_recon:0 "Amphibious Cruiser Tank Recon (TRM)"
-# 
+#
 # SAF_trm_cavalry_armor:0 "Cruiser Tank (TRM)"
 # SAF_trm_cavalry_cs_armor:0 "Cruiser CS Tank (TRM)"
 # SAF_trm_cavalry_tank_destroyer:0 "Cruiser Tank Destroyer (TRM)"
@@ -656,7 +673,7 @@
 # SAF_trm_cavalry_amphibious_armor:0 "Amphibious Cruiser Tank (TRM)"
 # SAF_trm_cavalry_armor_recon:0 "Cruiser Tank Recon (TRM)"
 # SAF_trm_cavalry_amphibious_armor_recon:0 "Amphibious Cruiser Tank Recon (TRM)"
-# 
+#
 # BMP_trm_cavalry_armor:0 "Cruiser Tank (TRM)"
 # BMP_trm_cavalry_cs_armor:0 "Cruiser CS Tank (TRM)"
 # BMP_trm_cavalry_tank_destroyer:0 "Cruiser Tank Destroyer (TRM)"
@@ -666,7 +683,7 @@
 # BMP_trm_cavalry_amphibious_armor:0 "Amphibious Cruiser Tank (TRM)"
 # BMP_trm_cavalry_armor_recon:0 "Cruiser Tank Recon (TRM)"
 # BMP_trm_cavalry_amphibious_armor_recon:0 "Amphibious Cruiser Tank Recon (TRM)"
-# 
+#
 # NEW_trm_cavalry_armor:0 "Cruiser Tank (TRM)"
 # NEW_trm_cavalry_cs_armor:0 "Cruiser CS Tank (TRM)"
 # NEW_trm_cavalry_tank_destroyer:0 "Cruiser Tank Destroyer (TRM)"
@@ -820,13 +837,13 @@
  MINIMUM_SEAZONE_DOMINANCE_NEEDED:0 "This seazone requires at least $VALUE|0Y$ £naval_dominance_texticon£ §HNaval Dominance§! to be considered within friendly control."
  NAVAL_SUPREMACY:0 "§HNaval Supremacy:§! $VALUE|%H$"
  NAVAL_REGION_ACCESS_LEVEL:0 "Access level: $LVL$"
- NAVAL_REGION_ACCESS_ALLOWED:0 "§GAllowed§!"
- NAVAL_REGION_ACCESS_AVOID:0 "§HAvoid§!"
- NAVAL_REGION_ACCESS_BLOCKED:0 "§RBlocked§!"
+ NAVAL_REGION_ACCESS_ALLOWED:0 "§GAllowed§! £a \n"
+ NAVAL_REGION_ACCESS_AVOID:0 "§HAvoid§! £s \n"
+ NAVAL_REGION_ACCESS_BLOCKED:0 "§RBlocked§! £d \n"
  NAVAL_REGION_ACCESS_ALLOWED_DESC:0 " - §HFleets§! and §HTrade routes§! will move through this region as normal."
  NAVAL_REGION_ACCESS_AVOID_DESC:1 " - §HFleets§! and §HTrade routes§! will try to §Havoid§! this region, unless there is no other route."
  NAVAL_REGION_ACCESS_BLOCKED_DESC:0 " - §HTrade routes§! will §Rnever pass§! through this region.\n - §HFleets§! will §Rnever pass§! through this region, unless there is no other route."
- CAN_NOT_PARADROP_BATALION:0 "$BATALION$: $AMOUNT|H$ battalions" 
+ CAN_NOT_PARADROP_BATALION:0 "$BATALION$: $AMOUNT|H$ battalions"
  CAN_PARADROP_TEMPLATE:0 "Divisions using this template §GCAN§! be parachuted."
  CAN_NOT_PARADROP_TEMPLATE:0 "Divisions using this template §RCANNOT§! be parachuted."
  ALLOW_AS_HQ_TEMPLATE: "This template §GCAN§! be used as an Army HQ template."
@@ -958,41 +975,41 @@
  EFFECT_ON_ALL: " to "
  #### BICE ####
  partisan:0 "Partisan"
- 
+
  anti_air_car:0 "Support Anti-Air (Car)"
  anti_air_car_desc:0 ""
  anti_air_heavy:0 "Heavy Anti-Air Battery (Cav.)"
  anti_air_heavy_desc:0 ""
  anti_air_heavy_mot:0 "Heavy Anti-Air Battery (Mot.)"
  anti_air_heavy_mot_desc:0 ""
- 
+
  engineer_mot:0 "Engineer Company (Mot.)"
  engineer_mot_desc:0 "Construction of fortifications and breaching obstacles make engineers vital in the field. Giving our engineers a versatile role enables us to deploy them in the diverse situations where they will be needed."
  engineer_mech:0 "Engineer Company (Mech.)"
  engineer_mech_desc:0 "Construction of fortifications and breaching obstacles make engineers vital in the field. Giving our engineers a versatile role enables us to deploy them in the diverse situations where they will be needed."
  engineer_arm:0 "Engineer Company (Arm.)"
  engineer_arm_desc:0 "Construction of fortifications and breaching obstacles make engineers vital in the field. Giving our engineers a versatile role enables us to deploy them in the diverse situations where they will be needed."
- 
+
  logistics_company_car:0 "Logistics Detachment (Car)"
  logistics_company_car_desc:0 "Handles planning, requesting and distributing resources for the division."
  logistics_company_mot:0 "Logistics Detachment (Mot.)"
  logistics_company_mot_desc:0 "Handles planning, requesting and distributing resources for the division."
  logistics_company_mech:0 "Logistics Detachment (Mech.)"
  logistics_company_mech_desc:0 "Handles planning, requesting and distributing resources for the division."
- 
+
  mountain_support:0 "Mountain Support Detachment"
  mountain_support_desc:0 ""
- 
+
  anti_tank_mot:0 "Support Anti-Tank (Car)"
  anti_tank_mot_desc:0 ""
  anti_tank_heavy:0 "Heavy Anti-Tank Battery (Mot.)"
  anti_tank_heavy_desc:0 ""
- 
+
  semi_motorized:0 "Semi-Motorized Infantry"
  semi_motorized_desc:0 "Partly motorized infantry transportation, such as 4x2 trucks and motorcycles."
  semi_motorized_assault:0 "Semi-Motorized Assault Infantry"
  semi_motorized_assault_desc:0 "Partly motorized assault infantry transportation, such as 4x2 trucks and motorcycles."
- 
+
  HQ:0 "HeadQuarters"
  HQ_desc:0 "Command Unit Battalion"
  DIV_HQ:0 "HeadQuarters Detachment (Cav.)"
@@ -1005,7 +1022,7 @@
  DIV_HQ_mech_desc:0 "Command Unit.\nA division is a large military unit or formation, usually consisting of between 10,000 and 20,000 soldiers. Infantry divisions during the World Wars usually numbered 30,000 or more.\nIn most armies, a division is composed of several regiments or brigades; in turn, several divisions typically make up a corps. In most modern militaries, a division tends to be the smallest combined arms unit capable of independent operations; this is due to its self-sustaining role as a unit with a range of combat troops and suitable combat support forces, which can be arranged into various organic combinations.\nTypes during WWII:\nCavalry-, Armoured- and Infantry- and Paratrooper/Airborne-Division."
  DIV_HQ_arm:0 "HeadQuarters Detachment (Arm.)"
  DIV_HQ_arm_desc:0 "Command Unit.\nA division is a large military unit or formation, usually consisting of between 10,000 and 20,000 soldiers. Infantry divisions during the World Wars usually numbered 30,000 or more.\nIn most armies, a division is composed of several regiments or brigades; in turn, several divisions typically make up a corps. In most modern militaries, a division tends to be the smallest combined arms unit capable of independent operations; this is due to its self-sustaining role as a unit with a range of combat troops and suitable combat support forces, which can be arranged into various organic combinations.\nTypes during WWII:\nCavalry-, Armoured- and Infantry- and Paratrooper/Airborne-Division."
- 
+
  commando:0 "Commando Battalion"
  commando_desc:0 "Commandos are highly skilled soldiers trained and qualified in a wide range of advanced specialist weapons and equipment. They can deploy to their area of operations over long distances using a wide range of insertion methods. Commandos can operate effectively in a variety of terrian and combat situations."
  militia:0 "Militia"
@@ -1300,7 +1317,7 @@
  # Pz VI
  ss_panzer_vi:0 "SS Tiger"
  ss_panzer_vi_desc:0 "PzKpfw VI Tiger SS"
- #	new variants
+ # new variants
  # SS Tank Destroyer
  ss_light_panzer_td:0 "SS Light Tank Destroyer (l PzJ)"
  ss_light_panzer_td_desc:0 "A Tank Destroyer battalion that uses light Tank Destroyers, like the Panzerjäger I, Marder II, Marder III, Hetzer or later on the Jagdpanzer 38 D"
@@ -1887,19 +1904,19 @@ soviet_captured_armor_desc:0 "Captured/ Lend Lease armor can be used to form for
  category_jet:0 "Jet Aircraft"
  category_missile:0 "Missiles"
  category_rock_air:0 "Rocket Planes"
- 
- category_all_subs:0 "All Submarines"
- category_all_ships:0 "All Ships"
- category_all_surface_ship:0 "All Surface Ships"
- category_patrol_submarine:0 "All Patrol Submarines"
- category_long_range_submarine:0 "All Long Range Submarines"
- category_coastal_submarine:0 "All Coastal Submarines"
- category_all_carrier:0 "All Carriers"
- category_all_carrier_escort:0 "All Escort Carriers"
- category_all_destroyer:0 "All Destroyers"
- category_all_escort:0 "All Escorts"
- category_all_cruiser:0 "All Cruisers"
- category_all_battleship:0 "All Battleships/Battlecruisers"
+
+ category_all_subs:0 "Submarines"
+ category_all_ships:0 "Ships"
+ category_all_surface_ship:0 "Surface Ships"
+ category_patrol_submarine:0 "Patrol Submarines"
+ category_long_range_submarine:0 "Long Range Submarines"
+ category_coastal_submarine:0 "Coastal Submarines"
+ category_all_carrier:0 "Carriers"
+ category_all_carrier_escort:0 "Escort Carriers"
+ category_all_destroyer:0 "Destroyers"
+ category_all_escort:0 "Escorts"
+ category_all_cruiser:0 "Cruisers"
+ category_all_battleship:0 "Battleships/Battlecruisers"
 
  category_tank_recon:0 "Armoured Recon Companies"
  category_mobile_recon:0 "Mot/Mech Recon Companies"
@@ -1919,17 +1936,17 @@ soviet_captured_armor_desc:0 "Captured/ Lend Lease armor can be used to form for
  category_all_heavy_artillery:0 "All Heavy Artillery"
 
  category_all_rocket:0 "All Rocket Artillery"
- 
+
  category_all_sp_artillery:0 "All Self Propelled Artillery"
  category_light_tank_artillery:0 "All Light Self Propelled Artillery"
  category_medium_tank_artillery:0 "All Medium Self Propelled Artillery"
  category_heavy_tank_artillery:0 "All Heavy Self Propelled Artillery"
- 
+
  category_all_tank_anti_air:0 "All Self Propelled Anti Air"
  category_light_tank_anti_air:0 "All Light Self Propelled Anti Air"
  category_medium_tank_anti_air:0 "All Medium Self Propelled Anti Air"
  category_heavy_tank_anti_air:0 "All Heavy Self Propelled Anti Air"
- 
+
  category_all_tank_destroyer:0 "All Tank Destroyers"
  category_light_tank_destroyer:0 "All Light Tank Destroyers"
  category_medium_tank_destroyer:0 "All Medium Tank Destroyers"
@@ -1937,11 +1954,11 @@ soviet_captured_armor_desc:0 "Captured/ Lend Lease armor can be used to form for
 
  category_all_light_anti_tank:0 "All Light/Medium Anti Tank"
  category_all_heavy_anti_tank:0 "All Heavy Anti Tank"
- 
+
  category_all_light_anti_air:0 "All Light Anti Air"
  category_all_heavy_anti_air:0 "All Heavy Anti Air"
- 
- AIR_WING_EXPERIENCE_VALUE_MODIFIER: "\n  - Experience: $VALUE|%-=2$"
+
+ AIR_WING_EXPERIENCE_VALUE_MODIFIER: "  - Experience: $VALUE|%-=2$"
  modifier_experience_gain_battle_cruiser_mission_factor: "$battle_cruiser$ XP gain"
  modifier_experience_gain_predreadnought_mission_factor: "$predreadnought$ XP gain"
  modifier_experience_gain_battleship_mission_factor: "$battleship$ XP gain"
@@ -1961,4 +1978,4 @@ soviet_captured_armor_desc:0 "Captured/ Lend Lease armor can be used to form for
  modifier_experience_gain_lr_submarine_mission_factor: "$lr_submarine$ XP gain"
  modifier_experience_gain_patrol_submarine_mission_factor: "$patrol_submarine$ XP gain"
  modifier_experience_gain_torpedo_boat_mission_factor: "$torpedo_boat$ XP gain"
-#EOF#
+### EOF ###

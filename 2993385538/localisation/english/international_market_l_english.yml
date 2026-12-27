@@ -247,7 +247,7 @@ INTERNATIONAL_MARKET_CIV_AND_CONVOY_ALLOCATION_TOOLTIP_ALLOCATED: "$COUNTRY$: $A
 INTERNATIONAL_MARKET_CIV_AND_CONVOY_ALLOCATION_DELAYED_TOOLTIP: "These are the allocated §YCivilian Factories§! and §YConvoys§! that are currently being used for ongoing contracts."
 INTERNATIONAL_MARKET_CIC_BANK: "$CIC_BANK_HEADER$: £civ_factory_output£ $VALUE|0Y$"
 INTERNATIONAL_MARKET_ADD_TO_STOCKPILE_BUTTON_TOOLTIP: "Add equipment from your §YStockpile§! to the market. So that countries who have §YMarket Access§! to you can buy them for £civ_factory_output£ §YEconomic Capacity§!"
-INTERNATIONAL_MARKET_OPTIONS: "Market Options"
+INTERNATIONAL_MARKET_OPTIONS: "Auto request access"
 INTERNATIONAL_MARKET_NO_TRADE_ROUTE_FOR_CONTRACT: "§RYou don't have a valid trade connection§! to this country, so you can not start a contract with them."
 
 INTERNATIONAL_MARKET_REQUEST_AUTOMATION_WINDOW_INFO: "§GSelect§! which automated options you want to have active."

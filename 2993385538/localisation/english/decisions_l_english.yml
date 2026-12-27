@@ -3,7 +3,7 @@
  DECISIONSVIEW_EVENT_HEADER:0 "Events"
  POPUP_NEWS:0 "News Popup"
  POPUP_EVENTS:0 "Event Popup"
- POPUP_MINOR_EVENTS:0 "Flavor Popup" 
+ POPUP_MINOR_EVENTS:0 "Flavor Popup"
  CATEGORY_COLLAPSE_DESC:0 "§GClick§! to collapse"
  CATEGORY_EXPAND_DESC:0 "§GClick§! to expand"
  DECISION_KEEP_NOTIFIED:1 "§HNotify§!\n\n§GClick§! to §Rnot be notified§! when it is possible to take this decision.\n"
@@ -22,21 +22,47 @@
 
  ####### BICE Decisions ########
  industry_relocation:0 "Industry Relocation"
+ industry_relocation_desc: "$SOV_move_industry_to_urals_desc$"
+ industry_evacuation_decision:0 "Evacuate §Y[From.GetName]§! [GetEvacIndustrialComplex][GetEvacArmsFactory][GetEvacArtilleryAssembly][GetEvacEngineAssembly][GetEvacTankAssembly][GetEvacAirAssembly][GetEvacResearchCentre][GetEvacSteelRefinery][GetEvacAluminiumRefinery][GetEvacPowerPlant]"
+ industry_evacuation_decision_tt: "We can only move §Y1§! type of building at once, but up to [?SOV_industry_evac_concurrent?2|Y0] building levels. We estimate it takes [?estimate|0Y] days to fully evacuate the industry in this state.\n"
+ industry_evacuation_decision_modifier: "£train_texticon  Train Useage: §R15§!"
+ industry_evacuation_target_build_speed: "$state_production_speed_buildings_factor$ in Evacuation Sites: [?SOV.urals_build_speed|+=%]"
+ soviet_evac_site_tt: "§YEvery Industry Evacuation Site:§!"
+ ie_building_priority_tooltip: "§Y[?v.GetTokenLocalizedKey]§!\n\nDays needed to relocate: [?industry_evacuation_days@var:v|Y0]\n------------------------\n§GClick§! to increase priority\n§GShift+Click§! to give it highest priority"
+ SOV_industry_evacuation_site: "Industry Evacuation Site"
+ SOV_industry_evacuation_site_desc: "Necessity has rapidly turned this state into a massive industrial hub."
+ SOV_industry_evacuation_tt: "\nFor every §YEvacuated Factory§! all §YIndustry Evacuation Site§! states receive:\n"
+ SOV_industry_evacuation_unlock: "\nUnlocks Decisions to §Yrelocate Industry§! near the frontline to safe locations for £command_power_texticon §Y5§!. Currently [?evac_num|Y0] states would be eligible, resulting in a total cost of £command_power_texticon [?evac_cost|Y0]"
+ SOV_industry_evacuation_unlock_ic: "Improving the Train Network §Y3§! times will result in:\n£train_texticon  Industrial Evacuation Concurrent Building Level: §G+1§!"
+ ie_local_construction_speed: "$state_production_speed_buildings_factor$: $RIGHT|+2=%$ up to [?max1|%Y0]"
+ ie_local_building_slots: "$local_building_slots_factor$: $RIGHT|+2=%$ up to [?max2|%Y0]\n "
+ ie_remove_trigger: "Less than §Y1§! Non-Damaged Building applicable for relocation"
+ ie_industrial_complex: "£civ_factory [?FROM.building_level@industrial_complex] "
+ ie_arms_factory: "£mil_factory [?FROM.building_level@arms_factory] "
+ ie_artillery_assembly: "£extra_capacity_artillery [?FROM.building_level@artillery_assembly] "
+ ie_engine_assembly: "£extra_capacity_engine [?FROM.building_level@engine_assembly] "
+ ie_tank_assembly: "£extra_capacity_tank [?FROM.building_level@tank_assembly] "
+ ie_air_assembly: "£extra_capacity_air [?FROM.building_level@air_assembly] "
+ ie_research_centre: "£research_icon [?FROM.building_level@research_centre] "
+ ie_steel_refinery: "£steel_texticon [?FROM.building_level@steel_refinery] "
+ ie_aluminium_refinery: "£aluminium_texticon [?FROM.building_level@aluminium_refinery] "
+ ie_power_plant: "£energy_texticon [?FROM.building_level@power_plant] "
+ INDUSTRY_EVAC_TITLE:0 "Industry Evacuation Sites"
  law_changes:0 "Implementing Law Changes"
- cancel_start_diplo:"[GetDiploStartStop]"
- foreign_minister_start_diplo:"Start Diplomatic Efforts"
- foreign_minister_cancel_diplo:"Stop Diplomatic Efforts"
+ cancel_start_diplo: "[GetDiploStartStop]"
+ foreign_minister_start_diplo: "Start Diplomatic Efforts"
+ foreign_minister_cancel_diplo: "Stop Diplomatic Efforts"
  enforce_rationing:0 "Enforce Rationing"
  enforce_rationing_desc: "While deeply unpopular we need to set ration quotas to prevent humanitarian disaster in our country."
  sell_stockpiles: "Sell Food Stockpiles"
  sell_stockpiles_desc: "Selling excess food in our stockpile to countries in need will bring in needed money flows into our economy."
- food_sold_TT: "We Will sell §C[?food_sold]k§! §Yfood§!" 
+ food_sold_TT: "We Will sell §C[?food_sold]k§! §Yfood§!"
  celebrate_holiday: "Declare National Celebrations"
  celebrate_holiday_desc: "Conducting a special national celebration will further our nations identity and our populations support of the country."
  food_distibuted: "Currently distributing Rations"
- food_over_5_TT: "Over §Y5%§! £food_resources_texticon Rations in Storage"
- food_over_10_TT: "Over §Y10%§! £food_resources_texticon Rations in Storage"
- food_over_25_TT: "Over §Y25%§! £food_resources_texticon Rations in Storage"
+ food_over_5_TT: "Over §Y5%§! £food_texticon Rations in Storage"
+ food_over_10_TT: "Over §Y10%§! £food_texticon Rations in Storage"
+ food_over_25_TT: "Over §Y25%§! £food_texticon Rations in Storage"
  food_relief: "Food Relief Programs"
  food_relief_desc: "Distribute food and basic necessities through programs designed to aid the poor and needy populace."
  troop_rations: "Extra Rations for the Troops"
@@ -51,14 +77,14 @@
  ### Military Buildup
  SS_anger_TT:0 "SS §RAnger:§! [?SS_anger_temp|0-]\n"
  wehrmacht_anger_TT:0 "Wehrmacht §RAnger:§! [?wehrmacht_anger_temp|0-]\n"
- 
+
  GER_naval_buildup:0 "Naval Buildup"
  GER_plan_z_cancel:0 "Abandon Plan Z"
  GER_plan_z_expansion_1:0 "Expand Deschimag Naval Yards"
  GER_plan_z_expansion_1_desc:0 "Deutsche Schiff- und Maschinenbau Aktiengesellschaft (abbreviated Deschimag) was a cooperation of German shipyards. As part of Plan Z, they were to take part in the construction of two of the planned H-class Battleships."
  GER_plan_z_expansion_2:0 "Expand Blohm & Voss Shipyard"
  GER_plan_z_expansion_2_desc:0 "Blohm+Voss (B+V), also written historically as Blohm & Voss is a German shipbuilding and engineering company in Hamburg. As part of Plan Z, two of the planned H-class Battleships were to be built there."
-  
+
  GER_Aufstellungswelle_1:0 " Order Aufstellungswelle 1"
  GER_Aufstellungswelle_1_desc:0 "During World War II the German infantry divisions were, mostly, mobilized in “Wellen” (Waves) as they were required by the changing fortunes of war. Welle was the German designation for groups of infantry divisions raised at approximately the same time, with approximately the same type of organization and equipment, and that shared a similar type of personnel and level of training.\nFrom 1939 to 1945 there were at least 35 “Wellen” formed in the various 'Wehrkreise' (Military Districts), under the supervision of the 'Ersatzheer' (Replacement Army).\n\n§RDeveloper note!!§!\nMost units of Welle 1 are being deployed with the start-up of the game. Around 11 Inf-Div's are being deployed by events. Until the last unit is deployed this template is locked due to the events. With the last event, forming of the 70. Infanterie-division, this  template will be unlocked."
  #GER Grossdeutschland
@@ -71,8 +97,8 @@
  GER_gd_div_42_desc:0 "Originally formed in 1921 it was known as the Wachregiment Berlin and served as a ceremonial guard unit and by the 1939 had grown into a regiment of the combined Wehrmacht German armed forces. The regiment would later be expanded and renamed Infantry Division Großdeutschland in 1942, and after significant reorganization was renamed Panzergrenadier Division Großdeutschland in May 1943. In November 1944, while the division retained its status as a panzergrenadier division, some of its subordinate units were expanded to divisional status, and the whole group of divisions were reorganized as Panzerkorps Großdeutschland."
  GER_gd_div_43:0 "Refit and reorganized into Panzergrenadier-Division 'Grossdeutschland'"
  GER_gd_div_43_desc:0 "In 19 May 1943, with the addition of armoured personnel carriers and Tigers the division was redesignated Panzer Grenadier Division Großdeutschland, though in reality it now had more armoured vehicles than most full strength panzer divisions."
- 
- 
+
+
  #GER Inf.Divisions
  GER_44_inf_div:0 "Form the 44. Infanterie-Division"
  GER_45_inf_div:0 "Form the 45. Infanterie-Division"
@@ -250,10 +276,10 @@
  GER_ss_35_polizei:5 "35. SS-Polizei-Grenadier-Division"
  GER_ss_32_januar:5 "32. SS-Freiwilligen-Grenadier-Division '30. Januar'"
  GER_ss_38_nibelungen:5 "38. SS-Grenadier-Division 'Nibelungen'"
- 
+
  GER_wach_btl_LSSAH_desc:0 "The Leibstandarte SS Adolf Hitler (LSSAH) was founded in September 1933 as Adolf Hitler's personal bodyguard formation. It was given the title Leibstandarte Adolf Hitler (LAH) in November, 1933. On 13 April 1934, by order of Himmler, the regiment became known as the Leibstandarte SS Adolf Hitler (LSSAH). In 1939 the LSSAH became a separate unit of the Waffen-SS aside the SS-TV and the SS-VT. \n"
  GER_SS_LSSAH_desc:0 "On 13 April 1934, Reichsführer-SS Heinrich Himmler ordered the Leibstandarte Adolf Hitler (LAH) to be renamed \"Leibstandarte SS Adolf Hitler\" (LSSAH). Himmler inserted the SS initials into the name to make it clear that the unit was independent from the SA or army. The LSSAH was considered a \"National Socialist\" unit, which eventually grew into an elite Panzer division of the Waffen-SS. Although nominally under Himmler, Dietrich was the real commander and handled day-to-day administration."
- GER_motorize_SS_LSSAH_desc:0 "Formed from Hitler’s bodyguard unit, the Leibstandarte SS Adolf Hitler became a full infantry regiment with three battalions, an artillery battalion, and antitank, reconnaissance, and engineer attachments in 1939. After it was involved in the annexation of Bohemia and Moravia, it was redesignated the Infanterie-Regiment Leibstandarte SS Adolf Hitler (motorized). In mid-1939 Hitler ordered it organized as an SS division, but the Polish crisis put these plans on hold." 
+ GER_motorize_SS_LSSAH_desc:0 "Formed from Hitler’s bodyguard unit, the Leibstandarte SS Adolf Hitler became a full infantry regiment with three battalions, an artillery battalion, and antitank, reconnaissance, and engineer attachments in 1939. After it was involved in the annexation of Bohemia and Moravia, it was redesignated the Infanterie-Regiment Leibstandarte SS Adolf Hitler (motorized). In mid-1939 Hitler ordered it organized as an SS division, but the Polish crisis put these plans on hold."
  GER_expand_SS_LSSAH_desc:0 ""
  GER_form_SS_LSSAH_brigade_desc:0 ""
  GER_form_SS_LSSAH_division_desc:0 ""
@@ -269,12 +295,12 @@
  GER_TV_10_Schutzstaffel_desc:0 "The SS-Totenkopf-Standarte 10 was formed in Buchenwald in November 1939 from parts of SS-Totenkopf-Standarte 3 Thüringen. It was transferred to Danzig in April 1940 and Krakow in May 1940. It was redesignated SS-Infanterie-Regiment 10 in February 1941 and was used to form 1. SS-Infanterie-Brigade (mot) in April 1941."
  GER_TV_11_Schutzstaffel_desc:0 "The SS-Totenkopf-Standarte 11 was formed in Radom from parts of SS-Totenkopf-Standarte 4 Ostmark & SS-Totenkopf-Standarte 7. It was transferred to the Netherlands for use in costal defense in May 1940. It was redesignated SS-Infanterie-Regiment 11 February 1941 and attached to SS-Division Reich."
  GER_Polizeidivision_desc:0 "The division was formed in 1939 as part of the Ordnungspolizei or Orpo (uniformed national police). While all German police organizations were controlled by Reichsführer-SS Heinrich Himmler in his capacity as Chief of German Police in the Interior Ministry, they were not at this time considered part of the SS, nor was the Polizei Division on par with the other Waffen-SS divisions. This status was reflected in the quality of the equipment they were issued and their retention of police insignia and rank structure. The division was transferred to the Waffen-SS in 1942 and was upgraded to a Panzergrenadier division. It fought in France, the Soviet Union, Greece (where it orchestrated the Distomo massacre) and Pomerania and surrendered to the Americans in May 1945."
- GER_SS_Polizeidivision_desc:0 "On July 10, 1940 the division was moved as an occupation force to the St. Dizier area and on August 2, 1940 to the French military training area Suippes. Here the division was renamed the SS Police Division and reclassified. The team strength was halved by the dismissal of older generations. The 300 artillery regiment and the 300 news division were detached from the division and returned to the army. They were replaced by new police units. The addition "SS" was assigned to the division based on a request from Himmler. On April 17, 1941, the division was finally assigned to the Waffen SS."
- GER_SS_Polizei_Gren_division_desc:0 "On February 10, 1942, all police officers who had not previously belonged to the SS were admitted to the SS. The parts of the army subordinate to the SS police division (these were commanded to the division from autumn 1939 to summer 1943 and thus part of the SS Pol. Division and only then left the army) were not admitted to the SS but incorporated as part of the division on February 10, 1942 into the "Organization of the Waffen-SS" (as formulated in the order of February 10, 1942).SS Polizei-Division was renamed to SS Polizei-Gren-Division and refitted accordigly on the SS Truppenübungsplatz Kurmark"
- GER_SS_Polizei_PzGren_division_desc:0 "In April 1943, work began on consolidating the parts of the SS Police Division that had been relocated from Russia to the Reich and to reorganize them into an SS Panzer Grenadier Division. The SS Police Division, which fought in Russia, remained excluded from the reclassification. Already in April 1943, the first units of the new division were moved to the General Government for partisan use. After the fall of Italy in July 1943, parts of the division were also relocated to Italy. With effect from October 22, 1943, the division received the designation 4th SS Polizei-PzGren-Division. The designation "police" was omitted for all units except for the division. On December 31, 1943, the division had a strength of 10,709 men."
+ GER_SS_Polizeidivision_desc:0 "On July 10, 1940 the division was moved as an occupation force to the St. Dizier area and on August 2, 1940 to the French military training area Suippes. Here the division was renamed the SS Police Division and reclassified. The team strength was halved by the dismissal of older generations. The 300 artillery regiment and the 300 news division were detached from the division and returned to the army. They were replaced by new police units. The addition \"SS\" was assigned to the division based on a request from Himmler. On April 17, 1941, the division was finally assigned to the Waffen SS."
+ GER_SS_Polizei_Gren_division_desc:0 "On February 10, 1942, all police officers who had not previously belonged to the SS were admitted to the SS. The parts of the army subordinate to the SS police division (these were commanded to the division from autumn 1939 to summer 1943 and thus part of the SS Pol. Division and only then left the army) were not admitted to the SS but incorporated as part of the division on February 10, 1942 into the \"Organization of the Waffen-SS\" (as formulated in the order of February 10, 1942).SS Polizei-Division was renamed to SS Polizei-Gren-Division and refitted accordigly on the SS Truppenübungsplatz Kurmark"
+ GER_SS_Polizei_PzGren_division_desc:0 "In April 1943, work began on consolidating the parts of the SS Police Division that had been relocated from Russia to the Reich and to reorganize them into an SS Panzer Grenadier Division. The SS Police Division, which fought in Russia, remained excluded from the reclassification. Already in April 1943, the first units of the new division were moved to the General Government for partisan use. After the fall of Italy in July 1943, parts of the division were also relocated to Italy. With effect from October 22, 1943, the division received the designation 4th SS Polizei-PzGren-Division. The designation \"police\" was omitted for all units except for the division. On December 31, 1943, the division had a strength of 10,709 men."
  GER_TK_Reiter_desc:0 "Originally named the SS Totenkopf-Reiter-Standarte (Death's-Head Horse Regiment) of 4 SS cavalry squadrons it was deployed to Poland in 1939.  On November 15, 1939 RFSS Himmler  ordered the renaming of the formation to the 1st SS Totenkopf Reiterstandarte and their expansion from four to thirteen squadrons, including two artillery batteries under the command of SS Standartenfuhrer Hermann Fegelein.\n\n§CThis will also start the event-chain to eventually form the §!§Y8. SS-Kavallerie Division 'Florian Geyer'§!"
  GER_SS_TK_Reiter_expand_1_desc:0 "By April 1940, it consisted of 8 Saber Squadrons, 9th Replacement, 10th Heavy and 11th Technical Squadrons and a 12th Horse Battery of four 80mm guns. In May it was divided into two regiments, SS Totenkopf Horse Regiments 1 & 2, each of four squadrons, 5th Heavy and 6th Horse Battery also included were Signals, Engineer and Motorcycle platoons."
- GER_SS_TK_Reiter_expand_2_desc:0 "In may 1940 the 12. SS-Totenkopf-Reiter-Standarte was divided into 2 regiments. The 1. and 2. TK-Reiter-Standarten." 
+ GER_SS_TK_Reiter_expand_2_desc:0 "In may 1940 the 12. SS-Totenkopf-Reiter-Standarte was divided into 2 regiments. The 1. and 2. TK-Reiter-Standarten."
  GER_SS_Kavallerie_regt_desc:0 "In March 1941 the 2 TK-Reiter-Standarten regiment resignated SS Kavallerie Regiments 1 and 2 and reformed again into 1st, 2nd and 3rd Saber Squadrons, 4th (Machine Gun), 5th (Mortar and Infantry Gun), 6th (Technical), 7th (Bicycle) and 8th (Horse Battery) Squadrons. In early August 1941, Himmler ordered the SS Cavalry Brigade to be formed under the command of Hermann Fegelein from the 1st and 2nd SS cavalry regiments."
  GER_SS_Kavallerie_brigade_FG_desc:0 "The SS Kavallerie-Brigade was formed when 1. SS-Kavallerie-Regiment & 2. SS-Kavallerie-Regiment merged under the command of Kommandostab RFSS. The SS-FHA ordered the two regiments to merge on 30 August 1941 and the order became effective 1 September."
  GER_ss_8_florian_geyer_desc:0 "The 8. SS-Kavallerie-Division Florian Geyer was formed as SS-Kavallerie-Division in 1942 when SS-Kavallerie-Brigade was upgraded and about 9.000 Romanian volksdeutsche drafted into the unit."
@@ -295,14 +321,14 @@
  GER_SS_Gebirgs_Division_nord_desc:0 "In January 1941 it was converted to a 'SS-Gebirgs-Division', and new units began forming in Germany for the division. These arrived in September 1942, and the division was redesigned 'SS-Gebirgs-Division Nord'. In October it got a divisional number, and was finally redesignated '6. SS-Gebirgs-Division Nord'."
  GER_SS_6_Gebirgs_Division_nord_desc:0 "In October 1943 it got a divisional number, and was finally redesignated '6. SS-Gebirgs-Division Nord'. And also some additional reinforcements"
  GER_forming_2_3_gebirgs_division_desc:0 "Following the Anschluss, the annexation of Austria by Nazi Germany in March 1938, the 2. Gebirgsjäger-Division was formed on 1 April 1938, with personnel of the 6. Infanterie-Division of the Austrian Army. Based at Innsbruck, part of Wehrkreis XVIII (military district XVIII), most of its men were from the Salzburg and Tyrol region of Austria.[\n3. Gebirgs-Division was a formation of the German Wehrmacht during World War II. Based at Graz, part of Wehrkreis XVIII (military district XVIII) and it was created from the Austrian Army's 5. and 7. Infanterie-Divisions following the Anschluss in 1938."
- GER_Das_Reich_division_desc:5 "The 2. SS Panzer Division "Das Reich" was one of 38 divisions of the Waffen-SS of Nazi Germany during World War II. Das Reich served during the invasion of France and took part in several major battles on the Eastern Front, including in the Battle of Prokhorovka against the 5th Guards Tank Army at the Battle of Kursk. It was then transferred to the West and took part in the fighting in Normandy and the Battle of the Bulge, ending the war in Hungary and Austria. Das Reich committed the Oradour-sur-Glane and Tulle massacres."
+ GER_Das_Reich_division_desc:5 "The 2. SS Panzer Division \"Das Reich\" was one of 38 divisions of the Waffen-SS of Nazi Germany during World War II. Das Reich served during the invasion of France and took part in several major battles on the Eastern Front, including in the Battle of Prokhorovka against the 5th Guards Tank Army at the Battle of Kursk. It was then transferred to the West and took part in the fighting in Normandy and the Battle of the Bulge, ending the war in Hungary and Austria. Das Reich committed the Oradour-sur-Glane and Tulle massacres."
  GER_Wiking_division_desc:5 "The 5. SS Panzer Division Wiking was an elite Panzer division among the thirty-eight Waffen-SS divisions of Nazi Germany. It was recruited from foreign volunteers in Denmark, Norway, Sweden, Finland, Estonia, the Netherlands and Belgium under the command of German officers. During World War II, the division served on the Eastern Front during World War II. It surrendered in May 1945 to the American forces in Austria."
  GER_1_ss_infantry_brigade_desc:5 "The 1. SS Infantry Brigade was a unit of the German Waffen SS formed from former concentration camp guards for service in the Soviet Union behind the main front line during the Second World War. They conducted Nazi security warfare in the rear of the advancing German troops and took part in the Holocaust. The unit also filled gaps in the front line when called upon in emergencies. In 1944, the brigade was used as the cadre in the formation of the SS Division Horst Wessel."
  GER_2_ss_infantry_brigade_desc:5 "The 2. SS Infantry Brigade (mot.) was formed on the 15 May 1941, under the command of Karl Fischer von Treuenfeld with the 4th and 5th SS Infantry (formerly Totenkopf) Regiments and began its operational service in September in the Army Group North Rear Area, under which command it would spend its entire existence. It gradually began to incorporate foreign legions of the SS under its operational control. After the western legions departed for refit, it began operating with Latvian volunteer formations and eventually was redesignated the 2nd Latvian SS Infantry Brigade and on the 18 May 1943, and used as the cadre in the formation of the Waffen Grenadier Division of the SS (2nd Latvian) in January 1944."
  GER_SS_Brigade_Schuldt_desc:5 "SS Brigade Schuldt was a formation of the Waffen SS during World War II. It was named after its commander Brigadeführer Hinrich Schuldt. It served on the Eastern Front and was composed of units drawn from the Leibstandarte SS Adolf Hitler, Das Reich, Polizei Divisions and a detachment from the Luftwaffe."
- GER_ss_7_prinz_eugen_desc:5 "The 7. SS-Freiwilligen Gebirgs-Division "Prinz Eugen" was a German mountain infantry division of the Waffen-SS during World War II. It served only in occupied Yugoslavia. The Waffen-SS was the armed wing of the German Nazi Party that served alongside but was never formally part of the Wehrmacht. Formed in 1941 from both Germans and Volksdeutsche (ethnic German) volunteers and conscripts from the Banat, Independent State of Croatia (NDH), Hungary and Romania, the division fought a counter-insurgency campaign against communist-led Yugoslav Partisan resistance forces in the German-occupied territories of Serbia and Montenegro, and in the NDH. It was given the title Prinz Eugen after Prince Eugene of Savoy, an outstanding military leader of the Habsburg Empire who liberated the Banat and Belgrade from the Ottoman Empire in the Austro-Turkish War of 1716–18. It was initially named the SS-Freiwilligen-Division Prinz Eugen."
+ GER_ss_7_prinz_eugen_desc:5 "The 7. SS-Freiwilligen Gebirgs-Division \"Prinz Eugen\" was a German mountain infantry division of the Waffen-SS during World War II. It served only in occupied Yugoslavia. The Waffen-SS was the armed wing of the German Nazi Party that served alongside but was never formally part of the Wehrmacht. Formed in 1941 from both Germans and Volksdeutsche (ethnic German) volunteers and conscripts from the Banat, Independent State of Croatia (NDH), Hungary and Romania, the division fought a counter-insurgency campaign against communist-led Yugoslav Partisan resistance forces in the German-occupied territories of Serbia and Montenegro, and in the NDH. It was given the title Prinz Eugen after Prince Eugene of Savoy, an outstanding military leader of the Habsburg Empire who liberated the Banat and Belgrade from the Ottoman Empire in the Austro-Turkish War of 1716–18. It was initially named the SS-Freiwilligen-Division Prinz Eugen."
  GER_SS_RONA_desc:5 "29. Waffen-SS Grenadier Division 'RONA' (1st Russian)(also known as the Waffen-Sturm-Brigade der SS RONA, and Kaminski Brigade) was a collaborationist formation composed of Soviet nationals from the territory of the Lokot Autonomy in Axis-occupied areas of the RSFSR in the Soviet Union during the German–Soviet War of 1941 until 1945. It was founded in late 1941 as auxiliary police with 200 personnel. By mid-1943 it had grown to 10,000-12,000 men, equipped with captured Soviet tanks and artillery. Bronislav Kaminski, the unit's leader, named it the Russian National Liberation Army (Russian 'Русская освободительная народная армия (РОНА)', romanized 'Russkaya Osvoboditelnaya Narodnaya Armiya', (RONA))."
- 
+
  army_construction:0 "Use the Military for Construction"
  army_construction_desc:0 "With no war what are we paying them for?"
  GER_reichskommissariats:0 "Reichskommissariate"
@@ -317,14 +343,14 @@
  GER_reichskommissariat_kaukasien:0 "Reichskommissariat Kaukasien"
  GER_reichskommissariat_turkestan:0 "Reichskommissariat Turkmenistan"
  GER_reichskommissariat_ural:0 "Reichskommissariat Ural"
- 
+
  GER_reichskommissariat_exists: "§Y$NAME$§! exists"
  GER_reichskommissariat_exists_or_will: "§Y$NAME$§! exists or will be established"
  GER_reichskommissariat_tt: "Once we complete our occupation of the Soviet Union, §Y$NAME$§! will be automatically established with the highlighted borders."
  GER_reichskommissariat_expand_tt: "§Y$NAME$§! territory will be expanded with the highlighted states."
  GER_reichskommissariat_instant_tt: "§Y$NAME$§! will be established in the highlighted borders."
  GER_reichskommissariat_modifier_tt: "This Reichskommissariat will be established once the Soviet Union is defeated."
- 
+
  GER_the_fate_of_the_north_ural_areas: "The Fate of the North Urals Region"
  GER_the_fate_of_the_west_yenisei_areas: "The Fate of the West Yenisei Region"
  GER_expand_reichskommissariat_ukraine:0 "Expand [RKU.GetName]"
@@ -340,6 +366,7 @@
  resource_prospecting_5_times_TT:0 "\nThis decision can be done §Y5§! times.\n"
  resource_prospecting_8_times_TT: "\nThis decision can be done §Y8§! times.\n"
  resource_prospecting_9_times_TT: "\nThis decision can be done §Y9§! times.\n"
+ decision_can_be_done_5: "This decision can be done §Y5§! times.\n"
  #### Waffen SS ####
  Himmler_occult_TT:0 "\n\n§gHimmler is building an occult around him. We can't let him become too powerful.§!\n\n"
  himmler_occult:0 "Himmler's Occult"
@@ -455,7 +482,7 @@
  HMG_trade_running:0 "Already trading §YHMG Equipment§!"
  mortar_trade_running:0 "Already trading §YMortar Equipment§!"
  artillery_trade_running:0 "Already trading §YArtillery Equipment§!"
- 
+
  #### ENG ####
  ENG_league_of_nations: "League of Nations"
  ENG_science_of_lon: "Joint Research Project"
@@ -468,11 +495,11 @@
  spies_lon: "Use bureaucrats as spies"
  SPR_food_support: "Send Food Relief to Spain"
  SPR_food_support_desc: ""
- food_atleast_100_trigger: "Has at least §Y100K§! £food_resources_texticon in stockpile"
- food_atleast_100: "£food_resources_texticon §Y100K§!"
- food_atleast_100_blocked: "£food_resources_texticon §R100K§!"
- x_food_subtracted: "Removes §R[?food_sent]k§! £food_resources_texticon from the stockpile"
- x_food_added: "Adds §G[?food_received]k§! £food_resources_texticon to the stockpile\n"
+ food_atleast_100_trigger: "Has at least §Y100K§! £food_texticon in stockpile"
+ food_atleast_100: "£food_texticon §Y100K§!"
+ food_atleast_100_blocked: "£food_texticon §R100K§!"
+ x_food_subtracted: "Removes §R[?food_sent]k§! £food_texticon from the stockpile"
+ x_food_added: "Adds §G[?food_received]k§! £food_texticon to the stockpile\n"
  medical_support: "Medical Aid Given"
  SPR_medical_support: "Offer Medical Supplies"
  SPR_feed_information: "Gather information from refugees"
@@ -544,15 +571,51 @@
  send_fresh_pilots: "Send Pilots to be trained in the PLAN"
  send_fresh_pilots_desc: "Its irrelevant if they want to become a pilot or not, we need new recruits and any men will do now."
  CW_air_plan_costs: "Commonwealth Joint Air Training Costs"
- 
+
  JAP_pearl:0 "Operation AI"
- JAP_pearl_desc:0 "The American's continue to provoke us by restricting our trade and funding our opponents, now our intelligence has provided information of an opportunity to strike at the beast, let us launch a full scale attack and show them the might of the IJN"
+ JAP_pearl_desc:0 "$usa.79.d$"
+ JAP_pearl_harbor: "Operation AI"
+ JAP_pearl_harbor_desc: "$usa.79.d$"
+ JAP_pearl_advantages: "Advantages: [?pearl_score|G0]"
+ JAP_pearl_1: "§RCritical Failure§! §L(Less than 3 Advantages)§!"
+ JAP_pearl_2: "§OMajor Failure§! §L(Between 3 and 7 Advantages)§!"
+ JAP_pearl_3: "§YSmall Failure§! §L(Between 8 and 11 Advantages)§!"
+ JAP_pearl_4: "§7Success§! §L(Between 12 and 15 Advantages)§!"
+ JAP_pearl_5: "§GCritical Success§! §L(More than 15 Advantages)§!"
+ JAP_pearl_advanced_torpedoes_focus: "Has completed focus §Y$advanced_torpedoes_focus$§!"
+ JAP_pearl_JAP_carrier_warfare_experiments: "Has completed focus §Y$JAP_carrier_warfare_experiments$§!"
+ JAP_pearl_JAP_first_air_fleet: "Has completed focus §Y$JAP_first_air_fleet$§!"
+ JAP_pearl_naval_air_innovations_focus: "Has completed focus §Y$naval_air_innovations_focus$§!"
+ JAP_pearl_nrm_db_combined_carrier: "Has researched §Y$nrm_db_combined_carrier$§!"
+ JAP_pearl_nrm_carrier_operations: "Has researched §Y$nrm_carrier_operations$§!"
+ JAP_pearl_nrm_carrier_taskforce: "Has researched §Y$nrm_carrier_taskforce$§!"
+ JAP_pearl_nrm_carrier_strike: "Has researched §Y$nrm_carrier_strike$§!"
+ JAP_pearl_doctrine_level: "Has higher §YNaval Doctrine Level§!"
+ JAP_pearl_decrypted: "American Cipher is fully decrypted"
+ JAP_pearl_cryption_tech: "Has higher Decryption Tech than United States has Encryption Tech"
+ JAP_pearl_usa: "[USA.GetFlag]§Y[USA.GetName]§!:"
+ JAP_pearl_air_effort: "Has not completed either §Y$USA_fighter_effort$§! or §Y$USA_CAS$§! focus"
+ JAP_pearl_USA_war_plans_division: "Has not completed focus §Y$USA_war_plans_division$§!"
+ JAP_pearl_decrypted_usa: "Japanese Cipher is fully decrypted"
+ JAP_pearl_allies_war: "Is at war with §Y[ENG.GetNameWithFlag]§!"
  JAP_train_burma:0 "Train Burmese Independence Guerrillas"
  JAP_annex_EHA:0 "Dissolve [EHA.GetName]"
  JAP_BUR_train:0 "Training Burmese Guerrillas"
  SWE_export_markets:0 "increasing exports"
  SWE_export_markets_desc:0 "With our economy already starting to stabilise we can use the new lower value of the Krona to increase our market share in global trade"
- 
+
+ ### NOR ###
+ NOR_german_nap: "Sign nap with [GER.GetNameWithFlag]"
+ NOR_uk_dock: "Grant [ENG.GetNameWithFlag] unrestricted naval access"
+ NOR_german_training: "[GER.GetAdjectiveCap] military training"
+ NOR_british_training: "[ENG.GetAdjectiveCap] naval exercises"
+ NOR_heavy_water_uk: "Sell Heavy Water stock to [ENG.GetNameWithFlag]"
+ NOR_heavy_water_ger: "Sell Heavy Water stock to [GER.GetNameWithFlag]"
+ NOR_heavy_water_fra: "Sell Heavy Water stock to [FRA.GetNameWithFlag]"
+ influence_norwiegn_politics: "Influence Norway                             Influence: [GetNORDrift]"
+ influence_norwiegn_politics_desc: "Norway is split between British and German spheres of influences, with both sides trying to get a decisive advantage."
+ NOR_balance_display_own_side: "[?NOR.power_balance_value|%+0]"
+ NOR_balance_display_other_side: "§R-[?NOR.power_balance_value|%0]§!"
  ###FRA###
  FRA_battle_of_france:0 "The Battle of France"
  FRA_economic_mobilization_decision:0 "Mobilize the Economy"
@@ -565,7 +628,7 @@
  FRA_ask_spain_for_aid_decision:0 "Ask the Spanish Republic for Aid"
  FRA_maginot_fund_navy_capital_shipyard:0 "Fund Expansion of Arsenal de Brest Naval Yard"
  FRA_maginot_fund_navy_capital_shipyard_desc:0 "Arsenal de Brest in the Northwest is one of the cornerstones of our shipbuilding efforts. We should redirect some of the funds towards further development of the naval yard there."
- 
+
  ###ITA###
  fonda_pomezia:0 "Found town of Pomezia"
  fonda_pomezia_desc:0 "The Fifth and Last Rural Center of Pontine Marshes 'Pomezia' Will Mark the Completion of The Project to Reclaim the Marshes."
@@ -612,19 +675,19 @@
  FM_promotion_39:0 "Promotions to FM 1939"
  FM_promotion_39_desc:0 "With the Success of the Poland Campaign we should recognise those that have excelled."
  training_done_tt: "\n§YWe need to do $War_games_Army$ §Y[?training_needed]§! more times to complete the [From.GetAdjective] Armies Training, granting us one of the following bonuses:§!"
- 
+
  ###BUL###
  develop_aluminium_mines_sofia:0 "Develop Sofia Bauxite Mines"
  develop_chromium_mines_plovdiv:0 "Develop Plovdiv Chromium Mines"
  develop_tungsten_mines_plovdiv:0 "Develop Plovdiv Tungsten Mines"
- 
+
  ###BUL###
 
  ###CAN###
  develop_mazaruni_bauxite_deposits:0 "Develop Mazaruni Bauxite Mines"
  tommys_march:0 "March the Tommy's"
  tommys_march_desc:0 "Our troops are poorly disciplined and even less trained, a bit of walking in full uniform should do the trick"
- 
+
  ###IRE###
  IRE_arrest_ira:0 "Arrest IRA Members"
  IRE_arrest_ira_desc:0 "Send in the police to crack a few heads"
@@ -641,16 +704,16 @@
  ROM_armand_calinescu_plan_flag:0 "Calinescu reveals his plan"
  fascism_banned_flag:0 "Fascist Party is Banned"
  political_affairs_ongoing_flag:0 "Faction Affairs Ongoing"
- 
+
  #Doctrine activation
  doctrines:0 "Land Doctrines"
- 
+
  #Research Centres
  research_centre_1_lost:0 "Research Centre Lost"
  research_centre_1_lost_desc:0 "We have lost one of our Research Centres! Our scientists could escape with some of their data, but they will not be able to research in the long run."
  research_centre_1_regained:0 "Research Centre Regained"
  research_centre_1_regained_desc:0 "We have recently reconquered one of our Research Centres from the enemy. Our scientists will resume their research soon."
- 
+
  research_centre_2_lost:0 "Research Centre Lost"
  research_centre_2_lost_desc:0 "We have lost one of our Research Centres! Our scientists could escape with some of their data, but they will not be able to research in the long run."
  research_centre_2_regained:0 "Research Centre Regained"
@@ -660,72 +723,72 @@
  research_centre_3_lost_desc:0 "We have lost one of our Research Centres! Our scientists could escape with some of their data, but they will not be able to research in the long run."
  research_centre_3_regained:0 "Research Centre Regained"
  research_centre_3_regained_desc:0 "We have recently reconquered one of our Research Centres from the enemy. Our scientists will resume their research soon."
- 
+
  research_centre_4_lost:0 "Research Centre Lost"
  research_centre_4_lost_desc:0 "We have lost one of our Research Centres! Our scientists could escape with some of their data, but they will not be able to research in the long run."
  research_centre_4_regained:0 "Research Centre Regained"
  research_centre_4_regained_desc:0 "We have recently reconquered one of our Research Centres from the enemy. Our scientists will resume their research soon."
- 
+
  research_centre_5_lost:0 "Research Centre Lost"
  research_centre_5_lost_desc:0 "We have lost one of our Research Centres! Our scientists could escape with some of their data, but they will not be able to research in the long run."
  research_centre_5_regained:0 "Research Centre Regained"
  research_centre_5_regained_desc:0 "We have recently reconquered one of our Research Centres from the enemy. Our scientists will resume their research soon."
- 
+
  research_centre_6_lost:0 "Research Centre Lost"
  research_centre_6_lost_desc:0 "We have lost one of our Research Centres! Our scientists could escape with some of their data, but they will not be able to research in the long run."
  research_centre_6_regained:0 "Research Centre Regained"
  research_centre_6_regained_desc:0 "We have recently reconquered one of our Research Centres from the enemy. Our scientists will resume their research soon."
- 
+
  research_centre_7_lost:0 "Research Centre Lost"
  research_centre_7_lost_desc:0 "We have lost one of our Research Centres! Our scientists could escape with some of their data, but they will not be able to research in the long run."
  research_centre_7_regained:0 "Research Centre Regained"
  research_centre_7_regained_desc:0 "We have recently reconquered one of our Research Centres from the enemy. Our scientists will resume their research soon."
- 
+
  research_centre_8_lost:0 "Research Centre Lost"
  research_centre_8_lost_desc:0 "We have lost one of our Research Centres! Our scientists could escape with some of their data, but they will not be able to research in the long run."
  research_centre_8_regained:0 "Research Centre Regained"
  research_centre_8_regained_desc:0 "We have recently reconquered one of our Research Centres from the enemy. Our scientists will resume their research soon."
- 
+
  research_centre_9_lost:0 "Research Centre Lost"
  research_centre_9_lost_desc:0 "We have lost one of our Research Centres! Our scientists could escape with some of their data, but they will not be able to research in the long run."
  research_centre_9_regained:0 "Research Centre Regained"
  research_centre_9_regained_desc:0 "We have recently reconquered one of our Research Centres from the enemy. Our scientists will resume their research soon."
- 
+
  research_centre_10_lost:0 "Research Centre Lost"
  research_centre_10_lost_desc:0 "We have lost one of our Research Centres! Our scientists could escape with some of their data, but they will not be able to research in the long run."
  research_centre_10_regained:0 "Research Centre Regained"
  research_centre_10_regained_desc:0 "We have recently reconquered one of our Research Centres from the enemy. Our scientists will resume their research soon."
- 
+
  research_centre_11_lost:0 "Research Centre Lost"
  research_centre_11_lost_desc:0 "We have lost one of our Research Centres! Our scientists could escape with some of their data, but they will not be able to research in the long run."
  research_centre_11_regained:0 "Research Centre Regained"
  research_centre_11_regained_desc:0 "We have recently reconquered one of our Research Centres from the enemy. Our scientists will resume their research soon."
- 
+
  research_centre_12_lost:0 "Research Centre Lost"
  research_centre_12_lost_desc:0 "We have lost one of our Research Centres! Our scientists could escape with some of their data, but they will not be able to research in the long run."
  research_centre_12_regained:0 "Research Centre Regained"
  research_centre_12_regained_desc:0 "We have recently reconquered one of our Research Centres from the enemy. Our scientists will resume their research soon."
- 
+
  research_centre_13_lost:0 "Research Centre Lost"
  research_centre_13_lost_desc:0 "We have lost one of our Research Centres! Our scientists could escape with some of their data, but they will not be able to research in the long run."
  research_centre_13_regained:0 "Research Centre Regained"
  research_centre_13_regained_desc:0 "We have recently reconquered one of our Research Centres from the enemy. Our scientists will resume their research soon."
- 
+
  research_centre_14_lost:0 "Research Centre Lost"
  research_centre_14_lost_desc:0 "We have lost one of our Research Centres! Our scientists could escape with some of their data, but they will not be able to research in the long run."
  research_centre_14_regained:0 "Research Centre Regained"
  research_centre_14_regained_desc:0 "We have recently reconquered one of our Research Centres from the enemy. Our scientists will resume their research soon."
- 
+
  research_centre_15_lost:0 "Research Centre Lost"
  research_centre_15_lost_desc:0 "We have lost one of our Research Centres! Our scientists could escape with some of their data, but they will not be able to research in the long run."
  research_centre_15_regained:0 "Research Centre Regained"
  research_centre_15_regained_desc:0 "We have recently reconquered one of our Research Centres from the enemy. Our scientists will resume their research soon."
- 
+
  research_centre_16_lost:0 "Research Centre Lost"
  research_centre_16_lost_desc:0 "We have lost one of our Research Centres! Our scientists could escape with some of their data, but they will not be able to research in the long run."
  research_centre_16_regained:0 "Research Centre Regained"
  research_centre_16_regained_desc:0 "We have recently reconquered one of our Research Centres from the enemy. Our scientists will resume their research soon."
- 
+
  ## CMD power decisions
  War_games_navy:0 "Naval War Games"
  War_games_navy_desc:0 "Training our navy will allow our admirals to be better prepared for the next war"
@@ -740,6 +803,7 @@
  War_games_Airforce_tt:0 "§C 50%§! chance of a new ace pilot"
  War_games_Army:0 "Army War Games"
  War_games_Army_desc:0 "Some of our generals lack basic field skills, with large scale exercises we can improve their command"
+ GER_War_games_Army: "Army War Games"
  Military_Parade:0 "Military Parade in [Root.GetCapital]"
  Military_Parade_desc:0 "We can show our people the strength of our armed forces and increase our standing"
  Military_Parade_tt:0 "At least one unit in §Y[Root.GetCapital]§!"
@@ -749,13 +813,13 @@
  Military_Parade_targeted:0 "Military Parade in §Y[?FROM.original_capital.GetName]§!"
  Military_Parade_targeted_tt:0 "At least one unit in §Y[?FROM.original_capital.GetName]§!"
  Military_Effect_targeted_tt:0 "Due to the §Ypopulation§!, the §Yvalue§! of §Y[?FROM.original_capital.GetName]§! and the §Ydays§! since the last §YParade§!:\n"
- 
+
  train_command:0 "Reform Military command"
  train_command_desc:0 "By using the experience we have gained on the field we can begin to reform our command structure"
  waging_war:0 "At War"
  SOV_honour_MR_pact:0 "$soviet.36.t$"
  SOV_honour_MR_pact_desc:0 "$soviet.36.d$"
- 
+
  SOV_winter_war_mission: "Defeat [FIN.GetNameDef]"
  SOV_winter_war_outcome_tt: "Depending on the §Yamount of days§! it takes to achieve this mission we get the following:"
  SOV_winter_war_outcome_1: "\n£trigger_yes §GLess than 25 days:§!"
@@ -766,12 +830,12 @@
  SOV_winter_war_outcome_2_false: "\n£trigger_no §7Less than 40 days:§!"
  SOV_winter_war_outcome_3_false: "\n£trigger_no §YLess than 125 days:§!"
  SOV_winter_war_outcome_4_false: "\n£trigger_no §OLess than 180 days:§!"
- 
- SOV_2nd_steel_refineries:0 "More §YSteel Mills§! than [GER.GetNameWithFlag]. They have §Y[?GER.num_refinery@steel]§!\n §YOR§! more than §Y[?steel_ref_target]§! §YSteel Mills§!. Current Refinery Count: §Y[?SOV.num_refinery@steel]§!" 
+
+ SOV_2nd_steel_refineries:0 "More §YSteel Mills§! than [GER.GetNameWithFlag]. They have §Y[?GER.num_refinery@steel]§!\n §YOR§! more than §Y[?steel_ref_target]§! §YSteel Mills§!. Current Refinery Count: §Y[?SOV.num_refinery@steel]§!"
  SOV_2nd_resource_steel:0 "More than §Y[?sov.steel_target]§! £resources_strip|5  extracted by the Soviet Union"
  SOV_2nd_resource_coal:0 "More than §Y[?sov.coal_target]§! £resources_strip|8  extracted by the Soviet Union ([?num_coal|0]; before coal use for energy)"
  SOV_2nd_resource_iron:0 "More than §Y[?sov.iron_target]§! £resources_strip|9  extracted by the Soviet Union ([?num_iron|0])"
- SOV_2nd_resource_oil:0 "More than §Y[?sov.oil_target]§! £oil_icon  extracted by the Soviet Union ([?resource_produced@oil|0])"
+ SOV_2nd_resource_oil:0 "More than §Y[?sov.oil_target]§!£oil_texticon extracted by the Soviet Union ([?resource_produced@oil|0])"
  SOV_2nd_resource_fuel: "More than §Y[?sov.fuel_target_in_k|0]K§! £fuel_state in Storage ([?fuel_k|0]K)"
  SOV_JAP_border_clashes:0 "Border Clashes"
  SOV_JAP_border_clashes_desc:0 "Tensions between the Soviet Union and [JAP.GetNameDef] have grown to the point that we now repeatedly clash with each other across the borders of Manchuria."
@@ -779,22 +843,22 @@
  SOV_JAP_border_clashes_SOV_wins_desc: "The Soviet Union has won [?SOV.border_strength|Y0] border skirmishes."
  SOV_JAP_border_clashes_JAP_wins: "[?JAP.border_strength]"
  SOV_JAP_border_clashes_JAP_wins_desc: "The Empire of Japan has won [?JAP.border_strength|Y0] border skirmishes."
- 
+
  JAP_prepare_border_conflict_with_SOV: "Prepare Border Conflict from §Y[From.GetName]§!"
  JAP_prepare_border_conflict_with_SOV_desc: "The [SOV.GetName] has exhausted our patience and continues with their incursions into Manchurian territory. A show of force from the Army will put an end to this."
  JAP_prepare_border_conflict_with_SOV_tt: "We will be able to select which enemy state to attack.\n"
  JAP_border_conflict_with_SOV: "Start Border Conflict in §Y[From.GetName]§!"
  JAP_border_conflict_with_SOV_desc: "The [SOV.GetName] has exhausted our patience and continues with their incursions into Manchurian territory. A show of force from the Army will put an end to this."
  JAP_border_conflict_with_SOV_defender_tt: "If we do not win the skirmish the Border War will be concluded and the defender declared victorious."
- 
+
  SOV_prepare_border_conflict_with_JAP: "Prepare Border Conflict from §Y[From.GetName]§!"
  SOV_prepare_border_conflict_with_JAP_desc: ""
  SOV_prepare_border_conflict_with_JAP_tt: "We will be able to select which enemy state to attack.\n"
  SOV_border_conflict_with_JAP: "Start Border Conflict in §Y[From.GetName]§!"
  SOV_border_conflict_with_JAP_desc: ""
  SOV_border_conflict_with_JAP_defender_tt: "If we do not win the skirmish the Border War will be concluded and the defender declared victorious."
- 
- 
+
+
  SOV_JAP_terrain_recon: "Terrain Reconnaissance"
  SOV_JAP_terrain_recon_desc: "Survey the surrounding terrain of the area to gain a tactical advantage."
  SOV_JAP_local_fortifications: "Construct Fortifications"
@@ -820,7 +884,7 @@
  BW_cost_25: "£border_war_texticon  §Y25§!"
  BW_cost_25_blocked: "£border_war_texticon  §R25§!"
  border_cooldown: "Has conducted a Border War in the last §Y180§! days"
- 
+
  border_skirmish: "Valour at the Border"
  border_strength_reset_TT:0 "Resets Border Achievements to 4"
  prepare_border_conflict_soviets:0 "Prepare Border Conflict in §Y[From.GetName]§!"
@@ -848,10 +912,10 @@
  SOV_JAP_raid:0 "Raid local supplies"
  SOV_JAP_land:0 "Shift the Borders"
  SOV_JAP_citation: "Commend the Troops"
- 
+
  SOV_JAP_raid_tt:0 "At least §Y3 Border Achievements§!"
  SOV_JAP_land_tt:0 "At least §Y25 Border Achievements§!"
- 
+
  border_increased_TT:0 "Increases §YBorder Achievements§! by $RIGHT|0$"
  border_reduced_TT:0 "Reduces §YBorder Achievements§! by $RIGHT|0$"
  border_reset_TT:0 "Resets §YBorder Achievements§! to $RIGHT|0$"
@@ -872,8 +936,8 @@
  SOV_2nd_year_plan_result_green: "[!green_click]"
  SOV_2nd_year_plan_result_super_green_range: "§GSuccess§!"
  SOV_2nd_year_plan_result_super_green: "[!super_green_click]"
- 
- 
+
+
  SOV_aid_industry_SIK:0 "Aid [SIK.GetAdjective] Industry"
  SOV_aid_industry_PRC:0 "Aid the [PRC.GetName] Industry"
  SOV_aid_industry_CHI:0 "Aid [CHI.GetAdjective] Industry"
@@ -905,6 +969,7 @@
  SOV_2nd_rations_stored: "More than §Y[?sov.food_target]K Rations§! stored by the Soviet Union ([?sov.food|0]K)"
  SOV_2nd_tractors:0 "More than §Y[?sov.tractor_target]§! £tractor  produced by the Soviet Union ([?tractors_produced|0])"
  SOV_great_patriotic_war: "Great Patriotic War"
+ SOV_great_patriotic_war_desc: "$SOV_GreatPatriotic_War_speech_desc$"
  SOV_tractors:0 "Soviet Tractors"
  SOV_tractors_desc:0 "Tractors form the backbone of our agricultural and industrial economy."
  SOV_tractor_factories: "[?tractor_plants|G0]"
@@ -916,6 +981,12 @@
  SOV_tractor_total_production: "[?tractors_produced|Y*2]"
  SOV_tractor_total_production_tt: "We have produced a total of [?tractors_produced|Y*2] Tractors.\n\nIn times of war Tractor Plants can be converted to support our arms industry. Currently this would amount to:\n[GetSOVTractorPlantConversion]"
  SOV_build_plant:0 "Commission Tractor Plant"
+ SOV_modify_tractor: "Modify §Y$tractor_production_costs$§! by"
+ SOV_tractor_plant_cic_tt: "$civilian_factory_use$: $RIGHT|-0=$"
+ plants_facs_tt: "$country_resource_tank_production$: $RIGHT|-0=$"
+ plants_cost_tt: "$country_resource_cost_steel$: $RIGHT|-0=$"
+
+
  SOV_distribute_tractors:0 "Distribute Tractors to the Peasants"
  SOV_distribute_tractors_collective:0 "Distribute Tractors to the Peasants"
  farm_tractor_available_tt:0 "More than §Y[?sov.farm_tractors]§! £tractor Available"
@@ -946,13 +1017,15 @@
  SOV_spainish_civil_war_goal_desc: "Stalin wants a new client state in Spain, anything other than total victory will lead to consequences"
  nationalist_win_scw: "Allow the Nationalists to win the war"
  republicans_win_scw: "Republican Victory"
- 
+ AFG_aid_uyghurs: "Aid Uyghurs"
+ AFG_aid_uyghurs_desc: "Our Muslim Brothers deserve to be free from the red threat and the Chinese"
+
  coordinate_war_effort:0 "Coordinate the War Effort"
  coordinate_war_effort_desc:0 "[Root.GetCoordinationTarget]"
  dont_defend_FROM:0 "Don't defend §Y[From.GetAdjective]§! borders"
  EAI_diplomacy_ignore_borders_DECISION:0 "Don't allow Allied Troops on our fronts"
  dont_defend_ROOT_TT:0 "will not defend §Y[Root.GetAdjective]§! borders."
- 
+
  improve_worker_insurance:0 "Improve Workers Insurance"
  improve_worker_insurance_desc:0 "The Workplace is a dangerous place, and during these times small work accidents can have horrendous consequences for a Worker."
  improve_worker_settlements:0 "Improve Worker Settlements"
@@ -1023,7 +1096,7 @@
  POPULARITY_TOOLTIP:0 "§YPopularity§! represents the support a faction receives from certain sectors of the population (be they military, proletarian, peasant or right-wing radicals). \nThe higher the §YPopularity§!, the more likely it is that a faction will confront the government. \nBefore destroying a faction, it is necessary to complete certain decisions to weaken it and reduce its §YPopularity§!."
  ROM_kings_strife_for_power:0 "Kings Strife for Power"
  ROM_kings_strife_for_power_desc:0 "King Carol II insists on authority of the crown - authority that was surrendered to democratic institutions by past monarchs. For the Crown to be rightfully on top, political factions must be weak and bickering."
- 
+
  ROM_support_liberal_economic_proposal: "Support Liberals Economic Proposals"
  ROM_diplomatic_visits_FRA_POL_CZE: "Conduct Diplomatic Visits"
  ROM_award_productive_farms: "Award productive Farms"
@@ -1033,7 +1106,7 @@
  ROM_nudge_calinescu_to_divide_PNT: "Divide PNT through Calinescu"
  ROM_fund_political_organization: "Fund Political Organizations"
  ROM_defeat_iron_guard: "Crush the Legionary Rebellion"
- 
+
  ROM_iron_guard_category: "The Iron Guard"
  ROM_iron_guard_category_desc: "$ROM_iron_guard_TOOLTIP$$ROM_iron_guard_breakdown$"
  ROM_iron_guard_breakdown: "\n\nBase Iron Guard Activity Duration: [?ROM_iron_guard_activity_duration|Y0]\n    - From Fascism Support: [?ROM_iron_guard_activity_fascism|=+0%]\n    - From Low Stability: [?ROM_iron_guard_activity_stability|=+0%]\n    - From Events and Focuses: [?ROM_iron_guard_activity_anger|=+0%]"
@@ -1085,7 +1158,7 @@
  democratic_bloc_loyalty_value:0 "\n\nLoyalty of the [GetDemocraticBlocNameAndIcon]: [?ROOT.democratic_bloc_loyalty|G0]"
  agrarianism_loyalty_value:0 "\n\nLoyalty of the [GetAgrarianismPartyNameAndIcon]: [?ROOT.agrarianism_party_loyalty|G0]"
  neutrality_loyalty_value:0 "\n\nLoyalty of the [GetNeutralityPartyNameAndIcon]: [?ROOT.neutrality_party_loyalty|G0]"
-  
+
  GER_generals_faction_loyalty_value:0 "\n\nLoyalty of the £iron_cross Officer Corps: [?ROOT.GER_officer_loyalty|G0]"
  ROM_iron_guard_name_and_icon:0 "£iron_guard Legionary Movement"
  ROM_crown_council_name_and_icon:0 "£crown Crown Council"
@@ -1134,7 +1207,7 @@
  ROM_iron_guard_activity_chaos_shops: "Iron Guard looting shops"
  ROM_iron_guard_activity_chaos_assembly: "Iron Guard packing local assemblies"
  ROM_iron_guard_activity_chaos_hunt: "Iron Guard hunting political opponents"
- 
+
  exposed_fascist_conspirator_tt:0 "This will slightly delay any coup the [GetIronGuardName] faction may be planning."
  faction_loyalty_increase_large_tt:0 "This will slightly delay any coup the [GetIronGuardName] faction may be planning."
 
@@ -1304,7 +1377,7 @@
 
  bravado_hold:0 "Bravado"
  bravado_hold_desc:0 "This is not defeat, this is a tactical retreat! \n §G While this decision is active your generals will not decrease their skill trait when loosing battles.§!"
- 
+
  place_cores:0 "Country Cores"
  place_country_cores:0 "Place [From.GetAdjective] cores"
  place_country_cores_desc:0 "Place [From.GetAdjective] cores on the map"
@@ -1321,19 +1394,19 @@
  puppet_build_pill_city:0 "Encourage Pillbox construction in a key city [From.GetAdjective]"
  puppet_build_pill_border:0 "Encourage Pillbox construction on a border in [From.GetAdjective]"
  research_centre_construction:0 "£tech_mod Invest in Construction Research"
- 
+
  remove_incompetent_industry:0 "Remove incompetent industry"
  remove_incompetent_industry_desc:0 "Our nation's industry has greatly expanded and our new knowledge allows us to develop a modern industry"
- 
+
  MEN_reclaim_china:0 "Claim the Mainland"
  MEN_reclaim_china_desc:0 "The people still resist our efforts to control the mainland, we need to take the long road ahead of rebuilding the basic structures of provincial administrations and slowly regain the acceptance as the legitimate regime."
- 
+
  MAN_reclaim_china:0 "Claim Chinese Land"
  MAN_reclaim_china_desc:0 "The people still resist our efforts to control Chinese land, we are the rightful heirs and should demand control of Japanese holdings in Northern China."
- 
+
  imperial_lineage_claims:0 "Reclaim Chinese territory again."
  imperial_lineage_claims_desc:0 "We can send the demands again now that more territory is available!"
- 
+
  reclaim_1:0 "Setup the administration in Guanxi."
  reclaim_1_desc:0 "Setup the administration in Guanxi."
  reclaim_2:0 "March into the mainland plains."
@@ -1342,13 +1415,13 @@
  reclaim_3_desc:0 "The centralized governmental body will remain in the coastal provinces to cement the Japanese influence though."
  reclaim_4:0 "Some form of control in the interior."
  reclaim_4_desc:0 "The interior of China is vast and not as densely populated but we need to regain full control there to setup defences on our new frontiers."
- 
+
  men_has_done_main_or_south_tt:0 "Has completed §YSetup the administration in Guanxi§! or §GMarch into the mainland plains§! decision."
  men_has_done_central_tt:0 "Has completed §YSetup our rule in central China§! decision."
  warlords_support_PRC_with_militia:0 "Support [From.GetNameDef] with troops"
  warlords_support_CHI_with_militia:0 "Support [From.GetNameDef] with troops"
  warlord_sending_troops:0 "Another Chinese Warlord is already sending support"
- 
+
  CHI_burma_288:0 "[288.GetName] is part of the Burma-Road\n[288.GetBurmaRoadStateStatus]"
  CHI_burma_640:0 "[640.GetName] is part of the Burma-Road\n[640.GetBurmaRoadStateStatus]"
  CHI_burma_325:0 "[325.GetName] is part of the Burma-Road\n[325.GetBurmaRoadStateStatus]"
@@ -1382,17 +1455,17 @@
  align_norway_desc:0 "The Nation of Norway is still allowing large amounts of Swedish ore to flow through to the German war machine, Given their response to our actions with the Altmark it is time that we increase the pressure"
  foreign_minister_adventures:0 "Diplomatic Efforts"
  foreign_minister_adventures_desc:0 "One of the main tasks of the Ministry of Foreign Affairs is the positive external presentation of us and the deepening of relations with countries around the world.\nOur Foreign Minister attaches great importance to these, and the brightest ministry minds are working out plans day after day on how we can increase our foreign influence.\nAt the same time, embassies abroad are also good starting points for ... other activities that are more likely to take place in secret.\n §ONote the trait of your foreign minister will impact the likelihood of the kind of effort undertaken§!"
- 
+
  ROM_execute_iron_guard_leaders:0 "Execute [GetIronGuardName] Leaders"
- ROM_execute_iron_guard_leaders_desc:0 "" 
+ ROM_execute_iron_guard_leaders_desc:0 ""
  ROM_integrate_the_iron_guard:0 "Integrate the [GetIronGuardName]"
- iron_guard_destroyed_flag:0 "Legionary Movement has been Purged" 
- iron_guard_coup_flag:0 "Legionary Movement coup is in progress" 
- iron_guard_integrated_flag:0 "Legionary Movement has been peacefully Integrated" 
- iron_guard_leaders_executed_flag:0 "Legionary leaders have not been executed" 
- impending_iron_guard_coup_flag:0 "Fascist Coup is imminent" 
- impending_iron_guard_coup_chaos_flag:0 "Fascist Coup is imminent" 
- antonescu_sides_with_legionaries:0 "Antonescu Sides with the Legionaries" 
+ iron_guard_destroyed_flag:0 "Legionary Movement has been Purged"
+ iron_guard_coup_flag:0 "Legionary Movement coup is in progress"
+ iron_guard_integrated_flag:0 "Legionary Movement has been peacefully Integrated"
+ iron_guard_leaders_executed_flag:0 "Legionary leaders have not been executed"
+ impending_iron_guard_coup_flag:0 "Fascist Coup is imminent"
+ impending_iron_guard_coup_chaos_flag:0 "Fascist Coup is imminent"
+ antonescu_sides_with_legionaries:0 "Antonescu Sides with the Legionaries"
  ROM_send_security_to_supress_assaults:0 "Send security to suppress radicals"
  ROM_dismiss_packed_assemblies:0 "Dismiss packed assemblies"
  ROM_military_protection_of_political_prisoners:0 "Grant military protection to political refugees"
@@ -1414,7 +1487,7 @@
  seize_broadcasting_centers:0 "Seize Broadcasting Centers"
  arm_legionaries:0 "Arm the Legionaries"
  appoint_capitanul_to_camarilla:0 "Appoint The Captain to the Camarilla"
- 
+
  USA_Yamamoto:0 "Authorize Operation Vengeance"
  USA_Yamamoto_desc:0 "With Japanese codes decrypted, we have an opportunity to take out Admiral Yamamoto, one of the masterminds behind the Imperial Navy. We are not certain exactly when an opportunity will present itself, but we can authorize an operation to do so when it does."
  USA_stop_texaco:0 "Ban Texaco Shipments to [SPA.Getname]"
@@ -1429,7 +1502,7 @@
  #IRE
  IRE_army_organisation:0 "Irish Defence Forces"
  IRE_army_organisation_desc:0 "The Defence Forces of Ireland in 1936 was in a sorry state. Demobilised since the Civil War of 1922-23 and purposefully reduced since the failed Army Mutiny of 1924, the Army is no more than a couple front-line battalions, with several more territorial second-rate battalions in reserve. The Army is organised into four commands: the East, South, West and Curragh Commands, all of which are responsible for the defence of their assigned areas. The Curragh Command is comprised of the more advanced arms of the Army, including the mechanised Cavalry Corps and the Anti-Air Artillery. With only one squadron of bi-planes, the Air Corps remains criminally under-funded and under-equipped like its ground counterpart, all the while no sort of Navy exists to protect the shores of the State."
- 
+
  #RAJ
  RAJ_Arya_Marriage: "Arya Marriage Validation Act"
  RAJ_Arya_Marriage_desc: "An Act to recognise and remove doubts as to the validity of inter-marriages current among Arya Samajists"
@@ -1443,9 +1516,11 @@
  RAJ_pac: "Form the Provincial Armed Constabulary"
  RAJ_pac_desc: "They can be assigned to VIP duty or to maintain law and order during fairs, festivals, athletic events, elections, and natural disasters. They are also deployed to quell outbreaks of student or labor unrest, organized crime, and communal riots; to maintain key guard posts; and to participate in antiterrorist operations"
  RAJ_temple: "The Laxminarayan Mandir"
- RAJ_temple_desc: "It is the first large Hindu temple built in Delhi and is often called Birla Mandir due to being constructed by the Birla family. The temple is spread over 3 hectares (7.5 acres), adorned with many shrines, fountains, and a large garden with Hindu and Nationalistic sculptures, and also houses Geeta Bhawan for discourses." 
+ RAJ_temple_desc: "It is the first large Hindu temple built in Delhi and is often called Birla Mandir due to being constructed by the Birla family. The temple is spread over 3 hectares (7.5 acres), adorned with many shrines, fountains, and a large garden with Hindu and Nationalistic sculptures, and also houses Geeta Bhawan for discourses."
  RAJ_farming_improvements: "Widescale Farming Improvements"
  RAJ_farming_improvements_desc: "With new Technical skills and methods we can improve the yeilds of a significant number of our crops"
+ SPR_india_spain_committee: "Establish the India Spain Committee"
+ SPR_india_spain_committee_desc: "With this committee we aim to send an envoy to meet with the Republicans, we will fundraise to provide an Ambulance to “the courageous Spanish democrats in the name of the people of India and Ceylon.”"
 
  war_propaganda_casualties:0 "Exhort Heroism"
  war_propaganda_casualties_desc:0 "Although the death toll of our flying aces rises, our people must be taught that only in battle are heroes forged."
@@ -1453,7 +1528,7 @@
  war_propaganda_convoys_desc:0 "Even civilians can help win the war - by care and attention to our material usage, every gram of steel can be made twice as valuable to the war effort."
  war_propaganda_bombing:0 "Bolster Spirits"
  war_propaganda_bombing_desc:0 "Though bombs fall all around us, our brave workers soldier on. It is by this spirit that we will be victorious."
- 
+
  ############### Foreign MIOs ###############
  available_mio_tt: "§GAvailable§! as §YMilitary Industrial Organization§!: "
  foreign_mio_decisions_category: "Invite Foreign Industries"
@@ -1486,40 +1561,27 @@
 
  ############### Generic Purchase Ship ################
 
-  generic_purchase_old_ships_category:0 "Naval Procurement"
-  generic_purchase_old_ships_category_desc:0 "With the world becoming increasingly unstable, we need to expand our naval power projection capabilities. Luckily for us, some of the major navies may be willing to part with their older vessels."
-  purchase_ships_eng:0 "[ENG.GetFlag] Purchase old [ENG.GetAdjective] Destroyers"
-  purchase_ships_sov:0 "[SOV.GetFlag] Purchase old [SOV.GetAdjective] Battleships"
-  purchase_ships_ger:0 "[GER.GetFlag] Purchase old [GER.GetAdjective] U-Boats"
-  purchase_ships_usa:0 "[USA.GetFlag] Purchase old [USA.GetAdjective] Destroyers"
+ generic_purchase_old_ships_category:0 "Naval Procurement"
+ generic_purchase_old_ships_category_desc:0 "With the world becoming increasingly unstable, we need to expand our naval power projection capabilities. Luckily for us, some of the major navies may be willing to part with their older vessels."
+ purchase_ships_eng:0 "[ENG.GetFlag] Purchase old [ENG.GetAdjective] Destroyers"
+ purchase_ships_sov:0 "[SOV.GetFlag] Purchase old [SOV.GetAdjective] Battleships"
+ purchase_ships_ger:0 "[GER.GetFlag] Purchase old [GER.GetAdjective] U-Boats"
+ purchase_ships_usa:0 "[USA.GetFlag] Purchase old [USA.GetAdjective] Destroyers"
 
   #### Generic Refit Civilian Ships ####
-  generic_refit_civilian_ships_category: "Military Refit for Civilian Ships"
-  generic_refit_civilian_ships_category_desc: "Our fleet can not realistically hope to compete with the much larger naval forces that threaten us. We must hastily procure a bigger fleet by refitting civilian vessels for military purposes."
-  refit_to_destroyer: "Refit ships to Destroyers"
-  refit_to_cruiser: "Refit ships to Cruisers"
-  
+ generic_refit_civilian_ships_category: "Military Refit for Civilian Ships"
+ generic_refit_civilian_ships_category_desc: "Our fleet can not realistically hope to compete with the much larger naval forces that threaten us. We must hastily procure a bigger fleet by refitting civilian vessels for military purposes."
+ refit_to_destroyer: "Refit ships to Destroyers"
+ refit_to_cruiser: "Refit ships to Cruisers"
+
   #### Special Forces
-  diversify_special_forces: "Diversify Elite Forces"
-  diversify_special_forces_desc: "Our conventional forces simply aren't enough to combat the oncoming storm. We must innovate."
-  add_potential_special_forces_tree_tt: "Adds §H1§! free Special Forces §HBranch Specialism§!"
-  franco_thia-war: "Franco [SIA.GetAdjective] War"
-  franco_thia-war_desc: "Japan grows increasingly uneasy at our progress and threatens to intervene, we must act quickly to achieve our aims"
-  JAP_franco_thai_war: "End the Franco-Siamese War"
-  JAP_franco_thai_war_desc: "Conflict between Siam and French Indochina runs contrary to our interests in the region. We can let the situation develop or intervene immediately."
-  SIA_Phahonyothin: "Extend the Phahonyothin Road"
-  SIA_bang_pu: "Establish Bang Pu Recreation Center"
-  SIA_bang_pu_desc: "With the new 'Place of Crabs' we will delight our own people and foreign tourists alike"
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
+ diversify_special_forces: "Diversify Elite Forces"
+ diversify_special_forces_desc: "Our conventional forces simply aren't enough to combat the oncoming storm. We must innovate."
+ add_potential_special_forces_tree_tt: "Adds §H1§! free Special Forces §HBranch Specialism§!"
+ franco_thia-war: "Franco [SIA.GetAdjective] War"
+ franco_thia-war_desc: "Japan grows increasingly uneasy at our progress and threatens to intervene, we must act quickly to achieve our aims"
+ JAP_franco_thai_war: "End the Franco-Siamese War"
+ JAP_franco_thai_war_desc: "Conflict between Siam and French Indochina runs contrary to our interests in the region. We can let the situation develop or intervene immediately."
+ SIA_Phahonyothin: "Extend the Phahonyothin Road"
+ SIA_bang_pu: "Establish Bang Pu Recreation Center"
+ SIA_bang_pu_desc: "With the new 'Place of Crabs' we will delight our own people and foreign tourists alike"

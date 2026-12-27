@@ -38,6 +38,7 @@
  DESIGNER_COMBAT_STATS_LABEL: "Combat Stats"
  DESIGNER_EQUIPMENT_STATS_LABEL: "Equipment Cost"
  DESIGNER_COMBATWIDTH: "Combat Width: "
+ DESIGNER_COMBATWIDTH_VALUE: "$VALUE|2~$"
  DESIGNER_COMBATWIDTH_TOOLTIP: "Combat Width: §Y$VALUE|0$§!\n\nCombat Width tells you how much room this division will take up in combat. For example if a combat has a total width of §Y80§! you can fit §Y4§! divisions with width of §Y20§!"
  DESIGNER_COMBATWIDTH_DESC: "Combat Width tells you how much room this division will take up in combat. For example if a combat has a total width of §Y80§! you can fit §Y4§! divisions with width of §Y20§!"
  DESIGNER_DIVISIONAL_COMPOSITION: "Divisional Composition"
@@ -127,7 +128,7 @@
  DIVISION_PRODUCTION_COST_LAND_MAX_EXCEEDED: "Production Cost: £production_cost $VALUE|2R$/$MAX|0$"
  DIVISION_PRODUCTION_COST_NAVAL: "Production Cost: £navprod_cost£ $VALUE|0$"
  DIVISION_PRODUCTION_COST_NAVAL_MAX: "Production Cost: £navprod_cost£ $VALUE|0$/$MAX|0$"
- DIVISION_PRODUCTION_COST_NAVAL_MAX_EXCEEDED: "Production Cost:\n£navprod_cost£ $VALUE|0R$/$MAX|0$"
+ DIVISION_PRODUCTION_COST_NAVAL_MAX_EXCEEDED: "Production Cost: £navprod_cost£ $VALUE|0R$/$MAX|0$"
  DIVISION_PRODUCTION_COST_VAL: "Estimated Production Cost:\n£production_cost£ $MINVALUE|0$ to £production_cost£ $MAXVALUE|0$"
  DIVISION_MODIFICATION_HEADER: "This template change will impact $AMOUNT|H$ divisions."
  DIVISION_GARRISON_MODIFICATION_HEADER: "This template change will impact $AMOUNT|H$ divisions and the garrison of $NUMGARRISON|H$ States."
@@ -204,6 +205,16 @@
  EQUIPMENT_DESIGNER_PRODUCTION_RESOURCE_DESC: "The §HResources§! used in the production of this design"
  EQUIPMENT_DESIGNER_PRODUCTION_COST_DESC: "The §HIndustrial Capacity§! cost to §HProduce§! this design."
  EQUIPMENT_MODULE_STAT_AVERAGED: " (averaged)"
+ MODULE_STATS_CHASSIS_BONUS: "§YStats adjusted by chassis:§!"
+ MODULE_STATS_HULL_BONUS: "§YStats adjusted by hull:§!"
+ MODULE_STATS_AIRFRAME_BONUS: "§YStats adjusted by airframe:§!"
+ TECH_MODULE_STAT_MULTIPLIER_SUFFIX: " (modules)"
+ TECH_MODULE_STAT_MULTIPLIER_DESC: "Stats gained from installed modules are adjusted by this percentage on this equipment."
+ TECH_MODULE_MULTIPLY_STAT_MULTIPLIER_SUFFIX: " (module modifiers)"
+ TECH_MODULE_MULTIPLY_STAT_MULTIPLIER_DESC: "Percentage modifiers gained from installed modules are scaled by this amount on this equipment."
+ MODULE_STATS_MULTIPLIER_MODIFIER_SUFFIX: " (modifiers)"
+ TECH_SCALED_BY_RELIABILITY_SUFFIX: " (reliability based)"
+ TECH_SCALED_BY_RELIABILITY_DESC: "This amount is multiplied by the design's final §HReliability§! and added to the equipment stats."
  EQUIPMENT_DESIGNER_ARMY_XP_COST: "£army_experience  Design Cost: $COST|Y0$"
  EQUIPMENT_DESIGNER_NAVY_XP_COST: "£navy_experience  Design Cost: $COST|Y0$"
  EQUIPMENT_DESIGNER_AIR_XP_COST: "£air_experience  Design Cost: $COST|Y0$"
@@ -286,8 +297,8 @@
  tank_designer_motorized_role_disallowed:0 "Add a module that allows the §HRecon§! role to be able to switch to it."
  tank_designer_support:1 "Command Tank"
  tank_designer_support_role_disallowed:0 "Add a module that allows the §HCommand Tank§! role to be able to switch to it."
- 
- 
+
+
  plane_designer_fighter:0 "Fighter"
  plane_designer_interceptor:0 "Interceptor"
  plane_designer_tactical_bomber:0 "Tactical Bomber"
@@ -298,7 +309,7 @@
  plane_designer_scout_plane:0 "Scout"
  plane_designer_maritime_patrol_plane:1 "Naval Patrol Bomber"
  plane_designer_heavy_fighter:0 "Heavy Fighter"
- 
+
  ### name list themes
  #l_english:
  # name list themes -- updated to include country-specific and other new list names
@@ -332,7 +343,7 @@
  NAME_THEME_IMPERIAL_BC:0 "Imperial Battlecruisers"
  NAME_THEME_IMPERIAL_BB:0 "Imperial Battleships"
  NAME_THEME_IMPERIAL_CARRIERS:0 "Imperial Carriers"
- 
+
  NAME_THEME_HISTORICAL_DE:0 "Historical Destroyer Escorts"
  NAME_THEME_HISTORICAL_TB:0 "Historical Torpedo Boats"
  NAME_THEME_HISTORICAL_K:0 "Historical Corvettes"
@@ -382,7 +393,15 @@
  NAME_THEME_HISTORICAL_SUBS_OCLASS:0 "Historical O-Class Subs"
  NAME_THEME_HISTORICAL_SUBS_KCLASS:0 "Historical K-Class Subs"
  NAVAL_ROLE_SELECT_DESC:1 "Here you can classify your designs to organize them and allow for more specific reinforcement settings in your task force compositions."
- 
+ NAVAL_ROLE_ICON_DESC: "Design roles classify your ship designs, letting you organize them and set more specific reinforcement rules in your task force compositions."
+ NAVAL_ROLE_INDEX_1: "§YBattery§!"
+ NAVAL_ROLE_INDEX_2: "§YShield§!"
+ NAVAL_ROLE_INDEX_3: "§YSpotter§!"
+ NAVAL_ROLE_INDEX_4: "§YMinelayer§!"
+ NAVAL_ROLE_INDEX_5: "§YMinesweeper§!"
+ NAVAL_ROLE_INDEX_6: "§YSkull§!"
+ NAVAL_ROLE_INDEX_7: "§YAirplane§!"
+ NAVAL_ROLE_INDEX_8: "§YCrab§!"
  EQUIPMENT_UPGRADE_EACH_LEVEL_STAT_HEADER:1 "§HEach level grants:§!"
  EQUIPMENT_UPGRADE_CURRENT_MAX_LEVEL:0 "Current maximum level: $LEVEL|H0$"
  EQUIPMENT_UPGRADE_LEVEL_AND_UP:0 "Level $LEVEL|H$ and up:"
@@ -447,4 +466,3 @@
  DOMINANCE_RANGE_FACTOR: "Max Range: $VALUE|+=%$"
  DOMINANCE_HG_FACTOR: "Heavy Attack: $VALUE|+=%$"
  DOMINANCE_CARRIER_SIZE_FACTOR: "Carrier Size: $VALUE|+=%$"
-

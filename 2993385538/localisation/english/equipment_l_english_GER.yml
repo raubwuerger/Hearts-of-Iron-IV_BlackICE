@@ -148,7 +148,7 @@
  GER_mechanized_equipment_1_desc:0 "The Sd.Kfz. 251 half-track was an armored fighting vehicle designed and first built by the Hanomag company during World War II, based on their earlier Sd.Kfz. 11 vehicle. The engine was the same Maybach TUKRM HL 42 (4.17L) as that of the Sd.Kfz. 11, with an average 52 km/h on roads or very flat terrain, and 21 km/h off-road. \n\nThe weight of Sd.Kfz. 251 was 8.5 tons or more when fully loaded. It had a payload capacity of 1.5 tons and a towing capacity of 2.7 tons. Normal crew was 12, including the driver, platoon commander, and ten Panzergrenadiers and their equipment. \n\nThe ausf. A (ausführung A or \"A-version\") appeared in mid-1939 and produced in small numbers. The first ausf. As were allocated to the Panzergrenadiers attached to the 1st Panzer Division  the best equipped Wehrmacht division at the outbreak of the Polish campaign."
  GER_mechanized_equipment_2:0 "Sonderkraftfahrzeug 251/1 ausf. C"
  GER_mechanized_equipment_2_short:0 "Sd.Kfz. 251/1 ausf. C"
- GER_mechanized_equipment_2_desc:0 "An updated version of the Sd.Kfz. 251, the ausf. C (ausführung C or \"C-version\") was introduced in mid 1942. Particular attention was given to protect the engine and rear doors. Additionally, the front hood cooling grid and the lateral access traps was removed and replaced by large open ventilation boxes, and the lower part of the hull was modified to increase the compartment draw. The rear muffler storage boxes were relocated to the rear, and the mufflers themselves were completely modified. The rearview mirror was relocated from the driver side vision slit to a lower position. The headlights were now fixed directly to the chassis and the bumpers were removed and replaced by towing hooks. \n\nWhile the ausf. C was a successful model and produced in large numbers, the design (especially the armor plates) were found to be labor-intensive by late 1942 as German war industry was starting to encounter production problems." 
+ GER_mechanized_equipment_2_desc:0 "An updated version of the Sd.Kfz. 251, the ausf. C (ausführung C or \"C-version\") was introduced in mid 1942. Particular attention was given to protect the engine and rear doors. Additionally, the front hood cooling grid and the lateral access traps was removed and replaced by large open ventilation boxes, and the lower part of the hull was modified to increase the compartment draw. The rear muffler storage boxes were relocated to the rear, and the mufflers themselves were completely modified. The rearview mirror was relocated from the driver side vision slit to a lower position. The headlights were now fixed directly to the chassis and the bumpers were removed and replaced by towing hooks. \n\nWhile the ausf. C was a successful model and produced in large numbers, the design (especially the armor plates) were found to be labor-intensive by late 1942 as German war industry was starting to encounter production problems."
  GER_mechanized_equipment_3:0 "Sonderkraftfahrzeug 251/1 ausf. D"
  GER_mechanized_equipment_3_short:0 "Sd.Kfz. 251/1 ausf. D"
  GER_mechanized_equipment_3_desc:0 "An updated version of the Sd.Kfz. 251, the ausf. D (ausführung D or \"D-version\") was introduced in the spring of 1943 as a set of small changes in a cheaper design for better mass-production. A total of 10,602 were built by Hanomag and other companies between 1943 and 1945. \n\nThe modifications included many changes in production design. The number of armored panels was reduced from 19 to 9, and permanent stowage boxes with padlocked access traps were added, replacing the former rear mufflers. Simple vision slits, simple flat engine hood panels with relocated air intakes under the hull, simplified reverse sloping rear end with flat door panels and many other minor modifications allowed the simplification of construction while offering the same protection, and it was far less labor-intensive."
@@ -157,10 +157,10 @@
  GER_spotter_planes_equipment_0_desc:0 "Small light aircraft which are used for spotting and correcting artillery fire."
  GER_infantrygun_equipment_0:0 "75mm leichtes Infanterie Geschütz 18"
  GER_infantrygun_equipment_0_short:0 "75mm le.IG 18"
- 
+
  GER_infantrygun_equipment_1:0 "150mm schweres Infanterie Geschütz 33"
  GER_infantrygun_equipment_1_short:0 "150mm sIG 33"
- 
+
  ################# German Artillery
  GER_artillery_equipment_0:0 "10.5cm leFH 16"
  GER_artillery_equipment_0_short:0 "10.5cm leFH 16"
@@ -228,7 +228,7 @@
  GER_handheld_at_equipment_1_desc:0 "By the time of Operation Barbarossa, anti-tank rifles were found to be too complex to manufacture in large numbers and more importantly, unable to deal with enemy armor. To address these shortcomings, Panzerfaust (lit. \"armor fist\" or \"tank fist\") was developed in 1942. It was an inexpensive, single shot, recoilless anti-tank weapon that consisted of a small, disposable pre-loaded launch tube firing a high-explosive anti-tank warhead, and was intended to be operated by a single soldier. \n\nPanzerfaust had a total weight of 5.1 kilograms and total length of 104.5 centimetres. The launch tube was made of low-grade steel 44 millimetres in diameter, containing a 95-gram charge of black powder propellant. Along the side of the tube were a simple folding rear sight and a trigger. The edge of the warhead was used as the front sight. The oversize warhead (140 mm in diameter) was fitted into the front of the tube by an attached wooden tail stem with metal stabilizing fins. \n\nThe warhead weighed 2.9 kilograms and contained 0.8 kilograms of a 50:50 mixture of TNT and hexogen explosives, and had armour penetration of 200 millimetres. The Panzerfaust often had warnings written in large red letters on the upper rear end of the tube, the words usually being \"Achtung. Feuerstrahl.\" (\"Beware. Fire jet.\"). This was to warn soldiers to avoid the backblast. \n\nFive different variants were created, named 30, 60, 100, 150 and 250, each having increased payloads respectively. Between 1942 and 1945, over 6,500,000 units of all variants were produced. Panzerfaust was highly successfull, cost-efficient and easy to use. These characteristics made it the primary weapon of the Volkssturm units in the closing stages of the war."
  GER_handheld_at_equipment_2:0 "Raketenpanzerbüchse 54"
  GER_handheld_at_equipment_2_short:0 "Panzerschreck"
- GER_handheld_at_equipment_2_desc:0 "Panzerschreck (lit. \"tank fright\", \"tank's fright\" or \"tank's bane\") was the popular name for the Raketenpanzerbüchse 54 (\"Rocket Anti-armor Rifle Model 54\", abbreviated to RPzB 54), an 88 mm reusable anti-tank rocket launcher developed by Germany. The Panzerschreck development initially started in November 1942, based on the American Bazookas captured in Tunisia. The Panzerschreck was larger and heavier than its American counterpart – the Panzerschreck had an 88 mm calibre, compared to the 60 mm calibre of the bazooka – which meant that it could penetrate thicker armor, but also produced more smoke when firing. The 88 mm calibre was selected as the existing anti-tank rocket for the 8 cm Raketenwerfer 43 was reused for Panzerschreck. \n\nUnlike the rockets used in American bazookas which extinguished before leaving the tube, the RPzB rockets kept burning for about 2 metres after exiting the tube. Users were instructed to wear heavy gloves, a protective poncho and a gas mask without a filter to protect them from the heat of the backblast when the weapon was fired. Improvised shields were made to protect the user and in February 1944, the RPzB 54 was fitted with an official blast shield to protect the operator which made the weapon heavier, weighing 11 kilograms empty. Firing the RPzB generated a copious amounts of smoke both in front of and behind the weapon. Because of the weapon's tube and smoke produced, official documentation named the weapon the Ofenrohr ("stove pipe"). This also meant that anti-tank teams were revealed once they fired, making them targets and, therefore, required them to shift positions after firing. \n\nMore than 300,000 units were produced between 1943 and 1945."
+ GER_handheld_at_equipment_2_desc:0 "Panzerschreck (lit. \"tank fright\", \"tank's fright\" or \"tank's bane\") was the popular name for the Raketenpanzerbüchse 54 (\"Rocket Anti-armor Rifle Model 54\", abbreviated to RPzB 54), an 88 mm reusable anti-tank rocket launcher developed by Germany. The Panzerschreck development initially started in November 1942, based on the American Bazookas captured in Tunisia. The Panzerschreck was larger and heavier than its American counterpart – the Panzerschreck had an 88 mm calibre, compared to the 60 mm calibre of the bazooka – which meant that it could penetrate thicker armor, but also produced more smoke when firing. The 88 mm calibre was selected as the existing anti-tank rocket for the 8 cm Raketenwerfer 43 was reused for Panzerschreck. \n\nUnlike the rockets used in American bazookas which extinguished before leaving the tube, the RPzB rockets kept burning for about 2 metres after exiting the tube. Users were instructed to wear heavy gloves, a protective poncho and a gas mask without a filter to protect them from the heat of the backblast when the weapon was fired. Improvised shields were made to protect the user and in February 1944, the RPzB 54 was fitted with an official blast shield to protect the operator which made the weapon heavier, weighing 11 kilograms empty. Firing the RPzB generated a copious amounts of smoke both in front of and behind the weapon. Because of the weapon's tube and smoke produced, official documentation named the weapon the Ofenrohr (\"stove pipe\"). This also meant that anti-tank teams were revealed once they fired, making them targets and, therefore, required them to shift positions after firing. \n\nMore than 300,000 units were produced between 1943 and 1945."
  ################# German Anti Tank guns
  GER_anti_tank_equipment_1:0 "3.7 cm PaK 35/36 (Light T-Pak)"
  GER_anti_tank_equipment_1_short:0 "3.7 cm PaK 35/36"
@@ -337,10 +337,10 @@
  GER_mechanized_mortar_0_desc:0 "Sd.Kfz. 251/2 was the mortar carrier variant of the Sd.Kfz. 251. It was equipped with a 8 cm GrW 34 mortar and carried 66 rounds. The design was fitted with a strengthened floor to handle the recoil of the mortar, and the mortar itself could be offloaded from the vecihle when needed. \n\nSd.Kfz. 251/2s were generally used in pairs in platoons in infantry support roles."
  ############ Panzers
  ## Pz I
- 
+
 
  GER_panzer_i_equipment_1:0 "Panzer I"   #Shows on tech
- panzer_i_equipment_1:0 "Panzer I"       #Shows on production 
+ panzer_i_equipment_1:0 "Panzer I"       #Shows on production
  panzer_i_equipment_1_short:0 "Panzer I"
  panzer_i_equipment_1_desc:0 "The Panzer I was a light tank produced in Germany in the 1930s.\nThe name is short for the German Panzerkampfwagen I (\"armored fighting vehicle mark I\"), abbreviated PzKpfw I.\nThe tank's official German ordnance inventory designation was SdKfz 101 (\"special purpose vehicle 101\")"
  # Pz I sub tech equipment
@@ -795,17 +795,14 @@
  ss_infantry_uniforms:0 "SS Field Uniforms"
  ss_infantry_uniforms_short:0 "SS Field Uniforms"
  ss_infantry_uniforms_desc:0 "SS $infantry_uniforms_desc$"
- ss_infantry_uniforms_0:0 "SS Field Uniforms Mod 35"
- ss_infantry_uniforms_0_short:0 "SS Field Uniforms M35"
- ss_infantry_uniforms_0_desc:0 "SA $infantry_uniforms_desc$"
- ss_infantry_uniforms_1:0 "SS Field Uniforms Mod 41 II"
- ss_infantry_uniforms_1_short:0 "SS Field Uniforms M41"
- ss_infantry_uniforms_1_desc:0 "SS $infantry_uniforms_desc$"
- ss_infantry_uniforms_2:0 "SS Field Uniforms Mod 44 III"
- ss_infantry_uniforms_2_short:0 "SS Field Uniforms M44"
+ ss_infantry_uniforms_1:0 "SS Field Uniforms Mod 35"
+ ss_infantry_uniforms_1_short:0 "SS Field Uniforms M35"
+ ss_infantry_uniforms_1_desc:0 "SA $infantry_uniforms_desc$"
+ ss_infantry_uniforms_2:0 "SS Field Uniforms Mod 41 II"
+ ss_infantry_uniforms_2_short:0 "SS Field Uniforms M41"
  ss_infantry_uniforms_2_desc:0 "SS $infantry_uniforms_desc$"
- ss_infantry_uniforms_3:0 "SS Field Uniforms Mod 45 IV"
- ss_infantry_uniforms_3_short:0 "SS Field Uniforms M45"
+ ss_infantry_uniforms_3:0 "SS Field Uniforms Mod 44 III"
+ ss_infantry_uniforms_3_short:0 "SS Field Uniforms M44"
  ss_infantry_uniforms_3_desc:0 "SS $infantry_uniforms_desc$"
  ### SS Panzer ###
  hiddentech_ss_panzer_i:0 "SS Panzer I"
@@ -1235,7 +1232,7 @@
  tech_bf_109_z_fighter_equipment_1:0 "Bf 109 Z"
  tech_bf_109_z_fighter_equipment_1_desc:0 "The success of the He 111 Z has shown that there is merit to the idea of combining two aircraft together."
  do_335_fighter_equipment:0 "Do-335 Heavy Fighter"
- do_335_fighter_equipment_desc:0 "The Dornier 335 was a unique heavy fighter with a "push-pull" engine design that gave better performance. It was the fastest piston-engine fighter in the Luftwaffe."
+ do_335_fighter_equipment_desc:0 "The Dornier 335 was a unique heavy fighter with a \"push-pull\" engine design that gave better performance. It was the fastest piston-engine fighter in the Luftwaffe."
  do_335_fighter_equipment_1:0 "Dornier 335 A 'Pfeil'"
  do_335_fighter_equipment_1_short:0 "Do 335 A Heavy Fighter"
  do_335_fighter_equipment_1_desc:0 "The Dornier Do 335 can trace its origins back to the first war when Claude Dornier had designed several flying boats using tandem engines. The use of tandem engines helped increase the planes roll rate, kept the planes weight on its centerline and reduced drag. The Dornier Do 335 was part of the Emergency Fighter Program directive and given maximum priority in production. The Dornier Do 335 A was armed with an engine mounted 30mm MK 103 cannon and two 20mm MG151/20s."
@@ -2082,7 +2079,7 @@
  he_45_equipment_1_desc:0 "The He 45 C is an outdated reconnaissance bomber that can serve in night harrasment."
  he_51:0 "He 51"
  tech_he_51_equipment_1:0 "Heinkel He 51 A/B"
- tech_he_51_equipment_1_desc:0 "The Heinkel He 51 was a single seat biplane fighter and improved design of the Heinkel He 49. The plane carried an armament of two 7.92mm MG17. The Heinkel He 51 A was outdated by the time it entered service, with the design being modified to the He 51B. In the Spanish Civil War, the plane proved successful against older biplanes of the Republican Air Force, however struggled against newer designs. The plane was eventually relegated to a ground-attack role.\n\nObsolete Heinkel He 51 A’s can be converted into He 51Bs and He 51C CAS." 
+ tech_he_51_equipment_1_desc:0 "The Heinkel He 51 was a single seat biplane fighter and improved design of the Heinkel He 49. The plane carried an armament of two 7.92mm MG17. The Heinkel He 51 A was outdated by the time it entered service, with the design being modified to the He 51B. In the Spanish Civil War, the plane proved successful against older biplanes of the Republican Air Force, however struggled against newer designs. The plane was eventually relegated to a ground-attack role.\n\nObsolete Heinkel He 51 A’s can be converted into He 51Bs and He 51C CAS."
  he_51_equipment:0 "He 51C Fighter"
  he_51_equipment_desc:0 "The He 51 is a biplane fighter aircraft."
  he_51_equipment_1:0 "Heinkel 51 A"
@@ -2241,7 +2238,7 @@
  bv_238_equipment_1:0 "Blohm & Voss 238"
  bv_238_equipment_1_short:0 "Bv 238 Flying Boat"
  bv_238_equipment_1_desc:0 "The Blohm & Voss Bv 238 was a gigantic flying boat weighing at 100 tons when fully loaded. The aircraft was powered by six DB 603 liquid-cooled engines. The plane carried a wide array of armaments, twenty 13mm MG131 and two 20mm MG151/20 autocannons. The payload included twenty 250kg bombs and four 1,000 kg bombs or an array of two 1,200 kg torpedoes, 4 Henschel Hs 293 missiles, or two 1,000kg BV 143 glide bombs. A crew of twelve was required to man the aircraft. A land variant, the Bv 250 was proposed as a transport, long-range bomber, and transatlantic reconnaissance duties. "
- 
+
  he_46_scout_equipment_1:0 "Heinkel 46 (Recon)"
  he_46_scout_equipment_1_short:0 "He 46 Recon"
  he_46_scout_equipment_1_desc:0 "A plane developed specifically for photo reconnaissance. Relies primarily on speed and stealth to survive and will generally lose in any stand-up fight."
@@ -2277,7 +2274,7 @@
 
  tech_motorkannon:0 "Motorcannon"
  tech_motorkannon_desc:0 "Engine mounted machineguns and cannons allow for a centrally located weapon on fighter aircraft. Unfortunately, the heat generated by the engine posses several problems to this type of weapon installation."
- 
+
  tech_geraircraftengines0:0 "Jumo 211"
  tech_geraircraftengines0_desc:0 "The Jumo 211 was a German aircraft engine that was used in many bomber aircraft."
  tech_geraircraftengines1:0 "Daimler-Benz DB 601"
@@ -2459,7 +2456,7 @@
  WGR_infantry_equipment_3:0 "Sturmgewehr 44"
  WGR_infantry_equipment_3_short:0 "StG 44"
  ### Guided missiles ###
-  GER_guided_missile_equipment_1: "Vergeltungswaffe 1"
+ GER_guided_missile_equipment_1: "Vergeltungswaffe 1"
  GER_guided_missile_equipment_1_short:0 "V1"
  GER_guided_missile_equipment_1_desc:0 "Unmanned flying bomb"
  GER_guided_missile_equipment_3:0 "A4"
@@ -2475,4 +2472,4 @@
  GER_ballistic_missile_equipment_2: "Aggregat 8"
  GER_ballistic_missile_equipment_2_short: "A8"
  GER_ballistic_missile_equipment_2_desc: "A further development of the A4. A rocket-powered ballistic missile for strategic bombing."
- ##EOF##
+ ### EOF ###

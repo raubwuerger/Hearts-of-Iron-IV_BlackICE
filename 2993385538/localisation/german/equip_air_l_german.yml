@@ -1036,3 +1036,4 @@ CAS_equipment_desc:	"Flugzeuge, die präzise Bodenangriffe durchführen können.
 quad_engine_bomber_equipment_desc:	"Strategische Bomber greifen feindliche Gebäude und Infrastruktur an und bringen so die feindliche Industrie zum Erliegen."
 twin_cas_equipment_desc:	"Flugzeuge, die präzise Bodenangriffe durchführen können. Diese Flugzeuge haben zwar im Vergleich zu größeren mittleren Bombern eine geringere Nutzlast, sind jedoch in der Lage, kleine Gelegenheitsziele durch Maschinengewehrfeuer und Sturzflüge anzugreifen und zu zerstören."
 fast_bomber_equipment_desc:	"Schnelle Bomber legen den Schwerpunkt auf eine leichte Nutzlast und hohe Geschwindigkeit. Der Feind wird nicht wissen, was ihn getroffen hat."
+tech_air_engine_jet_tt:	"Schaltet die Forschung zu §YDüsenflugzeugen§! frei"

@@ -308,32 +308,31 @@
  logistics_wizard_CC_II_desc:0 "§LSupplies are never late, nor are they ever early. They arrive precisely when I mean them to.§!"
  logistics_wizard_FM:0 "Logistics Master"
  logistics_wizard_FM_desc:0 "§LSupplies are never late, nor are they ever early. They arrive precisely when I mean them to.§!"
- 
+
  spearhead_specialist:0 "Spearhead Specialist"
  spearhead_specialist_desc:0 "§LA natural in spearheading with Tanks and Mechanized forces.§!"
  trench_warfare_specialist:0 "Entrenchment Expert"
  trench_warfare_specialist_desc:0 "§LA specialist in trench warfare.§!"
- 
+
  modern_warfare_expert:0 "Modern Warfare Expert"
  modern_warfare_expert_desc:0 "§LA General who has embraced the principles of shock and awe.§!"
- semper_fidelis:0 "Semper Fidelis"
  semper_fidelis_desc:0 "§LThe best of the best are always faithful.§!"
- 
+
  new_blood:0 "New Blood"
  new_blood_desc:0 "§LA brilliant commander, proving his mettle and quickly rising through the ranks.§!\n\n§YTrait will go away after reaching level 5§!"
- 
+
  flexible_tactician:0 "Flexible Tactician"
  flexible_tactician_desc:0 "§LQuickly adapting to the elements, this commander will conquer even nature itself.§!"
 
  intensive_trainer:0 "Intensive Trainer"
  intensive_trainer_desc:0 "§LA commander who prepares his men to the highest of standards.§!"
- 
+
  corps_commander_trait:0 "Corps Commander"
  corps_commander_trait_desc:0 "§LLacking experience in commanding formations larger than a Corps.§!" #§YTrait will go away after reaching level 4§!
- 
+
  full_general:0 "Full General"
  full_general_desc:0 "§LPromoted to a Full General who can command a whole Army.§!"
- 
+
  DAILY_XP:0 "£experience_neutral_texticon  Daily Leader Experience Gain: §G+1§!"
  CAREER_XP:0 "£experience_neutral_texticon  Daily Leader Experience Gain: §G+1§!"
  border_war: "Is involved in a Border War"
@@ -496,6 +495,7 @@
  generallissimo:0 "Generalissimo"
  ENABLES_ABILITY:0 "Enables Ability: $NAME|H$"
  ENABLED_ABILITY: "§G+$ABILITY_NAME$§!"
+ DISABLED_ABILITY: "§R-$ABILITY_NAME$§!"
  ABILITY_DESC:0 "$NAME|H$: $DETAILS$"
  TRAIT_NOT_ASSIGNABLE:1 "Earned traits can only be unlocked by gaining experience or by events.\n"
  TRAIT_ASSIGNABLE_TO_UNIT_MARSHALS:0 "Field Marshal traits are only assignable to Field Marshals.\n"
@@ -597,6 +597,8 @@
  media_personality_desc:0 "§LThis general will go out of his way to talk to the media and will always try to be in the limelight.§!"
  harsh_leader:0 "Harsh Leader"
  harsh_leader_desc:0 "§LDiscipline is necessary to lead an army, but some leaders take it a bit too far.§!"
+ air_force_connections:0 "Air Force Connections"
+ air_force_connections_desc:0 "§LStrong ties to the air force help this officer make the most of friendly air superiority.§!"
  infantry_officer:0 "Infantry Officer"
  infantry_officer_desc:1 "§LTrained as an infantry officer.§!"
  cavalry_officer:0 "Cavalry Officer"
@@ -634,10 +636,10 @@
  recently_promoted:0 "Recently Promoted"
  recently_promoted_desc:1 "§LAdjusting to the responsibilities of the new rank.§!"
  last_stand:0 "Last Stand"
- last_stand_desc:0 ""
+ last_stand_desc:0 "$ABILITY_LAST_STAND_DESC$"
  force_attack:0 "Force Attack"
- force_attack_desc:0 ""
- only_one_ability:0 "While active we can not pick another ability. \n\n"
+ force_attack_desc:0 "$ABILITY_FORCE_ATTACK_DESC$"
+ only_one_ability:0 "§RWhile active we can not pick another ability.§! \n\n"
  TRAIT_WILL_EXPIRE:0 "Trait will expire in $DAYS|H$ days."
  TRAIT_NOT_ACTIVE_WHEN_COMMANDING_AN_ARMY:0 "§RTrait not active when commanding an army.§!"
  TRAIT_TITLE:0 "§Y$TRAITNAME$§!"
@@ -1015,7 +1017,7 @@
  Good_General:0 "Good General"
  out_of_shape:0 "Out of Shape"
  out_of_shape_desc:0 "§LHe hasn't seen combat in a while or has been moved into reservist forces. He will need to get to the front, slowly getting familiar with the arts of war again.§!"
- 
+
  messerschmitt_manufacturer:0 "Messerschmitt aircraft designer"
  junkers_manufacturer:0 "Junkers aircraft designer"
  focke_wulf_manufacturer:0 "Focke Wulf aircraft designer"
@@ -1091,7 +1093,7 @@
  apolitical:0 "Apolitical"
  loyal:0 "Loyal"
  ambitious:0 "Ambitious"
- 
+
  conservative_hired:0 "Conservative"
  liberal_hired:0 "Liberal"
  socialist_hired:0 "Socialist"
@@ -1104,7 +1106,7 @@
  anti_communist_hired:0 "Anti Communist"
  loyal_one:0 "Loyal"
  loyal_two:0 "Loyal"
- 
+
  powerful:0 "Powerful"
  powerful_hired:0 "Powerful"
  schemer:0 "Schemer"
@@ -1126,6 +1128,7 @@
  apologetic_clerk:0 "Apologetic Clerk"
  iron_fisted_brute:0 "Iron-Fisted Brute"
  tough_negotiator:0 "Tough Negotiator"
+ tenacious_negotiator:0 "Tenacious Negotiator"
  policy_expert:0 "Policy Expert"
  hearts_and_minds:0 "Hearts and Minds"
  demagogue:0 "Demagogue"
@@ -1307,7 +1310,7 @@ usa_navy_high_command_repair_1:0 "Fleet Repair & Recovery"
  powerful_eight:0 "Powerful"
  powerful_nine:0 "Powerful"
  powerful_ten:0 "Powerful"
- 
+
  a_fascism:0 "Is Fascist"
  a_communism:0 "Is Communist"
  a_conservatism:0 "Is Conservative"
@@ -1328,7 +1331,7 @@ usa_navy_high_command_repair_1:0 "Fleet Repair & Recovery"
  naval_intel:0 "Naval Intelligence"
  volunteers_civil_war:0 "Helped in our Civil War"
  GER_ruthless_pragmatist:0 "Ruthless Pragmatist"
- 
+
  tank_manufacturer_trait:0 ""
  tank_manufacturers_trait:0 ""
  tank_manufacturer_discount_tankette:0 ""
@@ -1415,7 +1418,7 @@ usa_navy_high_command_repair_1:0 "Fleet Repair & Recovery"
  trait_GRE_marxist_acolyte_desc:0 "§LThis leader is a communist who believes in the theories espoused by Karl Marx.§!"
  trait_GRE_fascist_sympathizer:0 "Fascist Sympathizer"
  trait_GRE_fascist_sympathizer_desc:0 "§LThis leader is sympathetic to the tenets of fascism.§!"
- 
+
  inventive_genius:0 "Inventive Genius"
  father_of_the_turks:0 "Father of the Turks"
  father_of_the_turks_1:0 "Father of the Turks"
@@ -1463,7 +1466,7 @@ usa_navy_high_command_repair_1:0 "Fleet Repair & Recovery"
 
  trait_TUR_kemalist_champion:0 "Kemalist Champion"
  trait_TUR_kemalist_champion_desc:0 "§LThis leader is a staunch adherent to the tenets of Kemalism and will fight to defend those principles.§!"
- 
+
  underage_monarch:0 "Underage Monarch"
  legitimate_heir:0 "Legitimate Heir"
  collaborator_king:0 "Collaborator King"
@@ -1524,7 +1527,7 @@ usa_navy_high_command_repair_1:0 "Fleet Repair & Recovery"
  soviet_hq_desc:0 "§LBureaucratic Command makes it hard to command large formations.§!"
  soviet_hq_b:0 "Improved Bureaucratic Command"
  soviet_hq_b_desc:0 "§LBureaucratic Command makes it hard to command large formations.§!"
- 
+
  king_of_kings:0 "By the Conquering Lion of the Tribe of Judah, His Imperial Majesty Haile Selassie I, King of Kings, Lord of Lords, Elect of God"
  king_of_kings_2:0 "$king_of_kings$"
  king_of_kings_3a:0 "$king_of_kings$"
@@ -1663,10 +1666,13 @@ usa_navy_high_command_repair_1:0 "Fleet Repair & Recovery"
  SWI_guisan_leader_trait:0 "Popular Dictator"
  SWI_weapons_designer:1 "Weapons designer"
  SWI_soviet_spy:0 "Soviet Spy"
- 
+
  constitutional_philosopher:0 "Constitutional Philosopher"
  democratic_firebrand:0 "Democratic Firebrand"
  communist_orator:0 "Resistance Orator"
  harsh_propagandist:0 "Harsh Propagandist"
  SWI_brandy_the_st_bernard_trait:0 "Incompetent councilor"
+ xian_incident_captured: "Imprisoned"
+
+
 ### EOF ###

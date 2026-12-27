@@ -39,7 +39,7 @@
  industrialize_the_countryside:0 "Industrialize the Countryside"
  generic_liberalism_drift_small:0 "Liberalism Drift"
  regional_army_units:0 "Regional Army Units"
- 
+
 
  GER_idea_plan_z:0 "Plan Z Naval Industry"
  german_u_boat_bases:0 "German U-Boat Bases"
@@ -83,7 +83,7 @@
  GER_enigma_cracked: "Enigma Code Cracked!"
  GER_enigma_tt: "\n§Y[ENG.GetNameWithFlag]§! will work on cracking our codes and increasing our submarines visibility. We can slow them down by increasing our §YCryptology Strength§!"
  ENG_enigma_tt: "We will work on cracking the German Enigmas, but it will take time. Improving our §YDecryption Power§! will speed up the process.\n\n"
- ENG_enigma_tt_2: "The new M4 Machines are considerably more difficult to crack. Our cryptologists require considerably more time.
+ ENG_enigma_tt_2: "The new M4 Machines are considerably more difficult to crack. Our cryptologists require considerably more time."
  recent_research_centre_capture_1:0 "Research Centre Bonus : Support"
  recent_research_centre_capture_2:0 "Research Centre Bonus : Construction"
  recent_research_centre_capture_3:0 "Research Centre Bonus : Long Range Warfare"
@@ -109,7 +109,7 @@
  unity_civil_war_desc:0 "National Unity represents the combined effort of your population to keep stability in the country high and support for their current war. Adjusts itself depending on Stability & War Support."
 
  normal_difficulty_AI:0 "Normal Difficulty"
- 
+
  mobilisation_1:0 "Mobilizing from §RReserve Army§!; Week §Y1/6§! complete"
  mobilisation_2:0 "Mobilizing from §RReserve Army§!; Week §Y2/6§! complete"
  mobilisation_3:0 "Mobilizing from §RReserve Army§!; Week §Y3/6§! complete"
@@ -176,11 +176,11 @@
  CZE_army_aggression:0 "Expansionist Dreams"
  world_revolution:0 "World Revolution"
  world_revolution_desc:0 "Now that we have crushed the Stalinist thugs at home, we can focus on bringing the revolution to the rest of the world!"
- recent_assassination_attempt:0 "Recent Assassination Attempt" 
- media_scandal:0 "Media Scandal" 
- fascist_worker_strikes:0 "Labor Strikes" 
- political_protests:0 "Political Protests" 
- media_catastrophe:0 "Media Catastrophe" 
+ recent_assassination_attempt:0 "Recent Assassination Attempt"
+ media_scandal:0 "Media Scandal"
+ fascist_worker_strikes:0 "Labor Strikes"
+ political_protests:0 "Political Protests"
+ media_catastrophe:0 "Media Catastrophe"
  energy_shortage:0 "Energy Shortage"
  energy_shortage_desc:0 "Faced with an energy shortage, critical industries will suffer slow downs to conserve vital resources"
  street_clashes:0 "Street Clashes"
@@ -293,10 +293,10 @@
  german_licenses:0 "German Licenses"
  idea_communist_central_management:0 "Communist Central Management"
  traitors: "Traitors!"
- 
+
  #Country Flags
- recent_major_land_acquisition:0 "Recent Major Land Acquisition"
- 
+ recent_major_land_acquisition:0 "Recent Territorial Expansion"
+
   #National Focuses
  YUG_serbian_question:0 "The Serbian Question"
  YUG_serbian_question_desc:0 "The Serbians, the once highly privileged ethnic group in Yugoslavia, are angry that they have been forced to a more equal level with other ethnic groups. We must resolve this conflict."
@@ -321,8 +321,8 @@
  AH_claims_galicia:0 "Austria-Hungary Claims Galicia"
  AH_claims_bucovina:0 "Austria-Hungary Claims the Bucovina"
  AH_claims_empire:0 "Austria-Hungary Reclaims the Former Empire"
- 
- 
+
+
  ROM_gogas_obsession:0 "Goga's Incompetence"
  ROM_gogas_obsession_desc:0 "The National Christians are useful pawns in the king's pursuit of solidifying his power"
  ROM_kings_constitution:0 "Carol's Constitution"
@@ -344,17 +344,17 @@
  ROM_national_industry_01:0 "National Industry"
  ROM_national_industry_01_desc:0 "We have acquired modern tools to provide our industrial manufacturing, perhaps just a small step, but a necessary one on the path towards developing a strong national industry."
  ROM_astra_works_wagons_and_motors:0 "Astra Works Wagons & Motors"
- ROM_astra_works_wagons_and_motors_desc:0 "Astra Works Wagons & Motors" 
+ ROM_astra_works_wagons_and_motors_desc:0 "Astra Works Wagons & Motors"
  ROM_astra_romana:0 "Astra Română"
- ROM_astra_romana_desc:0 "Romanian Oil Corporation" 
+ ROM_astra_romana_desc:0 "Romanian Oil Corporation"
  ROM_cfr:0 "Căile Ferate Române"
  ROM_cfr_desc:0 "Romanian Rail Operator"
  ROM_astra_works_arms_and_munitions:0 "Astra Works Arms & Munitions"
- ROM_astra_works_arms_and_munitions_desc:0 "Astra Works Arms & Munitions" 
+ ROM_astra_works_arms_and_munitions_desc:0 "Astra Works Arms & Munitions"
  ROM_terapia_ranbaxi:0 "Terapia"
- ROM_terapia_ranbaxi_desc:0 "Romanian Medical Corporation" 
+ ROM_terapia_ranbaxi_desc:0 "Romanian Medical Corporation"
  ROM_ior:0 "IOR"
- ROM_ior_desc:0 "Romanian Army Accessories Corporation" 
+ ROM_ior_desc:0 "Romanian Army Accessories Corporation"
  ROM_expand_cfr_railways_tt:0 "This will upgrade the §YArad§!-§YSibiu§! and the §YIasi§!-§YChisinau§! Railways to level §Y2§!.\n"
  ROM_cugir_designer_upgrade_tt:0 "\nCompleting focus §YExpand Cugir Arms Factory§! will upgrade this designer.\n"
  ROM_ior_designer_upgrade_tt:0 "\nCompleting focus §YIOR§! will upgrade this designer.\n"
@@ -380,10 +380,10 @@
  agriculture_modernization:0 "Agriculture Mechanization"
  agriculture_modernization_desc:0 ""
  armand_calinescu_assassinated:0 "Assassinated"
- 
- 
- 
- 
+
+
+
+
 
  #Opinion Modifiers
  same_type_group:0 "Democratic"
@@ -605,7 +605,7 @@
  takiji_kobayashi:0 "Takiji Kobayashi"
  miwa_masanori:0 "Miwa Masanori"
  macarthur_hos:0 "Douglas MacArthur"
- 
+
  ##ROMANIAN
  ROM_dumitru_groza:0 "Dumitru Groza"
  ROM_victor_chirulescu:0 "Victor Chirulescu"
@@ -702,20 +702,21 @@
  ENG_commando_raid:0 "Commando Raid"
  ENG_electric_motors: "Electric Car Clubs"
  ENG_propaganda: "Propaganda Shorts"
+ ENG_convoy_requisition: "Requisitioned Convoys"
  ENG_disarmament_treaty: "League of Nations Disarmament Treaty"
  ARG_roca_runciman_treaty: "The Roca-Runciman Treaty"
  ARG_roca_runciman_treaty_desc: "The Roca-Runciman Agreement is a significant trade pact between [ARG.GetNameDef] and [ENG.GetNameDef] signed in May 1933 that guaranteed [ARG.GetNameDef] with a fixed share in the [ENG.GetAdjective] meat market. In exchange, [ARG.GetNameDef] agreed to restrictions with regard to trade and currency exchange, preserving [ENG.GetNameDef]'s commercial interests in the country."
  ARG_eden_malbran_treaty: "The Eden-Malbrán Treaty"
  ARG_eden_malbran_treaty_desc: "As a response to the harsh restrictions imposed in the Roca-Runciman Agreement, a new deal has been negotiated under the name of the Eden-Malbrán treaty. This has allowed [ENG.GetNameDef] to have additional concessions whilst reducing the cost of freight rates on wheat."
- 
+
  #Canada
  CAN_good_hydro:0 "Plentiful Hydro Power"
  CAN_joint_defense:0 "Joint Defense Board"
  CAN_IEA_Linea_idea:0 "Trans-Canda Airlines"
  CAN_relief_camps:0 "Relief Camps"
- CAN_relief_camps_desc:0 "In return for bunkhouse residence, three daily meals, work clothes, medical care and 20 cents a day, the "Royal Twenty Centers," as the occupants were called, laboured at 44-hour work weeks clearing bush, building roads, planting trees and constructing public buildings"
+ CAN_relief_camps_desc:0 "In return for bunkhouse residence, three daily meals, work clothes, medical care and 20 cents a day, the \"Royal Twenty Centers\", as the occupants were called, laboured at 44-hour work weeks clearing bush, building roads, planting trees and constructing public buildings"
  CAN_relief_projects:0 "Relief Projects"
- CAN_relief_projects_desc:0 "The pay rate was similar to the earlier camps, five dollars a month, compared to the twenty cents per day offered by the "slave camps." The work was primarily seasonal work on farms"
+ CAN_relief_projects_desc:0 "The pay rate was similar to the earlier camps, five dollars a month, compared to the twenty cents per day offered by the \"slave camps\". The work was primarily seasonal work on farms"
 
  #Partisans
  Partisan_Hell:0 "Partisan Hell"
@@ -773,11 +774,11 @@
  dust_bowl_idea_10:0 "Dust Bowl"
  dust_bowl_limited:0 "Dust Bowl Reduced"
  USA_rural_electrification_idea:0 "Rural Electrification"
- USA_form_us_maritime_idea:0"United States Maritime Commission"
- USA_relief_camps_idea:0"Relief Camps"
- USA_expanded_ore:0"Expanded Ore Deposits"
- USA_expanded_ore2:0"More Expanded Ore Deposits"
- USA_resource_independence_idea:0"Resource Independence"
+ USA_form_us_maritime_idea:0 "United States Maritime Commission"
+ USA_relief_camps_idea:0 "Relief Camps"
+ USA_expanded_ore:0 "Expanded Ore Deposits"
+ USA_expanded_ore2:0 "More Expanded Ore Deposits"
+ USA_resource_independence_idea:0 "Resource Independence"
  USA_war_neutrality:0 "War Neutrality"
  USA_office_war_information:0 "Office of War Information"
  USA_office_war_information_desc:0 "This new agency will be responsible for formulating and implementing information programs to promote, both domestically and abroad, understandings on the status and progress of the war. Although this will be seen  by some in congress as a continuing unnecessary  expansion of the federal government, this effort will go a long way in increasing war support among Americans."
@@ -797,7 +798,7 @@
  american_medical:0 "AMA"
  american_medical_desc:0 "American Medical Association"
  todt_organization:0 "Todt Organization"
- 
+
  ## Italian ideas and industries ##
  ITA_idea_license:0 "Specialist License Production"
  ITA_idea_license_desc:0 "Good relations allow us to work with the original developers and by doing that we can increase our license production!"
@@ -875,7 +876,7 @@
  piaggio_desc:0 "Gruppo Piaggio"
  #piaggio_air:0 "Piaggio"
  #piaggio_air_desc:0 "Gruppo Piaggio"
- 
+
  ## Monarchy/Republic law set
  monarchy_republic:0 "Monarchy/Republic" ##maybe Government Form??##
  constitutional_monarchy:0 "Monarchy" ##maybe just Monarchy??##
@@ -949,15 +950,15 @@
  JAP_tenno_heika_idea_desc:0 "Long Live the Emperor!"
  JAP_hirohito_secret_idea:0 "Hirohito's secret passion"
  JAP_hirohito_secret_idea_desc:0 "Thanks to the advise of Lord Yuasa this strange passion cannot hurt the country."
- 
+
  JAP_fighting_the_resource_war_idea:0 "Fighting the resource war"
  JAP_fighting_the_resource_war_idea_desc:0 "We are doing our best to find alternatives for our lack of resources. Would it be enough?"
  JAP_the_resource_war_idea:0 "In desperate need"
  JAP_the_resource_war_idea_desc:0 "Japan lacks many resources, it would be almost impossible to synthetize what we need. To the blind military command the answer is only one: war!"
- 
+
  JAP_resource_war_up_tt:0 "Resource situation §Rmore dire§!.\n"
  JAP_resource_war_down_tt:0 "Resource situation §Gimproves§!.\n"
- 
+
  JAP_resource_war_none:0 "No Resource War"
  JAP_resource_war_none_desc:0 "We are doing well in finding alternatives for our lack of resources."
  JAP_resource_war_1:0 "Fighting the Resource War"
@@ -968,13 +969,13 @@
  JAP_resource_war_3_desc:0 "Japan lacks many resources, it would be almost impossible to synthetize what we need and the situation is bad. We need to either bow down to the international community, hope for a change of winds or conquer new resource areas!"
  JAP_resource_war_4:0 "Total Embargo"
  JAP_resource_war_4_desc:0 "Situation is VERY dire! No international companies will do business with us due to the allied blockade and the allies empty their pockets to outbuy us! We need to either bow down to the international community, hope for a change of winds or conquer new resource areas!"
- 
+
  JAP_kodo_idea:0 "Kodo"
  JAP_kodo_idea_desc:0 "The Imperial Way"
  JAP_gekokujo_idea:0 "Gekokujo"
  JAP_gekokujo_idea_desc:0 "We need to control the young idealistic officers and their attempt to redress the social injustices through force and assassination."
  JAP_gekokujo_idea_2:0 "Addressing Gekokujo"
- JAP_gekokujo_idea_2_desc:0" The military coup has been averted but the situation is far from being under control. The insubordination of our officers will have a negative effect on the organization of our army."
+ JAP_gekokujo_idea_2_desc:0 " The military coup has been averted but the situation is far from being under control. The insubordination of our officers will have a negative effect on the organization of our army."
  PM_hideki_tojo_trait:0 "Prime Minister"
  PM_hideki_tojo:0 "Hideki Tojo"
  JAP_the_waves_idea:0 "The Waves"
@@ -1010,21 +1011,21 @@
  JAP_island_hopping13:0 "We Control Most Of The Pacific"
  JAP_island_hopping14:0 "The Pacific Is Under Our Control"
  JAP_island_hopping15:0 "Victory In The Pacific"
- JAP_island_hopping1_desc:0 "$island_hopping_desc$"  
- JAP_island_hopping2_desc:0 "$island_hopping_desc$"  
- JAP_island_hopping3_desc:0 "$island_hopping_desc$"  
- JAP_island_hopping4_desc:0 "$island_hopping_desc$"  
- JAP_island_hopping5_desc:0 "$island_hopping_desc$"  
- JAP_island_hopping6_desc:0 "$island_hopping_desc$"  
- JAP_island_hopping7_desc:0 "$island_hopping_desc$"  
- JAP_island_hopping8_desc:0 "$island_hopping_desc$"  
- JAP_island_hopping9_desc:0 "$island_hopping_desc$"  
- JAP_island_hopping10_desc:0 "$island_hopping_desc$"  
- JAP_island_hopping11_desc:0 "$island_hopping_desc$"  
- JAP_island_hopping12_desc:0 "$island_hopping_desc$"  
- JAP_island_hopping13_desc:0 "$island_hopping_desc$"  
- JAP_island_hopping14_desc:0 "$island_hopping_desc$"  
- JAP_island_hopping15_desc:0 "$island_hopping_desc$"  
+ JAP_island_hopping1_desc:0 "$island_hopping_desc$"
+ JAP_island_hopping2_desc:0 "$island_hopping_desc$"
+ JAP_island_hopping3_desc:0 "$island_hopping_desc$"
+ JAP_island_hopping4_desc:0 "$island_hopping_desc$"
+ JAP_island_hopping5_desc:0 "$island_hopping_desc$"
+ JAP_island_hopping6_desc:0 "$island_hopping_desc$"
+ JAP_island_hopping7_desc:0 "$island_hopping_desc$"
+ JAP_island_hopping8_desc:0 "$island_hopping_desc$"
+ JAP_island_hopping9_desc:0 "$island_hopping_desc$"
+ JAP_island_hopping10_desc:0 "$island_hopping_desc$"
+ JAP_island_hopping11_desc:0 "$island_hopping_desc$"
+ JAP_island_hopping12_desc:0 "$island_hopping_desc$"
+ JAP_island_hopping13_desc:0 "$island_hopping_desc$"
+ JAP_island_hopping14_desc:0 "$island_hopping_desc$"
+ JAP_island_hopping15_desc:0 "$island_hopping_desc$"
  USA_island_hopping1:0 "We Have Lost The Pacific War"
  USA_island_hopping2:0 "The End Is Nigh"
  USA_island_hopping3:0 "All Hope Is Lost"
@@ -1040,27 +1041,27 @@
  USA_island_hopping13:0 "We Control Most Of The Pacific"
  USA_island_hopping14:0 "The Pacific Is Under Our Control"
  USA_island_hopping15:0 "Victory In The Pacific"
- USA_island_hopping1_desc:0 "$island_hopping_desc$" 
- USA_island_hopping2_desc:0 "$island_hopping_desc$" 
- USA_island_hopping3_desc:0 "$island_hopping_desc$" 
- USA_island_hopping4_desc:0 "$island_hopping_desc$" 
- USA_island_hopping5_desc:0 "$island_hopping_desc$" 
- USA_island_hopping6_desc:0 "$island_hopping_desc$" 
- USA_island_hopping7_desc:0 "$island_hopping_desc$" 
- USA_island_hopping8_desc:0 "$island_hopping_desc$" 
- USA_island_hopping9_desc:0 "$island_hopping_desc$" 
- USA_island_hopping10_desc:0 "$island_hopping_desc$" 
- USA_island_hopping11_desc:0 "$island_hopping_desc$" 
- USA_island_hopping12_desc:0 "$island_hopping_desc$" 
- USA_island_hopping13_desc:0 "$island_hopping_desc$" 
- USA_island_hopping14_desc:0 "$island_hopping_desc$" 
- USA_island_hopping15_desc:0 "$island_hopping_desc$"  
+ USA_island_hopping1_desc:0 "$island_hopping_desc$"
+ USA_island_hopping2_desc:0 "$island_hopping_desc$"
+ USA_island_hopping3_desc:0 "$island_hopping_desc$"
+ USA_island_hopping4_desc:0 "$island_hopping_desc$"
+ USA_island_hopping5_desc:0 "$island_hopping_desc$"
+ USA_island_hopping6_desc:0 "$island_hopping_desc$"
+ USA_island_hopping7_desc:0 "$island_hopping_desc$"
+ USA_island_hopping8_desc:0 "$island_hopping_desc$"
+ USA_island_hopping9_desc:0 "$island_hopping_desc$"
+ USA_island_hopping10_desc:0 "$island_hopping_desc$"
+ USA_island_hopping11_desc:0 "$island_hopping_desc$"
+ USA_island_hopping12_desc:0 "$island_hopping_desc$"
+ USA_island_hopping13_desc:0 "$island_hopping_desc$"
+ USA_island_hopping14_desc:0 "$island_hopping_desc$"
+ USA_island_hopping15_desc:0 "$island_hopping_desc$"
 
- island_hopping_desc:0 "Island Hopping Mechanic: for each of the following islands controlled the enemy will have a larger malus while we will gain a large bonus and vice-versa.\n [526.Controller.GetFlag] §YOkinawa\n [645.Controller.GetFlag] Iwo Jima\n [648.Controller.GetFlag] Marcus Island\n [646.Controller.GetFlag] Saipan\n [647.Controller.GetFlag] Palau\n [684.Controller.GetFlag] Caroline Islands\n [633.Controller.GetFlag] Marshall Islands\n [638.Controller.GetFlag] Guam\n [737.Controller.GetFlag] Bismarck Archipelago\n [634.Controller.GetFlag] Solomon Islands\n [639.Controller.GetFlag] Gilbert Islands\n [632.Controller.GetFlag] Wake Island\n [631.Controller.GetFlag] Midway Island\n [629.Controller.GetFlag] Hawaii" 
+ island_hopping_desc:0 "Island Hopping Mechanic: for each of the following islands controlled the enemy will have a larger malus while we will gain a large bonus and vice-versa.\n [526.Controller.GetFlag] §YOkinawa\n [645.Controller.GetFlag] Iwo Jima\n [648.Controller.GetFlag] Marcus Island\n [646.Controller.GetFlag] Saipan\n [647.Controller.GetFlag] Palau\n [684.Controller.GetFlag] Caroline Islands\n [633.Controller.GetFlag] Marshall Islands\n [638.Controller.GetFlag] Guam\n [737.Controller.GetFlag] Bismarck Archipelago\n [634.Controller.GetFlag] Solomon Islands\n [639.Controller.GetFlag] Gilbert Islands\n [632.Controller.GetFlag] Wake Island\n [631.Controller.GetFlag] Midway Island\n [629.Controller.GetFlag] Hawaii§!"
 
 
  ##### Hungary
- 
+
  #### China and warlords
  SIK_soviet_tribute:0 "Soviet Debt"
  SIK_soviet_tribute_desc:0 "After their help in 1934 to secure our position free from the nationalist grip, we owe a great debt to the Soviet powers"
@@ -1094,7 +1095,33 @@
  nine_fra:0 "Closed the Doors to French investments"
  nine_eng:0 "Closed the Doors to English investments"
  nine_ita:0 "Closed the Doors to Italian investments"
- 
+ CHI_warlords_desc: "§LChina is fractured into many competing Warlords. If we are to survive against external enemies they will need to be integrated, peacefully or otherwise.§!\n\n§YUnifying all Warlords will result in the following:§!§W\n$MODIFIER_POLITICAL_POWER_GAIN$: §G+0.25§!\n$MODIFIER_STABILITY_FACTOR$: §G+15%§!§!"
+ CHI_warlords_12: "Warlord Cliques §L(12)§!"
+ CHI_warlords_12_desc: "$CHI_warlords_desc$"
+ CHI_warlords_11: "Warlord Cliques §L(11)§!"
+ CHI_warlords_11_desc: "$CHI_warlords_desc$"
+ CHI_warlords_10: "Warlord Cliques §L(10)§!"
+ CHI_warlords_10_desc: "$CHI_warlords_desc$"
+ CHI_warlords_9: "Warlord Cliques §L(9)§!"
+ CHI_warlords_9_desc: "$CHI_warlords_desc$"
+ CHI_warlords_8: "Warlord Cliques §L(8)§!"
+ CHI_warlords_8_desc: "$CHI_warlords_desc$"
+ CHI_warlords_7: "Warlord Cliques §L(7)§!"
+ CHI_warlords_7_desc: "$CHI_warlords_desc$"
+ CHI_warlords_6: "Warlord Cliques §L(6)§!"
+ CHI_warlords_6_desc: "$CHI_warlords_desc$"
+ CHI_warlords_5: "Warlord Cliques §L(5)§!"
+ CHI_warlords_5_desc: "$CHI_warlords_desc$"
+ CHI_warlords_4: "Warlord Cliques §L(4)§!"
+ CHI_warlords_4_desc: "$CHI_warlords_desc$"
+ CHI_warlords_3: "Warlord Cliques §L(3)§!"
+ CHI_warlords_3_desc: "$CHI_warlords_desc$"
+ CHI_warlords_2: "Warlord Cliques §L(2)§!"
+ CHI_warlords_2_desc: "$CHI_warlords_desc$"
+ CHI_warlords_1: "Warlord Cliques §L(1)§!"
+ CHI_warlords_1_desc: "$CHI_warlords_desc$"
+ CHI_warlords_unified: "Unified China"
+ CHI_warlords_unified_desc: "All of China, except for the pesky Communists, now stands united under a single banner, under the guidance of the Kuomintang."
  ### Commonwealth
  glider_construction:0 "Glider construction"
  extensive_training:0 "Extensive Training"
@@ -1111,7 +1138,7 @@
  CW_great_depression_4_desc: "$great_depression_desc$"
  CW_great_depression_5_desc: "$great_depression_desc$"
  CW_great_depression_6_desc: "$great_depression_desc$"
- 
+
  ### Anzac
  ANZAC_Command:0 "ANZAC Command Structure"
  ANZAC_ant:0 "Antarctic Expedition"
@@ -1119,7 +1146,7 @@
  ANZAC_antartic_base:0 "Antarctic Research Base"
  ANZAC_art:0 "Art Boom"
 
-     
+
  ##AST National Spirts##
  AST_unmarried_conscription:0 "Bachelor Conscription"
  AST_george_pearce:0 "George Pearce"
@@ -1154,7 +1181,7 @@ AST_great_depression_2:0 "The Great Depression"
 AST_great_depression_1:0 "The Great Depression"
 AST_great_depression_1_desc:0 "The effects of Great Depression have almost completely faded away. With Australian manufacturing rapidly taking shape and our agricultural and mining industries supplying not only the world but our own manufacturing sector. It's only a matter of time before we stand beside Canada, the UK and South Africa as developed and leading members of the Commonwealth!"
 AST_agrarian_economy_1:0 "Agrarian Economy"
-AST_agrarian_economy_1_desc:0 "Best described as "located on the arse end of the world." Australia is far from any potential support for Industrialisation. Though both Labor and the UAP both support industrialisation the truth is the for the average Aussie the drive just isn't there."
+AST_agrarian_economy_1_desc:0 "Best described as \"located on the arse end of the world\", Australia is far from any potential support for Industrialisation. Though Labor and the UAP both support industrialisation, the truth is the for the average Aussie the drive just isn't there."
 AST_aussie_wool:0 "Wheat and Wool Market"
 AST_aussie_wool_desc:0 "With the collapse of the global market. Australian farmers are struggling to find buyers for their produce"
 AST_aussie_wool_profits:0 "Wool Industry Profits"
@@ -1220,10 +1247,10 @@ AST_the_jellicoe_plan_idea:0 "The Jellicoe Plan"
  AST_together_for_victory_idea_desc:0 "Against all tyrants the Australian people stand together for Victry"
  AST_the_coastwatchers_idea:0 "The Coastwatchers"
  AST_the_coastwatchers_idea_desc:0 "A group of intelligence officers stationed on remote islands dedicated to spotting enemy fleets and rescuing lost servicemen. A decisive advantage if ever there was one."
- 
+
  #### SIAM ####
  SIA_recovering_trade_1: "Recovering Trade"
- 
+
  ###############
  ## LAWS Triggers
  ################
@@ -1295,4 +1322,6 @@ AST_the_jellicoe_plan_idea:0 "The Jellicoe Plan"
  SIA_state_media: "State Media"
  SIA_crown_lands_scandal: "Land Scandal"
  facility_bonus: "Advanced Research Investments"
- ## EOF ##
+ generic_anti_air_efforts: "Anti-Air Efforts"
+
+ ### EOF ###

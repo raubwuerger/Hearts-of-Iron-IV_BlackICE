@@ -31,14 +31,14 @@
  FACILITY_OWNED_TITLE: "Owned Facilities:"
  FACILITY_FILTER_PROGRAM_SPECIALIZATION: "§GClick§! to filter owned facilities on $SPECIALIZATION|Y$\n§GShift-Click§! to add to filter"
  SCIENTIST_TOOLTIP_NAME: "$NAME|Y$"
- SCIENTIST_TOOLTIP_SUPPORTIVE: "As a supportive scientist, they will work at $VALUE|.0Y$% effectiveness to the facility, in return once an iteration is done their country will recieve $PROG|.0Y$% of the progress to that project and will get $CONT|.0Y$ contribution per day in your faction.\n\nIn addition, each supportive scientist in your faction will increase the §HResearch Sharing§! bonus by §H5%§!."
+ SCIENTIST_TOOLTIP_SUPPORTIVE: "As a supportive scientist, they will work at $VALUE|.0Y$% effectiveness to the facility, in return once an iteration is done their country will recieve $PROG|.0Y$% of the progress to that project and will get $CONT|.0Y$ contribution per day in your faction."
  SCIENTIST_TOOLTIP_CLICK_ASSIGN: "§GClick§! to §Yassign§! to the facility in $STATE|Y$"
  SCIENTIST_TOOLTIP_CLICK_UNASSIGN: "§GClick§! to §Runassign§! from the facility in $STATE|Y$"
  SCIENTIST_CANT_CLICK: "§RCan't assign this Scientist to the facility in $STATE$§!"
  SCIENTIST_SKILL_LEVEL: "$LEVEL$"
  SCIENTIST_ALREADY_ASSIGNED: "£trigger_no Already assigned to the facility in $STATE|Y$"
  SCIENTIST_TOOLTIP_SKILL_LEVEL_HEADER: "§YSkill levels§!"
- SCIENTIST_TOOLTIP_SKILL_LEVEL: "($LEVELNAME|Y$) ($CURRENT_XP|0$ / $NEEDED_XP|0$)" 
+ SCIENTIST_TOOLTIP_SKILL_LEVEL: "($LEVELNAME|Y$) ($CURRENT_XP|0$ / $NEEDED_XP|0$)"
  SCIENTIST_TOOLTIP_EXPERIENCE: "($CURRENT_XP|0$ / $NEEDED_XP|0$)"
  SCIENTIST_TOOLTIP_SKILL_LEVEL_MAX: "($LEVELNAME|G$)"
  SCIENTIST_SKILL_LEVEL_NAME_0: "Inadequate"
@@ -55,7 +55,7 @@
  SCIENTIST_RECRUIT_COST_NOT_ENOUGH: "£pol_power §R$AMOUNT$§!"
  SCIENTIST_RECRUIT_POPUP_TITLE: "Recruit scientist"
  SCIENTIST_RECRUIT_POPUP_DESC: "Spend £pol_power §R$AMOUNT$§! to recruit $NAME|Y$"
- 
+
  SCIENTIST_RECRUIT_COST_DESC: "Cost is based on available scientists:"
  SCIENTIST_RECRUIT_COST_DEFAULT: "$AMOUNT|Y$ Scientist(s): $COST|Y$ £pol_power "
  SCIENTIST_RECRUIT_COST_LAST: "$AMOUNT|Y$§Y+§! Scientist(s): $COST|Y$ £pol_power "
@@ -69,13 +69,13 @@
  PROGRAM_SPECIALIZATION_NAME_YELLOW: "$SPECIALIZATION|Y$"
  PROGRAM_PROJECT_NAME: "$PROJECT_NAME$"
  PROGRAM_CAN_START: "§GClick§! to start a project"
- PROGRAM_BASIC_RESEARCH: "Providing $BREAKTHROUGH_PROGRESS$% breakthrough progress and $TECHNOLOGY_BONUS|1%$ technology research bonus for $SPECIALIZATION$. Gains $EXP|2$ experience daily"
- PROGRAM_BASIC_RESEARCH_BREAKTHROUGH_DETAIL_TT: "Gains $BREAKTHROUGH_PROGRESS|Y$§Y%§! daily breakthrough progress towards $SPECIALIZATION|Y$ per skill level.\n  Skill Level $SKILL_LEVEL|Y$: $BREAKTHROUGH_TOTAL|Y$§Y%§! daily breakthrough progress"
- PROGRAM_BASIC_RESEARCH_TECHNOLOGY_DETAIL_TT: "Gains $TECHNOLOGY_BONUS|1%Y$ research bonus for $SPECIALIZATION|Y$ technologies per skill level.\n  Skill $SKILL_LEVEL|Y$: $TECHNOLOGY_TOTAL|1%Y$ technology research bonus"
+ PROGRAM_BASIC_RESEARCH: "Providing $BREAKTHROUGH_PROGRESS$% breakthrough progress. Gains $EXP|2$ experience daily"
+ PROGRAM_BASIC_RESEARCH_BREAKTHROUGH_DETAIL_TT: "Gains $BREAKTHROUGH_PROGRESS|Y$§Y%§! daily breakthrough progress towards $SPECIALIZATION|Y$ per skill level.\nSkill Level $SKILL_LEVEL|Y$: $BREAKTHROUGH_TOTAL|Y$§Y%§! daily breakthrough progress"
+ PROGRAM_BASIC_RESEARCH_TECHNOLOGY_DETAIL_TT: ""
  RESEARCH_BONUS_DIMINISHING_RETURN: "§RAdditional research bonus in the same specialization is reduced by $AMOUNT|1%Y$§!"
  PROGRAM_SCIENTIST_XP: "Daily experience gain: $VALUE|2H$"
  PROGRAM_SCIENTIST_BREAKTHROUGH: "Providing breakthrough progress $VALUE|%%H$ for $SPECIALIZATION|H$"
- PROGRAM_SCIENTIST_BONUS: "Providing technology research bonus $VALUE|H%$ for $SPECIALIZATION|H$"
+ PROGRAM_SCIENTIST_BONUS: ""
  PROGRAM_SCIENTIST_NAME: "[(Character?.GetName:'PROGRAM_NO_SCIENTIST_ASSIGNED)]"
  PROGRAM_NO_SCIENTIST_ASSIGNED: "Assign a Scientist to start a project"
  PROGRAM_ITEM_TOOLTIP: "§Y[Building.GetName]§! in §Y[State.GetName]§!\n\n§GClick§! to open details\n§GRight-Click§! to pan to building"
@@ -116,17 +116,17 @@
  UNREAD_PROTOTYPE_REWARD: "You have $AMOUNT|Y$ unread prototype iteration events"
  PROJET_OUTPUT_BUTTON: "Output"
  PROJET_REWARD_BUTTON: "Iterations"
- 
+
  SPECIAL_PROJECT_AVAILABLE_PROJECTS_COUNT: "$COUNT|G$"
  SPECIAL_PROJECT_NO_AVAILABLE_PROJECTS: "§G0§!"
  SPECIAL_PROJECT_SPECIALIZATION_AVAILABLE_PROJECT: "$COUNT|G$ project(s) available"
  SPECIAL_PROJECT_SPECIALIZATION_NO_AVAILABLE_PROJECT: "§R0§! project(s) available"
  SPECIAL_PROJECT_SPECIALIZATION_FILTER_ACTIONS: "§GShift-Click§! to build $FACILITY|Y$"
- 
+
  SPECIAL_PROJECT_INJURE_SCIENTIST_FOR_DAYS: "[Character.GetName] will be injured for $DAYS|Y$ day(s)"
  SPECIAL_PROJECT_SCIENTIST_INJURED: "[Character.GetName] is injured for another $DAYS|Y$ day(s)"
  SPECIAL_PROJECT_SCIENTIST_ALREADY_ASSIGNED: "$CHARACTER|Y$ is assigned to $PROJECT|Y$"
- 
+
  SPECIAL_PROJECT_PHASE_TIME: "$DAYS|0$ day(s)"
  SPECIAL_PROJECT_NUMBER_OF_ITERATIONS: "$MIN|0$-$MAX|0$ iteration(s)"
  SPECIAL_PROJECT_SPEED_FACTOR_FORMAT: "x$FACTOR|2$"
@@ -165,7 +165,7 @@
 
  SPECIAL_PROJECT_AVAILABLE_ALERT_TT: "§YAvailable special project§!"
  SPECIAL_PROJECT_AVAILABLE_ALERT_DELAYED_TT: "A special project can start in:"
- 
+
  SPECIAL_PROJECT_UNASSIGNED_SCIENTIST_ALERT_TT: "§YFacility with unassigned scientist§!"
  SPECIAL_PROJECT_UNASSIGNED_SCIENTIST_ALERT_DELAYED_TT: "Assign a scientist to start §YBasic Research§! or start a new Special Project for:"
  SPECIAL_PROJECT_CANNOT_ASSIGN_SCIENTIST_DISMANTLED: "§RFacility is being dismantled§!"
@@ -183,7 +183,7 @@
  BREAKTHROUGH_BONUS_FROM_ROCKET_SITE_LEVELS: "$PROGRESS|Y$§Y%§! Daily progress gained from $AMOUNT|Y$ $BUILDING|Y$§Y(s)§!"
  BREAKTHROUGH_POINTS_TRIGGER_ENOUGH_POINTS: "§GHas at least $AMOUNT$ breakthrough points in $SPECIALIZATION$§!"
  BREAKTHROUGH_POINTS_TRIGGER_NOT_ENOUGH_POINTS: "§RDoes not have $AMOUNT$ breakthrough points in $SPECIALIZATION$§!"
- 
+
  SPECIAL_PROJECT_REWARDS_HEADER: "$PROJECT_NAME|Y$ History"
  SPECIAL_PROJECT_REWARDS_HEADER_TEXT: "Output(s)"
  SPECIAL_PROJECT_REWARD_SUBUNITS: "Sub units(s)"
@@ -194,7 +194,7 @@
  SPECIAL_PROJECT_REWARD_STATE: "State effects"
  SPECIAL_PROJECT_REWARD_UNIT_BONUS: "Unit bonus"
  SPECIAL_PROJECT_REWARD_EQUIPMENT_BONUS: "Equipment bonus"
- 
+
  HIDE_UNAVAILABLE_PROJECTS: "§GClick§! to hide/show unavailable projects"
  HAS_ALL_PREREQUISITES: "£trigger_yes Special project $PROJECT$ is researched"
  NOT_HAS_ALL_PREREQUISITES: "£trigger_no Special project $PROJECT$ is researched"
@@ -207,7 +207,7 @@
  ABORT_DISMANTLE_PROJECT_POPUP_DESC: "Abort dismantling of the facility building?"
  DISMANTLE_FACILITY_TT: "Dismantled in $DAYS|Y$ days"
  DISMANTLE_FACILITY_PROGRESS: "$PROGRESS|0%Y$"
- 
+
  SPECIAL_PROJECT_CAPTURE_FACILITY_PROGRESS_GAINED_TITLE: "Stole research"
  SPECIAL_PROJECT_CAPUTRE_FACILITY_PROGRESS_GAINED_INFO: "Stole advancements in project $PROJECT|Y$ from $COUNTRY|Y$. Gained $GAIN|1%Y$ progress towards our own project."
  SPECIAL_PROJECT_CAPTURE_FACILITY_TOOLTIP: "Captured $FACILITY|Y$ in $STATE|Y$"
@@ -215,7 +215,7 @@
  SPECIAL_PROJECT_BREAKTHROUGH_PROGRESS: "Current progress towards a new breakthrough: $PROGRESS|1%Y$"
  SPECIAL_PROJECT_BREAKTHROUGH_AVAILABLE: "$AMOUNT|Y$ breakthrough(s) aquired"
  SPECIAL_PROJECT_AVAILABLE_PROJECTS: "$AMOUNT|Y$ project(s) available"
- 
+
  BASIC_RESEARCH_TECHNOLOGY_BONUS: "Gaining $AMOUNT|1%G$ extra bonus from scientist research"
  ADD_BREAKTHROUGH_POINTS_EFFECT_DESC: "Gain breakthrough points:"
  ADD_BREAKTHROUGH_POINTS_EFFECT_SPECIALIZATION: "$SPECIALIZATION|Y$: $AMOUNT|G$"
@@ -236,14 +236,14 @@
  specialization_naval_short: "Naval"
  specialization_air_short: "Air"
  specialization_land_short: "Land"
- 
- 
+
+
  SPECIAL_PROJECT_COMPLETED_POPUP_TITLE: "Special Project Completed"
  SPECIAL_PROJECT_COMPLETED_POPUP_TOOLTIP: "Special Project completed in $STATE|Y$ by $FACILITY|Y$"
- 
+
  SPECIAL_PROJECT_CANT_START: "§RThis project is unavailable§!"
  SPECIAL_PROJECT_CAN_START: "§GThis project is available§!"
- 
+
  SPECIAL_PROJECT_RESEARCH_TIME_TOOLTIP_MODIFIER: "$MODIFIER_NAME$: $MODIFIER_VALUE$"
  SPECIAL_PROJECT_RESEARCH_TIME_TOOLTIP_SCIENTIST_MODIFIER: "($SCIENTIST_NAME$) $SCIENTIST_TRAIT|Y$ $MODIFIER_NAME_AND_VALUE$"
  SPECIAL_PROJECT_RESEARCH_TIME_TOOLTIP_SCIENTIST_MODIFIER_ADDITIONAL: "As supportive scientist: ($SCIENTIST_NAME$) $SCIENTIST_TRAIT|Y$ $MODIFIER_NAME_AND_VALUE$"
@@ -255,12 +255,12 @@
  SPECIAL_PROJECT_RESEARCH_TIME_MIN_MAX_TOOLTIP_NUMBER_PROTOTYPE_PHASE: "requires $TOTAL_NEEDED_MIN|Y0$ to $TOTAL_NEEDED_MAX|Y0$ protoype iteration(s) - $NUMBER_DONE|Y0$ done"
  SPECIAL_PROJECT_RESEARCH_TIME_TOOLTIP_SCIENTIST_SKILL: "$SCIENTIST_NAME$ ($SKILL_LEVEL_NAME|Y$): $MODIFIER_VALUE|%+=$"
  SPECIAL_PROJECT_RESEARCH_TIME_TOOLTIP_SCIENTIST_SKILL_ADDITIONAL: "Supportive scientist: $SCIENTIST_NAME$ ($SKILL_LEVEL_NAME|Y$): $MODIFIER_VALUE|%+=$"
- 
+
  TRIGGER_SCIENTIST_ANY_STARTS: "Any scientist"
  TRIGGER_SCIENTIST_ALL_STARTS: "All scientists"
  TRIGGER_ANY_ACTIVE_SCIENTIST_STARTS: "Any active scientist"
  TRIGGER_ALL_ACTIVE_SCIENTIST_STARTS: "All active scientists"
- 
+
  HAS_SCIENTIST_WITH_SKILL_IN_SPECIALIZATION: "Has scientist with specialization: $SPECIALIZATION$"
  NOT_HAS_SCIENTIST_WITH_SKILL_IN_SPECIALIZATION: "Does not have a scientist with specialization: $SPECIALIZATION$"
  HAS_FACILITY_WITH_SPECIALIZATION: "Has $SPECIALIZATION$ facility"
@@ -309,15 +309,15 @@
  GER_sp_land_super_heavy_railway_gun: "Schwerer Gustav"
  ENG_sp_land_super_heavy_railway_gun: "Boche Buster"
  sp_land_super_heavy_railway_gun_desc: "A colossal weapon of unmatched power and precision that will stand as a testament to the military superiority of any country capable of deploying it."
- 
+
  black_out_lights: "Blackout Lights"
  black_out_lights_desc: "Blackout Lights are specialized headlamps mounted on vehicles that emit just enough light to drive safely while obscuring visibility from airplanes."
  sp_blackout_lights: "Blackout Lights"
  sp_blackout_lights_desc: "Blackout Lights are specialized headlamps mounted on vehicles that emit just enough light to drive safely while obscuring visibility from airplanes."
- 
+
  sp_support_equipment: "Plastic Support Equipment"
  sp_support_equipment_desc: ""
- 
+
  #Advanced Handheld At
  sp_land_improved_handheld_at: "Advanced Handheld AT Weapons"
  sp_land_improved_handheld_at_desc: "Technology can be designed and tested which will allow the development of a new generation of Infantry AT weapons."
@@ -326,18 +326,18 @@
  sp_land_assault_rifle: "Assault Rifle"
  sp_land_assault_rifle_desc: "Assault rifles combine the power of rifles, the compactness of carbines and the fire rate of submachine guns, and thus are a good all-rounder for infantry units."
  sp_allow_assault_rifle_early_tt:0 "Reduces the technology requirements for the §YAssault Rifle§! special project significantly."
- 
+
  #Fuel Cans
  sp_land_fuel_cans: "$fuel_cans$"
  sp_land_fuel_cans_desc: "$fuel_cans_desc$"
  sp_land_fuel_cans_early_tt:0 "Reduces the technology requirements for the §Y$fuel_cans$§! special project significantly."
- 
+
  #Standardized Truck design
  sp_land_standardized_mass_production_truck: "Standardized Truck Design"
  sp_land_standardized_mass_production_truck_desc: "A shared, standardized base design and spare parts allowing massive industrial scaleability, straightforward maintenance and uncomplicated deployment."
  standardized_truck_design: "$sp_land_standardized_mass_production_truck$"
  standardized_truck_design_desc: "$sp_land_standardized_mass_production_truck_desc$"
- 
+
  #Commando Teams
  sp_land_commando_team: "Commando Teams"
  sp_land_commando_team_desc: "A specialized, highly trained unit designed for rapid, aggressive, and often unconventional operations behind enemy lines."
@@ -345,22 +345,22 @@
  #Night Vision
  sp_land_night_vision: "Early Night-Vision Devices"
  sp_land_night_vision_desc: "Being able to see the enemy without being seen is key to night operations. With the invention of infra-red technology, we can outfit our army with devices which, though unwieldy, makes this possible."
- 
+
  sp_land_night_vision_improved: "Improved Night-Vision Devices"
  sp_land_night_vision_improved_desc: "Early infra-red scopes, although initially intended for use by snipers, had a limited vision range. As both portability and vision improves, these devices can be used by more troops operating at night."
- 
+
  #Assault Boats & Bridges
  sp_land_engineers_bridges: "Portable Bridges and Assault Boats"
  sp_land_engineers_bridges_desc: "Development of Pontoon Brides and Assault Boats will allow our troops to more easily cross rivers."
-  
+
  #Armoured Recon
  sp_land_tank_recon: "Armoured Recon"
  sp_land_tank_recon_desc: "Development and modification of various types of light tanks to serve in reconnaissance companies."
- 
+
  #Armoured Engineering and Recovery Vehicles
  sp_land_recovery_tanks: "Armoured Recovery Vehicles"
  sp_land_recovery_tanks_desc: "Armoured engineering and recovery vehicles are specialized military machines designed to support combat operations by performing essential tasks like clearing obstacles, fortifying positions, and recovering damaged or immobilized vehicles."
- 
+
  #Amphibious Mech
  sp_land_amphibious_mechanized: "Amphibious Tractors"
  sp_land_amphibious_mechanized_desc: "Amphibious Tractors, or Amtracs, allow Marines to be landed on a beach under armored protection."
@@ -375,7 +375,7 @@
  CAN_sp_land_multi_charge_large_caliber_gun: "Project HARP"
  USA_sp_land_multi_charge_large_caliber_gun: "Project HARP"
  ENG_sp_land_multi_charge_large_caliber_gun: "Little David"
- 
+
  sp_land_reward_multi_charge_large_caliber_gun_test_failure: "Catastrophical Explosion"
  sp_land_reward_multi_charge_large_caliber_gun_successful_test_firing: "Successful Firing Test"
  sp_land_reward_multi_charge_large_caliber_gun_breakthrough_in_propulsion_technology: "Breakthrough in Propulsion Technology"
@@ -383,7 +383,7 @@
  #Stronghold Network
  sp_land_stronghold_network: "Stronghold Network"
  sp_land_stronghold_network_desc: "A complex network of heavily fortified bunkers and strongpoints, built to withstand intense assaults and protect critical strategic locations from enemy incursions."
- 
+
  sp_land_reward_stronghold_network_structural_weakness_discovered: "Structural Weakness Discovered"
  sp_land_reward_stronghold_network_delayed_by_concrete_shortage: "Delayed by Concrete Shortage"
  sp_land_reward_stronghold_network_underground_rail_systems: "Underground Rail Systems"
@@ -444,9 +444,9 @@
  sp_land_generic_reward_artillery_bonus_3: "Advanced Muzzle Design"
  sp_land_generic_reward_resource_scarcity: "Resource Scarcity"
  sp_land_generic_reward_critical_failure: "Critical Failure"
- 
+
 ##########################
-  ## NUCLEAR PROJECTS ## 
+  ## NUCLEAR PROJECTS ##
 ##########################
 
  sp_nuclear_reactor: "Nuclear Reactor"
@@ -462,7 +462,7 @@
  SAF_sp_nuclear_reactor: "Koeberg Project"
  JAP_sp_nuclear_reactor: "F-Go Project"
  POL_sp_nuclear_reactor: "MSC-1 Projekt"
- 
+
  sp_nuclear_bomb: "Nuclear Fission Bomb Project"
  USA_sp_nuclear_bomb: "The Manhattan Project"
  SOV_sp_nuclear_bomb: "RDS-1 Project"
@@ -476,9 +476,9 @@
  JAP_sp_nuclear_bomb: "Jin Project"
  sp_nuclear_bomb_desc: "A bomb using the process of nuclear fission to release the stored energy of the atom in one apocalyptic moment. With such a weapon in our arsenal, who would dare oppose us?"
  sp_nuclear_bomb_tt: "Nuclear reactors start producing §YNuclear Bombs§!."
- 
+
 #################################
-  ## NUCLEAR PROJECT REWARDS ## 
+  ## NUCLEAR PROJECT REWARDS ##
 #################################
 
  # Nuclear reactor
@@ -503,9 +503,9 @@
  sp_nuclear_minor_progress_generic_reward_desc: "Our scientists made some really groundbreaking discoveries while working on the latest prototype. Their findings have advanced our knowledge and research into the field considerably."
  sp_nuclear_generic_electronics_tech_reward: "Technological Innovation"
  sp_nuclear_generic_electronics_tech_reward_desc: "Significant learnings were made during the last iteration on the project. Hopefully, we will be able to put this to practical use, which should allow us to speed up research in related areas ."
- sp_nuclear_generic_reward_option_electronics_tech_bonus_name: "Advanced Electronics Research." 
+ sp_nuclear_generic_reward_option_electronics_tech_bonus_name: "Advanced Electronics Research."
  sp_nuclear_war_support_generic_reward: "Public Support"
- sp_nuclear_war_support_generic_reward_desc: "A successful test, and some related, tightly controlled, media coverage has led to the public understanding the we are getting closer to develop some kind of super weapon that can be used to defeat any and all enemies." 
+ sp_nuclear_war_support_generic_reward_desc: "A successful test, and some related, tightly controlled, media coverage has led to the public understanding the we are getting closer to develop some kind of super weapon that can be used to defeat any and all enemies."
  sp_nuclear_major_political_interference_generic_reward: "Major Political Interference"
  sp_nuclear_major_political_interference_generic_reward_desc: "The [SpecialProject.GetName] project has come under increased scrutiny and interference from political leaders, causing delays and potentially forcing changes in project leadership. This has enraged [Character.GetName]. We need to deal with these political challenges to keep the project on track"
  sp_nuclear_major_political_interference_generic_reward_option_keep: "Keep [Character.GetName]"
@@ -520,7 +520,7 @@
  sp_nuclear_bomb_information_leak_reward: "Information Leak"
  sp_nuclear_bomb_information_leak_reward_desc: "One of the workers at the [SpecialProject.GetName] has apparently been leaking information to foreign agents. Whether this was intentional or not is as of yet not known. Is is likewise hard to determine the damage this has done to the project"
  sp_nuclear_bomb_information_leak_reward_tt: "Gains Project progress"
- 
+
 # Nuclear Reactor
  sp_nuclear_reactor_radioactive_leak_stabilized_reward: "Radioactive Leak - Under Control"
  sp_nuclear_reactor_radioactive_leak_stabilized_reward_desc: "Unfortunately there was a serious incident during the work with the reactor. Thanks to the rapid response by the staff, the damage has been contained and the team was able to get valuable data from the incident."
@@ -559,7 +559,7 @@
 
 
 ######################
-  ## ELECTRONICS PROJECTS ## 
+  ## ELECTRONICS PROJECTS ##
 ######################
 
  #Radar Projects
@@ -568,29 +568,36 @@
  sp_electronics_radar_decimetric: "Decimetric Radar"
  sp_electronics_radar_decimetric_desc: "The development of improved radar operating on decimetric wavelengths will allow for range and detection."
  sp_electronics_radar_centimetric: "Centimetric Radar"
- sp_electronics_radar_centimetric_desc: "Developing centimetric radar will allow for detection of much smaller targets and the use of much smaller antennae." 
- 
+ sp_electronics_radar_centimetric_desc: "Developing centimetric radar will allow for detection of much smaller targets and the use of much smaller antennae."
+
  #AA Proxy Fuze
  sp_electronics_aa_proximity_fuze: "AA Proximity Fuze"
  sp_electronics_aa_proximity_fuze_desc: "With improved and more reliable radio technology, we can develop new kind of fuzes, that would explode by just being in the proximity of the target, and damaging it."
  USA_sp_electronics_aa_proximity_fuze: "AA VT Fuze"
  ENG_sp_electronics_aa_proximity_fuze: "AA VT Fuze"
- 
+
  #Artillery Proxy Fuze
  sp_electronics_artillery_proximity_fuze: "Artillery Proximity Fuze"
  sp_electronics_artillery_proximity_fuze_desc: "Adapting our existing proximity fuze design to artillery shells allows them to explode before hitting the ground, increasing their effect."
  USA_sp_electronics_artillery_proximity_fuze: "Artillery VT Fuze"
- ENG_sp_electronics_artillery_proximity_fuze: "Artillery VT Fuze" 
- 
+ ENG_sp_electronics_artillery_proximity_fuze: "Artillery VT Fuze"
+
  #Computing Projects
  sp_electronics_computing_machine: "Computing Machine"
- sp_electronics_computing_machine_desc: "Developing a theoretical groundwork for modern computers and constructing electromechanical machines to start putting them into practice will be the first steps into this realm of possibilities." 
+ sp_electronics_computing_machine_desc: "Developing a theoretical groundwork for modern computers and constructing electromechanical machines to start putting them into practice will be the first steps into this realm of possibilities."
  sp_electronics_advanced_computing_machine: "Advanced Computing Machine"
  sp_electronics_advanced_computing_machine_desc: "Further refinements to the computer simplify the processing of larger amounts of data."
+
+ # other
+
  sp_electronics_plastics_iii: "$plastics_iii$"
  sp_electronics_plastics_iii_desc: "$plastics_iii_desc$"
+ sp_electronics_kaplan_turbines: "Mass Produced Kaplan Turbines"
+ sp_electronics_kaplan_turbines_desc: "By scaling up the production of Kaplan Turbines we can increase the effectiveness of our Hydroplants"
+ sp_electronics_hydro: "Kaplan Turbines"
+ sp_electronics_hydro_desc: ""
 #################################
-  ## ELECTRONICS PROJECT REWARDS ## 
+  ## ELECTRONICS PROJECT REWARDS ##
 #################################
 
  # Generic Expanded Rewards
@@ -605,7 +612,7 @@
  sp_electronics_generic_reward_test_failure_3: "Creative Disaster"
 
 #########################
-  ## ROCKET PROJECTS ## 
+  ## ROCKET PROJECTS ##
 #########################
 
  #Flying Bomb
@@ -613,18 +620,18 @@
  sp_rockets_flying_bomb_pulsejet_desc: "An unmanned aircraft, using a rocket engine, carrying a significant payload, should be able to strike fear in the hearts of our enemy, demoralizing them."
  GER_sp_rockets_flying_bomb_pulsejet: "The V1 Project"
  GER_sp_rockets_flying_bomb_pulsejet_desc: "Vergeltungswaffe 1. A rocket powered flying bomb, capable of hitting our enemies from distance, destroying their war industry, without needing trained pilots."
- 
+
  #Ballistic Missile
  sp_rockets_early_ballistic_missile: "Ballistic Missile"
  sp_rockets_early_ballistic_missile_desc: "A guided ballistic missile, capable of delivering a warhead from great distances with unprecedented speed and accuracy."
  GER_sp_rockets_early_ballistic_missile: "The V2 Project"
  GER_sp_rockets_early_ballistic_missile_desc: "Vergeltungswaffe 2. A guided ballistic missile, capable of delivering a warhead from great distances with unprecedented speed and accuracy."
- 
+
  sp_rockets_improved_ballistic_missile: "Improved Ballistic Missile"
  sp_rockets_improved_ballistic_missile_desc: "Improved ballistic missiles will enable us to deliver a warhead to a greater distance with astonishing accuracy and devastating impact."
 
 ################################
-  ## ROCKET PROJECT REWARDS ## 
+  ## ROCKET PROJECT REWARDS ##
 ################################
 
  # Generic
@@ -646,11 +653,11 @@
 
  sp_rockets_generic_avionics_advancements_reward: "Avionics Advancements"
  sp_rockets_generic_avionics_advancements_reward_desc: "During our work we have made many findings in the general Avionics and Aerodynamics field that can benefit our aircraft production."
- #sp_rockets_generic_avionics_advancements_reward_option: "This will certainly prove useful" 
- 
+ #sp_rockets_generic_avionics_advancements_reward_option: "This will certainly prove useful"
+
  sp_rockets_experimental_rockets_improved_accuracy_reward: "Accuracy Improvements"
  sp_rockets_experimental_rockets_stability_improvements_reward: "Improved Rocket Flight Stability"
- 
+
  # Flying Bomb
  sp_rocket_design_choice_reward: "Range versus Payload?"
  sp_rocket_design_choice_reward_desc: "When designing our flying bomb, our engineers argue that it is important to decide what the main aim of the design of the bomb is. Do we want to maximize range, or is the payload the most important issue."
@@ -697,7 +704,7 @@
  sp_rockets_warhead_detonation_mechanisms_reward: "Warhead Detonation Mechanisms"
  sp_rockets_warhead_detonation_mechanisms_reward_desc: "An important part of the whole development is to get the weapon to explode at the right point. It appears that [Character.GetName] has managed to come up with a solution that allows us to detonate it at as favorable time as possible."
  sp_surface_air_missile_warhead_detonation_bonus: "Surface-Air Missile: Improved Warhead Detonation"
- 
+
  #Ballistic missile
  sp_rocket_wind_tunnel_choice_reward: "Engineers Request Wind Tunnel"
  sp_rocket_wind_tunnel_choice_reward_desc: "Engineers on the ballistic missile project have requested the construction of a supersonic wind tunnel to test scale models of their designs earlier. This would rapidly speed up their iteration process and save resources in the long run."
@@ -721,11 +728,11 @@
  sp_rocket_launch_site_choice_reward_desc: "The sheer scale of the new rocket is causing constraints at the intended launch site. The project managers are therefore requesting funding for a new purpose built site to be constructed elsewhere."
  sp_rocket_launch_site_choice_reward_reject: "Find a way to make the current site work."
  sp_rocket_launch_site_choice_reward_accept: "We shall invest in a new facility."
- 
+
 ######################
-  ## AIR PROJECTS ## 
+  ## AIR PROJECTS ##
 ######################
- 
+
  #Advanced Avionics
  sp_air_advanced_avionics: "Advanced Avionics"
  sp_air_advanced_avionics_desc: "By fitting our aircraft with radio navigation equipment we can help our pilots return to their airfields at night. We can also fit an indicator to ease our pilots landing at night using our ILS systems."
@@ -739,44 +746,44 @@
  sp_air_anti_air_rocket_desc: "Development of single-shot air-to-air rockets allows us to increase the firepower of our fighters."
  GER_sp_air_anti_air_rocket: "R4M Rockets"
  sp_air_anti_air_rocket_custom_tt: "Allows the §YAir-to-Air Rockets§! upgrade on fighter, interceptor and multirole aircraft."
- 
+
  #Guided Bombs
  sp_air_guided_bombs: "Guided Bombs"
  sp_air_guided_bombs_desc: "Experimental weapons designed to improve the accuracy of airstrikes. Unlike traditional bombs, which are dropped blindly, these bombs are equipped with guidance systems such as radio control, enabling them to be guided in on specific targets."
  sp_air_guided_bombs_custom_tt: "Allows the development of naval-patrol aircraft using §YGuided Bombs§!."
- 
+
  #Bouncing Bomb
  sp_air_bouncing_bomb: "Bouncing Bomb"
  sp_air_bouncing_bomb_desc: "A bomb that can skip and bounce over water surfaces could be the perfect tool to breach dam defenses, and could prove useful in other situations as well."
  sp_air_bouncing_bomb_completion_tt: "Unlocks §Y$raid_type_dam_bombing_raid$§!" #and §Y$raid_type_lock_bombing_raid$§!
  sp_air_bouncing_bomb_backspin_mechanism_reward: "Backspin Mechanism"
- sp_air_bouncing_bomb_backspin_mechanism_reward_desc: "Our scientists have come up with an ingenious solution for stabilizing the bomb once dropped. The mechanism starts a backspin, which keeps it on track to the target." 
+ sp_air_bouncing_bomb_backspin_mechanism_reward_desc: "Our scientists have come up with an ingenious solution for stabilizing the bomb once dropped. The mechanism starts a backspin, which keeps it on track to the target."
  sp_air_bouncing_bomb_backspin_mechanism_reward_option: "Great"
  sp_air_bouncing_bomb_training_accidents_reward: "Training Accidents"
- sp_air_bouncing_bomb_training_accidents_reward_desc: "Unfortunately we have lost a few planes when we have tried low altitude approaches. We need to intensify security procedures and training regimen." 
+ sp_air_bouncing_bomb_training_accidents_reward_desc: "Unfortunately we have lost a few planes when we have tried low altitude approaches. We need to intensify security procedures and training regimen."
  sp_air_bouncing_bomb_training_accidents_reward_option: "That's most unfortunate"
  sp_air_bouncing_bomb_aircraft_modifications_reward: "Aircraft Modifications"
- sp_air_bouncing_bomb_aircraft_modifications_reward_desc: "During the last test run, we finally managed to nail what modifications are needed to the airframe in order for the release mechanism to be properly fitted." 
+ sp_air_bouncing_bomb_aircraft_modifications_reward_desc: "During the last test run, we finally managed to nail what modifications are needed to the airframe in order for the release mechanism to be properly fitted."
  sp_air_bouncing_bomb_aircraft_modifications_reward_option: "As long as it works now"
  sp_air_bouncing_bomb_type_of_explosives_reward: "Type of Explosives"
- sp_air_bouncing_bomb_type_of_explosives_reward_desc: "By using Torpex rather than TNT, we can significantly reduce the sice of the bomb while keeping the explosive power." 
+ sp_air_bouncing_bomb_type_of_explosives_reward_desc: "By using Torpex rather than TNT, we can significantly reduce the sice of the bomb while keeping the explosive power."
  sp_air_bouncing_bomb_type_of_explosives_reward_option: "This can prove useful"
 
  #Earthshaker Bomb
  sp_air_earthshaker_bomb: "Earthshaker Bomb"
  sp_air_earthshaker_bomb_desc: "A heavy bomb that is constructed in such a way that it penetrates the ground before it detonates, causing massive structural damage to the target."
  sp_air_earthshaker_bomb_completion_tt: "Unlocks §Y$raid_type_mega_gun_emplacement_strike$§! raids"
- 
+
  #Jet Engine
  sp_air_jet_engine: "Jet Engine"
  sp_air_jet_engine_desc: "Jet engines are far more powerful than propeller engines, potentially revolutionizing aircraft design and sparking a new era of aeronautical engineering."
- 
+
  #Motorjet Engine
  sp_air_motorjet_engine: "Motorjet Engine"
  sp_air_motorjet_engine_desc: "A motorjet engine is a type of hybrid propulsion system that combines features of both a piston engine and a jet engine."
 
 #############################
-  ## AIR PROJECT REWARDS ## 
+  ## AIR PROJECT REWARDS ##
 #############################
 
  # Generic
@@ -794,7 +801,7 @@
 
  sp_air_generic_aerodynamics_advancements_reward: "Aerodynamics Advancements"
  sp_air_generic_aerodynamics_advancements_reward_desc: "During our work we have made many findings in the general Aerodynamics field that can benefit our aircraft production."
- sp_air_generic_aerodynamics_advancements_reward_option: "Good News" 
+ sp_air_generic_aerodynamics_advancements_reward_option: "Good News"
 
  sp_air_generic_discoveries_reward: "New Related Findings"
  sp_air_generic_discoveries_reward_desc: "During the course of the work, our researchers have come up with a number of ideas that might prove useful in other situations."
@@ -815,7 +822,7 @@
  sp_air_generic_reward_test_failure_3: "Creative Disaster"
 
 ########################
-  ## NAVAL PROJECTS ## 
+  ## NAVAL PROJECTS ##
 ########################
 
  #Underway Replenishment
@@ -828,15 +835,15 @@
  #Floating Docks
  sp_naval_floating_dock: "Floating Harbour"
  sp_naval_floating_dock_desc: "A series of pontoons and pre-fabricated concrete structures that can be moved across water and assembled within hours to create a sheltered landing space to unload supplies."
- 
+
  #Advanced Submarine Engines
  sp_naval_advanced_sub_diesel: "Advanced Submarine Engines"
  sp_naval_advanced_sub_diesel_desc: "By moving to more powerful electric engines and a much higher battery capacity, we can develop an entirely new generation of submarines."
- 
+
  #Streamlined Submarine Hulls
  sp_naval_modern_submarine: "Streamlined Submarine Hulls"
  sp_naval_modern_submarine_desc: "Development of revolutionary hullforms for submarines will notably increase their stealth and lethality."
- 
+
  #Noise Reducing Coatings
  sp_naval_advanced_noise_reduction: "Noise Reducing Coatings"
  sp_naval_advanced_noise_reduction_desc: "By developing advanced coatings which suppress their noise levels, we can enhance the survivability of our submarines further."
@@ -848,34 +855,34 @@
  #Homing Torpedo
  sp_naval_torpedo_homing: "Homing Torpedo"
  sp_naval_torpedo_homing_desc: "Equipped with an accoustic detector, the torpedo can home in on the biggest source of noise ahead of it - usually the target."
- 
+
  #Electric Torpedo
  sp_naval_torpedo_electric: "Electric Torpedo"
  sp_naval_torpedo_electric_desc: "Instead of leaving an easily-detected trail of bubbles, a torpedo with an electrical engine remains practically invisible until it hits. This also means that there is no trail leading back to the launching submarine."
-  
+
  #ASW Projector
  sp_naval_asw_projector: "Depth Charge Mortar"
  sp_naval_asw_projector_desc: "A mortar on board the destroyer can throw an explosive charge much further, allowing the ship to maintain sonar contact with the submarine throughout the attack and dramatically increasing its accuracy."
- 
+
  #Advanced Sonar
  sp_naval_sonar_advanced: "Advanced Hydrophone & Sonar"
  sp_naval_sonar_advanced_desc: "The combination of advanced hydrophones and sonar will allow this system to detect and track targets with great accuracy."
- 
+
  #Advanced Shell Hardening
  sp_naval_shell_hardening: "Advanced Shell Hardening"
- sp_naval_shell_hardening_desc: "Development of advanced metallurgical techniques for shell hardening will allows us to increase the penetration capabilities of our large naval shells."  
- 
+ sp_naval_shell_hardening_desc: "Development of advanced metallurgical techniques for shell hardening will allows us to increase the penetration capabilities of our large naval shells."
+
  #Torpedo Cruiser
  sp_naval_torpedo_cruiser: "Torpedo Cruiser"
- sp_naval_torpedo_cruiser_desc: "We can inflict significant damage on our enemies' most important and expensive ships by creating a cruiser designed around torpedo warfare." 
- 
+ sp_naval_torpedo_cruiser_desc: "We can inflict significant damage on our enemies' most important and expensive ships by creating a cruiser designed around torpedo warfare."
+
  #Super Carrier
  sp_naval_carrier_super: "Large Carriers"
  sp_naval_carrier_super_desc: "A new class of aircraft carriers designed for maximum air combat effectiveness, with the ability to carry and deploy a large number of aircraft. These carriers are much larger than previous ones, allowing for more planes, faster operations, and extended operational range."
- 
+
 #################################
   ## NAVAL PROJECT REWARDS ###
-################################# 
+#################################
 
  sp_naval_generic_reward_scientist_xp_1: "Swimming in Ideas"
  sp_naval_generic_reward_scientist_xp_2: "Drowning in Creativity"
@@ -898,7 +905,7 @@
  sp_naval_generic_reward_armor_tech_3: "Future Armor Insights"
  sp_naval_generic_reward_option_armor_tech_bonus_name: "Naval Armor Experimental Research"
  sp_naval_generic_reward_option_artillery_tech_bonus_name: "Naval Artillery Experimental Research"
- 
+
  sp_naval_support_ships_unique_reward_a: "Auxiliary Ships - Support Focus"
  sp_naval_support_ships_unique_reward_a_desc: "While the value of support ships is not in dispute, we need to decide what their operational focus shall be: focused replenishment of a small number of ships, or generalized topping-up of the whole fleet's stores."
  sp_naval_support_ships_preference_a_a: "Needs of the few"
@@ -915,7 +922,7 @@
  sp_naval_underway_replenishment_preference_a: "Longer Range"
  sp_naval_underway_replenishment_preference_b: "Lower Convoy Usage"
  sp_naval_underway_replenishment_preference_c: "Find a Balance"
- 
+
 #########################################
  ### NAVAL ADD_EQUIPMENT_BONUS ###
 ########################################
@@ -998,7 +1005,7 @@
  scientist_trait_electronics_specialist_desc: "Specialized in communication, radar and related systems essential for modern warfare."
  scientist_trait_computing_specialist: "Computing Specialist"
  scientist_trait_computing_specialist_desc: "Specialized in computing and encryption systems."
- 
+
  sp_nuclear_project_events.1.t: "Information Leak"
  sp_nuclear_project_events.1.desc: "Although entirely coincidental, our agents in [FROM.GetNameDef] have managed to acquire information about an apparent secret project. A worker involved in development of a secret weapon, an atomic bomb, spoke about his work at a small social gathering where one of our agents were also attending."
  sp_nuclear_project_events.1.a: "This could prove useful"

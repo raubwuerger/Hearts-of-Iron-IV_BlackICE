@@ -22,7 +22,7 @@
  agrarianism:0 "Agrarianism"
  agrarianism_noun:0 "Agrarian Democracy"
  agrarianism_desc:0 "Agrarian Democracy"
- agrarianism_drift:0 "£agrarianism  Daily Agrarian support"
+ agrarianism_drift:0 "£agrarianism  Daily Agrarian Support"
  agrarian:0 "Agrarian"
  fascism:0 "Fascist"
  fascism_noun:0 "Fascism"
@@ -33,7 +33,7 @@
  monarchism:0 "Monarchist"
  monarchism_noun:0 "Absolute Monarchy" #Monarchism
  monarchism_desc:0 "Absolute Monarchy"  #Monarchist Regime
- monarchism_drift:0 "£monarchism  Daily Monarchist Support" 
+ monarchism_drift:0 "£monarchism  Daily Monarchist Support"
  #subideologies
  classical_liberalism:0 "Classical Liberalism"
  classical_liberalism_desc:0 "Classical liberalism is a political ideology which advocates civil liberties and emphasizes economic freedoms found in free market capitalism."
@@ -43,7 +43,7 @@
  nationalism_desc:0 "Nationalism is a political, social, and economic system characterized by the promotion of the interests of a particular nation, especially with the aim of gaining and maintaining sovereignty (self-governance) over the homeland. The political ideology of nationalism holds that a nation should govern themselves, free from outside interference, and is linked to the concept of self-determination."
  nationalistic_desc:0 "Nationalism is a political, social, and economic system characterized by the promotion of the interests of a particular nation, especially with the aim of gaining and maintaining sovereignty (self-governance) over the homeland. The political ideology of nationalism holds that a nation should govern themselves, free from outside interference, and is linked to the concept of self-determination."
  social_liberalism:0 "Social Liberalism"
- social_liberalism_desc:0 "Like classical liberalism, social liberalism endorses a market economy and the expansion of civil and political rights, but differs in that it believes the legitimate role of the government includes addressing economic and social issues." 
+ social_liberalism_desc:0 "Like classical liberalism, social liberalism endorses a market economy and the expansion of civil and political rights, but differs in that it believes the legitimate role of the government includes addressing economic and social issues."
  progressivism:0 "Progressivism"
  progressivism_desc:0 "Progressivism focuses on ensuring social justice with the goal of improving the human condition through government-based economic central planning."
  populism:0 "Nationalism"
@@ -227,7 +227,7 @@
  ITA_fascism_party:0 "PNF"
  ITA_fascism_party_long:0 "Partito Nazionale Fascista"
  ITA_monarchism_party:0 "Casa Savoia" #House of Savoy
- ITA_monarchism_party_long:0 "Casa Savoia" #House of Savoy  
+ ITA_monarchism_party_long:0 "Casa Savoia" #House of Savoy
  RSI_communism_party:0 "PCI"
  RSI_communism_party_long:0 "Partito Comunista Italiano"
  RSI_liberalism_party:0 "PRI"
@@ -257,9 +257,9 @@
  USA_liberalism_party_long:0 "Democratic Party"
  USA_conservatism_party:0 "Republican"
  USA_conservatism_party_long:0 "Republican Party"
- USA_agrarianism_party:0 "FFLP" 
+ USA_agrarianism_party:0 "FFLP"
  USA_agrarianism_party_long:0 "Farmer–Labor Party"
- USA_socialism_party:0 "SPA" 
+ USA_socialism_party:0 "SPA"
  USA_socialism_party_long:0 "Socialist Party of America"
  USA_fascism_party:0 "SLA"
  USA_fascism_party_long:0 "Silver Legion of America"
@@ -364,7 +364,7 @@
  SPR_llano:0 "Republican Faction"
  SPR_llano_long:0 "Republican Faction"
  SPR_party_azana:0 "IR"
- SPR_party_azana_long:0 "Izquierda Republicana" 
+ SPR_party_azana_long:0 "Izquierda Republicana"
  SPR_fetjons:0 "FET-JONS"
  SPR_fetjons_long:0 "Falange Española Tradicionalista y de las Juntas de Ofensiva Nacional-Sindicalista" #JONS
  SPR_mil:0 "Directorio Militar"
@@ -430,7 +430,7 @@
  LAT_neutrality_party:0 "Tautas Padome"
  LAT_fascism_party:0 "Pērkonkrusts"
  LAT_communism_party:0 "LKP"
- LAT_communism_party_long:0 "Latvijas Komunistiskā partija" 
+ LAT_communism_party_long:0 "Latvijas Komunistiskā partija"
  EST_fascism_party:0 "VAPS"
  EST_fascism_party_long:0 "Eesti Vabadussõjalaste Keskliit"
  EST_neutrality_party:0 "Isamaaliit"
@@ -490,7 +490,7 @@
  DEN_agrarianism_party:0 "Free People's Party"
  DEN_agrarianism_party_long:0 "Free People's Party"
  DEN_liberalism_party:0 "Venstre"
- DEN_liberalism_paty_long:0 "Venstre, Danmarks Liberale Parti" 
+ DEN_liberalism_paty_long:0 "Venstre, Danmarks Liberale Parti"
  CAN_liberalism_party:0 "Liberal Party"
  CAN_liberalism_party_long:0 "Liberal Party of Canada"
  CAN_agrarianism_party:0 "UFO"
@@ -526,7 +526,7 @@
  MEX_neutrality_party:0 "PRM"
  MEX_neutrality_party_long:0 "Partido de la Revolución Mexicana"
  MEX_monarchism_party:0 "Cristero"
- MEX_monarchism_party_long:0 "National League for the Defense of Religious Liberty" 
+ MEX_monarchism_party_long:0 "National League for the Defense of Religious Liberty"
  ARG_conservatism_party:0 "National Democratic Party"
  ARG_conservatism_party_long:0 "NDP"
  ARG_liberalism_party:0 "UCR"
@@ -721,9 +721,9 @@
  SWI_liberalism_party_long:0 "Free Democratic Party of Switzerland" #Federal Council
  SWI_conservatism_party:0 "CPP" #CVP
  SWI_conservatism_party_long:0 "Conservative People's Party of Switzerland"
- SWI_agrarianism_party:0 "BGB" 
+ SWI_agrarianism_party:0 "BGB"
  SWI_agrarianism_party_long:0 "Party of Farmers, Traders and Independents"
- SWI_neutrality_party:0 "FDP" 
+ SWI_neutrality_party:0 "FDP"
  SWI_neutrality_party_long:0 "Freisinnig-Demokratische Partei"
  SWI_fascism_party:0 "NF" #NBS
  SWI_fascism_party_long:0 "National Front" #Nationale Bewegung der Schweiz
@@ -733,7 +733,7 @@
  RAJ_communism_party_long:0 "Communist Party of India"
  RAJ_conservatism_party:0 "Muslim League"
  RAJ_conservatism_party_long:0 "All-India Muslim League"
- RAJ_agrarianism_party:0 "NAP" 
+ RAJ_agrarianism_party:0 "NAP"
  RAJ_agrarianism_party_long:0 "National Agriculturist Party"
  RAJ_socialism_party:0 "INC"
  RAJ_socialism_party_long:0 "Indian National Congress"
@@ -876,12 +876,12 @@
  HON_conservatism_party:0 "PNH"
  HON_conservatism_party_long:0 "National Party of Honduras"
  HON_liberalism_party:0 "PLH"
- HON_liberalism_party_long:0 "Liberal Party of Honduras" 
+ HON_liberalism_party_long:0 "Liberal Party of Honduras"
  HON_communism_party:0 "PCH"
  HON_communism_party_long:0 "Partido Comunista de Honduras"
  NEP_monarchism_party:0 "Rana Dynasty"
  NEP_liberalism_party:0 "Praja Parishad"
- NEP_liberalism_party_long:0"Nepal Praja Parishad"
+ NEP_liberalism_party_long:0 "Nepal Praja Parishad"
  PAN_conservatism_party:0 "PLCh"
  PAN_conservatism_party_long:0 "Chiarista Liberal Party"
  PAN_agrarianism_party:0 "PNR"
@@ -903,6 +903,7 @@
  SAU_monarchism_party:0 "House of Saud"
  YEM_monarchism_party:0 "House of Rassid"
  OMA_monarchism_party:0 "Al Said Dynasty"
+ OMA_neutrality_party: "Hinawi Tribes"
  SIK_communism_party:0 "CPSU"
  SIK_communism_party_long:0 "Communist Party of the Soviet Union"
  SIK_conservative_party:0 "Kirghiz"
@@ -918,11 +919,11 @@
  TIB_conservatism_party:0 "Kyicho Küntün"
  TIB_conservatism_party_long:0 "Kyicho Küntün Party"
  TIB_monarchism_party:0 "Regency"
- TIB_monarchism_party_long:0 "Regency Council" 
+ TIB_monarchism_party_long:0 "Regency Council"
  TIB_communism_party:0 "TCP"
- TIB_communism_party_long:0 "Tibetan Communist Party" 
+ TIB_communism_party_long:0 "Tibetan Communist Party"
  TIB_fascism_party:0 "TIP"
- TIB_fascism_party_long:0 "Tibet Improvement Party" 
+ TIB_fascism_party_long:0 "Tibet Improvement Party"
  MON_communism_party:0 "MAN"
  MON_communism_party_long:0 "Mongol Ardiin Nam"
  MON_monarchism_party:0 "Tibetan Buddhism"
@@ -974,6 +975,8 @@
  EGY_fascism_party:0 "Misr El-Fatah"
  EGY_conservatism_party:0 "Liberation Rally"
  EGY_monarchism_party:0 "Royalists"
+ EGY_liberalism_party: "Wafd Party"
+ EGY_liberalism_party_long: "izb al-Wafd"
  PAL_fascism_party:0 "Al-Muqaddas"
  PAL_communism_party:0 "NLL"
  PAL_communism_party_long:0 "National Liberation League"
@@ -1008,22 +1011,22 @@
  ISR_monarchism_party_long:0 "Chabad-Lubavitch"
  ISR_socialism_party:0 "Mapai"
  ISR_socialism_party_long:0 "Mifleget Poalei Eretz Yisrael"
- VIN_fascism_party:0 "Vietnamese Restoration League" #or Reformation Society   
+ VIN_fascism_party:0 "Vietnamese Restoration League" #or Reformation Society
  VIN_conservatism_party:0 "Can Lao Party" #formed in early 50s
  VIN_communism_party:0 "Communist Party of Vietnam" #Viet Minh was more important in early years
  VIN_neutrality_party:0 "Viêt Nam Quoc Dân Đang"
  CAM_fascism_party:0 "Khmerite Party"
- CAM_conservatism_party:0 "Democratic Party" #formed in 1946 
+ CAM_conservatism_party:0 "Democratic Party" #formed in 1946
  CAM_communism_party:0 "Communist Party of Kampuchea" # aka Khmer Communist Party or a different party Krom Pracheachon aka Krom
  CAM_neutrality_party:0 "Sangkum Reastr Niyum" # or just Sangkum 1955, democratic but right leaning and anti communist
  INS_fascism_party:0 "New Order" #inspired by right wingers from 1960s
  INS_conservatism_party:0 "PNI" #Indonesian National Party founded by Sukarno
  INS_communism_party:0 "PKI" #Partai Komunis Indonesia
- INS_neutrality_party:0 "Democrats" #made up, in reality this guy was a member of PNI 
+ INS_neutrality_party:0 "Democrats" #made up, in reality this guy was a member of PNI
  MAL_fascism_party:0 "Panoceanic Unionists"
  MAL_conservatism_party:0 "United Malays National Organisation" #or UMNO or PEKEMBAR
  MAL_communism_party:0 "Malayan Communist Party" #or MCP
- MAL_neutrality_party:0 "Kesatuan Melayu Muda" #or KMM 
+ MAL_neutrality_party:0 "Kesatuan Melayu Muda" #or KMM
  LAO_fascism_party:0 "Tribal Centralization Party"
  LAO_conservatism_party:0 "Democratic Party"
  LAO_communism_party:0 "Pathet Lao"
@@ -1049,7 +1052,7 @@
  AZR_communism_party:0 "Communist Party of Azerbaijan"
  AZR_neutrality_party:0 "Ittihad"
  ARM_fascism_party:0 "Armenian Legion"
- ARM_socialism_party:0 "Armenian Revolutionary Federation" #or ARF 
+ ARM_socialism_party:0 "Armenian Revolutionary Federation" #or ARF
  ARM_communism_party:0 "Communist Party of Armenia"
  ARM_neutrality_party:0 "Central Authority"
  BLR_fascism_party:0 "Belarusian Central Council"
@@ -1072,7 +1075,7 @@
  QUE_socialism_party_long:0 "Union Nationale"
  QUE_neutrality_party:0 "PLQ"
  QUE_neutrality_party_long:0 "Parti Libéral du Québec"
- 
+
  # Newfoundland
  NEW_fascism_party:0 "UNP"
  NEW_fascism_party_long:0 "United Newfoundland Party"
@@ -1097,7 +1100,7 @@
  BUR_agrarianism_party_long:0 "Ngawbinwsaing"
  BUR_liberalism_party:0 "GCBA"
  BUR_liberalism_party_long:0 "Hlaing-Myat-Paw"
- 
+
  # France colonies parties
  FRI_communism_party:0 "CPV"
 
@@ -1177,7 +1180,7 @@
  PRC_neutrality_party:0 "KMT"
  PRC_neutrality_party_long:0 "Kuomintang"
  PRC_agrarianism_party:0 "Tufěi"
- 
+
  #Vichy Stuff
  VIC_communism_party:0 "PCF"
  VIC_communism_party_long:0 "Parti Communiste Français"

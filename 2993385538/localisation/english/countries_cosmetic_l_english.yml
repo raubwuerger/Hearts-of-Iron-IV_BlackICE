@@ -291,7 +291,7 @@
  FRA_GER_fascism_autonomy_reichsprotectorate:0 "Vichy France"
  FRA_GER_fascism_autonomy_reichsprotectorate_DEF:0 "Vichy France"
  FRA_GER_fascism_autonomy_puppet:0 "Vichy France"
- FRA_GER_fascism_autonomy_puppet_DEF:0 "Vichy France"                                                    
+ FRA_GER_fascism_autonomy_puppet_DEF:0 "Vichy France"
  FRA_UK_democratic:0 "Franco-British Union"
  FRA_UK_democratic_DEF:0 "the Franco-British Union"
  FRA_UK_conservatism:0 "Franco-British Union"
@@ -723,7 +723,7 @@
  DDR_EASTBERLIN_communism:0 "East Berlin"
  DDR_EASTBERLIN_communism_DEF:0 "East Berlin"
  DDR_EASTBERLIN_communism_ADJ:0 "East Berliner"
- #South America 
+ #South America
  ECU_SOA_conservatism:0 "South America"
  ECU_SOA_conservatism_DEF:0 "South America"
  ECU_SOA_liberalism:0 "South America"
@@ -739,17 +739,17 @@
  ECU_SOA_communism:0 "South America"
  ECU_SOA_communism_DEF:0 "South America"
  ECU_SOA_communism_ADJ:0 "South America"
- 
+
  CZE_reichskommissariat:0 "Protektorat Böhmen und Mähren"
  CZE_reichskommissariat_DEF:0 "Protektorat Böhmen und Mähren"
- 
+
  SIA_thailand_fascism: "Thailand"
  SIA_thailand_fascism_DEF: "Thailand"
  SIA_thailand_neutrality: "Thailand"
  SIA_thailand_neutrality_DEF: "Thailand"
  SIA_thailand_monarchism: "Thailand"
  SIA_thailand_monarchism_DEF: "Kingdom of Thailand"
- 
+
  PARTISANS_fascism:0 "Partisans"
  PARTISANS_fascism_DEF:0 "Partisans"
  PARTISANS_socialism:0 "Partisans"

@@ -416,3 +416,8 @@ RULE_ALLOW_SCORCHED_EARTH_BLOCKED_DESC:0	"Länder dürfen Verbrannte Erde unter 
 RULE_ALLOW_SCORCHED_EARTH_BLOCKED:0	"Verbrannte Erde ist in den benutzerdefinierten Spielregeln deaktiviert.\n\n"
 RULE_OPTION_DISABLE_all_foreign_ministers:	"Deaktiviert"
 RULE_OPTION_DISABLE_all_foreign_ministers_DESC:	"Kein Außenminister erhält Missionen"
+ALLOW_SS:	"SS für Division Designer freischalten"
+RULE_OPTION_DISABLE_SS:	"Deaktivieren"
+RULE_OPTION_DISABLE_SS_DESC:	"Deaktivieren"
+RULE_OPTION_ALLOW_SS:	"Aktivieren"
+RULE_OPTION_ALLOW_SS_DESC:	"Ermöglicht die Verwendung der SS-Bataillone im Divisionsdesigner."

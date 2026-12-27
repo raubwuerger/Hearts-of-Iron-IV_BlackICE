@@ -6,7 +6,7 @@
  POLITICS_FRANCOGEN_DESC:0 "Francisco Franco is the leader of our country. He is also an accomplished general, feared by the rojos and respected by his fellow Falangists. He can lead our armies in times of need."
  POLITICS_CHAO_KUNG_DESC:0 "Abbot in China, Chao Kung claimed to be the true Dalai Lama and was supported by both Germany and Japan. Few know however that this man is actually Hungarian born Ignaz Trebitsch who was a member of the British Parliament under the name of Trebitsch-Lincoln, worked as a spy for Germany for a while before moving to China, converting to Buddhism and becoming an abbot...all of that before he claimed to be the reincarnation of the Dalai Lama."
 
- 
+
  #Afghanistan
  POLITICS_MOHAMMED_ZAHIR_SHAH_DESC:0 "Mohammed Zahir Shah is the royal prime minister of Aghanistan. Unlike his predecessors, Zahir Shah has changed his sphere of interest from Britain and the Soviet Union to National Socialist Germany."
  #Albania
@@ -121,7 +121,7 @@
  POLITICS_FAROUK_MUHAMMAD_ALI:0 "Referred to as the 'beloved king' by his subjects, King Farouk I is the ruler of Egypt. Despite growing up with Egypt being a subject of the British Crown, Farouk has inherited his father's deep Italophilia. Egypt's future in his hands is uncertain."
  #El Salvador
  POLITICS_MAXIMILIANO_HERNANDEZ_MARTINEZ_DESC:0 ""
- #England/United Kingdom 
+ #England/United Kingdom
  POLITICS_STANLEY_BALDWIN_DESC:0 "Serving as prime minister for the third time, Stanley Baldwin presided over the British government when the General Strike of 1926 hit. While Britain weathered the home storm, Baldwin has advocated for Britain's disarmament. Developments in Germany, however, have changed his mind and rearmament is slowly commencing."
  POLITICS_NEVILLE_CHAMBERLAIN_DESC:0 "Neville Chamberlain is a former Minister of Health and a member of the Conservative Party. Strongly believing in peace, Neville Chamberlain is prepared to pursue it for as long as possible. With him at the helm of the country, appeasement is becoming Britain's favourite word."
  POLITICS_WINSTON_CHURCHILL_DESC:0 "Veteran of several wars and the First Lord of the Admiralty during the Great War, Sir Winston Churchill, nicknamed the 'British Bulldog', is an unshaken British patriot prepared to lead the United Kingdom to victory, however long and hard the road may be."
@@ -133,7 +133,7 @@
  #Ethiopia
  POLITICS_HAILE_SELASSIE_DESC:0 ""
  POLITICS_YEEBIO_WOLDAI_DESC:0 ""
- #Finland 
+ #Finland
  POLITICS_AIMO_CAJANDER_DESC:0 "Cajander joined the National Progressive Party in 1927 and in 1928 he was chosen as Minister of Defence. Cajander was elected to the Parliament in 1929. An idealist, Cajander doesn't believe in the prospect of Finland having to go to war."
  POLITICS_VILHO_ANNALA_DESC:0 ""
  POLITICS_AIMO_AALTONEN_DESC:0 ""
@@ -141,7 +141,7 @@
  POLITICS_PIERRE_LAVAL_DESC:0 "A drifting socialist, Pierre Laval's major contributions in recent years are at the international table. Viewing Germany as the 'hereditary enemy of France', Laval has made several moves to isolate Germany from the other major powers of Europe: signing the Franco-Soviet Treaty of Mutual Assistance, having Italy and the United Kingdom join the Stresa Front and giving Mussolini a free hand in Abyssinia, in exchange for potential help against Germany."
  POLITICS_Paul_Reynaud_DESC:0 "A staunch proponent of economic deregulation, Paul Reynaud is a member of the Democratic Republican Alliance party. Believing in a German containment policy, Reynaud also believes in the ideas of Charles de Gaulle on how to best conduct a modern war and is willing to support him along the way in seeing them implemented."
  POLITICS_EDOUARD_DALADIER_DESC:0 "A member of the Radical-Socialist party, Édouard Daladier is an old time player in French politics, playing a crucial role in in the Radical-Socialist Party's break from the Socialist Party. A pursuer of social welfare, Daladier is also keenly aware that clouds of war are coming soon from Germany."
- POLITICS_LEON_BLUM_DESC:0 "Léon Blum is the leader of the French Socialist Party. One of the founders of the Popular Front, Léon Blum's involvement in politics dates back to the years of the Dreyfus Affair of 1894. Faced with a resurgent Germany and Stalin's domination of radical leftist elements in France, Léon Blum's task looks daunting in its complexity to stabilise France." 
+ POLITICS_LEON_BLUM_DESC:0 "Léon Blum is the leader of the French Socialist Party. One of the founders of the Popular Front, Léon Blum's involvement in politics dates back to the years of the Dreyfus Affair of 1894. Faced with a resurgent Germany and Stalin's domination of radical leftist elements in France, Léon Blum's task looks daunting in its complexity to stabilise France."
  POLITICS_CAMILLE_CHAUTEMPS_DESC:0 ""
  POLITICS_CHARLES_DE_GAULLE_DESC:0 ""
  POLITICS_ALBERT_SARRAUT_DESC:0 ""
@@ -153,7 +153,7 @@
  POLITICS_NGUYEN_DESC:0 ""
  POLITICS_MINH_DESC:0 ""
  #Germany
- POLITICS_ADOLF_HITLER_DESC:0 "'Der Führer und Reichskanzler', Adolf Hitler is the leader of National Socialist Germany. In power from 1933, the Führer is adamant about turning Germany into a major world power once again. The creation of the Wehrmacht in 1935 has made his intentions and ambitions clear at the world stage. The question remaining is how successful will he be." 
+ POLITICS_ADOLF_HITLER_DESC:0 "'Der Führer und Reichskanzler', Adolf Hitler is the leader of National Socialist Germany. In power from 1933, the Führer is adamant about turning Germany into a major world power once again. The creation of the Wehrmacht in 1935 has made his intentions and ambitions clear at the world stage. The question remaining is how successful will he be."
  POLITICS_KONRAD_ADENAUER_DESC:0 ""
  POLITICS_OTTO_WELS_DESC:0 ""
  POLITICS_WILHELM_III_DESC:0 ""
@@ -178,7 +178,7 @@
  #Honduras
  POLITICS_TIBURCIO_CARIAS_ANDINO_DESC:0 ""
  #Hungary
- POLITICS_MIKLOS_HORTHY_DESC:0 "'The admiral without a navy', Miklós Horthy is the regent of the kingdom of Hungary with his reign beginning in 1920 at the Hungarian parliament's request. A staunch anti-communist and disbeliever in fascism, Horthy above all seeks to annul the treaties which stripped Hungary of its territories in order to stabilise Hungary internally, thus putting his Anglophile side at odds with the increasing cooperation with national socialist Germany." 
+ POLITICS_MIKLOS_HORTHY_DESC:0 "'The admiral without a navy', Miklós Horthy is the regent of the kingdom of Hungary with his reign beginning in 1920 at the Hungarian parliament's request. A staunch anti-communist and disbeliever in fascism, Horthy above all seeks to annul the treaties which stripped Hungary of its territories in order to stabilise Hungary internally, thus putting his Anglophile side at odds with the increasing cooperation with national socialist Germany."
  POLITICS_ARPAD_SZAKASITS_DESC:0 ""
  #India
  POLITICS_LORD_LINLITHGOW_DESC:0 ""
@@ -253,7 +253,7 @@
  #Phillippines
  POLITICS_MANUEL_LUIS_QUEZON_DESC:0 ""
  POLITICS_PEDRO_BAGUISA_DESC:0 ""
- #Poland 
+ #Poland
  POLITICS_WLADYSLAW_SIKORSKI_DESC:0 "Prior to the Great War, Władysław Sikorski established many underground organisations dedicated to achieving Polish independence. Playing a significant part in the Polish-Soviet war of the early 1920s, Sikorski achieved his objective and Poland became independent. Since then, Sikorski has served in the government in several posts, including the prime minister post."
  POLITICS_IGNACY_MOSCICKI_DESC:0 "Ignacy Mościcki is a chemist and a subservient to Józef Piłsudski until his death in 1935. After Piłsudski's demise, Ignacy has retained his position as president of Poland, a position he's been appointed to since 1926. A moderate, Mościcki has been opposing many of the nationalist excesses of the more right-wing Rydz-Śmigły, despite a pact between the two."
  POLITICS_WLADYSLAW_GOMULKA_DESC:0 ""
@@ -265,7 +265,7 @@
  POLITICS_FRANSISCO_BARCELOS_ROLAO_PRETO_DESC:0 ""
  POLITICS_JOSE_NORTON_DE_MATOS_DESC:0 ""
  POLITICS_Mario_DESC:0 ""
- #Romania 
+ #Romania
  POLITICS_GHEORGHE_TATARESCU_DESC:0 ""
  POLITICS_CAROL_II_DESC:0 ""
  POLITICS_CONSTANTIN_PARHON_DESC:0 ""
@@ -286,7 +286,7 @@
  POLITICS_GIL_ROBLES_DESC:0 ""
  POLITICS_ALEJANDRO_LERROUX_DESC:0 ""
  POLITICS_KING_OF_SPAIN:0 "King of Spain"
- #Soviet Union 
+ #Soviet Union
  POLITICS_JOSEPH_STALIN_DESC:0 "Iosif Vissarionovich Stalin is the general secretary of the Communist Party of the Soviet Union. Characterised by extreme brutality and paranoia, Joseph Stalin is the iron-fisted 'Father of Nations' and successor to Vladimir Lenin. An opportunist, Stalin intends to increase the international reach of the Soviet Union using any means necessary."
  POLITICS_KONSTANTIN_RODZAEVSKY_DESC:0 ""
  POLITICS_ALEXANDER_FYODOROVICH_KERENSKY_DESC:0 ""
@@ -323,7 +323,7 @@
  POLITICS_WILLIAM_DUDLEY_PELLEY_DESC:0 "William Dudley Pelley"
  #USA
  POLITICS_FRANKLIN_DELANO_ROOSEVELT_DESC:0 "Franklin Delano Roosevelt is the current president of the United States, serving in this capacity for the second time right after finishing his first term. In order to combat the Great Depression, FDR has spearheaded unprecedented federal legislation and issued a profusion of executive orders that instituted his New Deal, expanding the government's role in the United States' economy in order to try to save the country."
- POLITICS_EARL_BROWDER_DESC:0 "" 
+ POLITICS_EARL_BROWDER_DESC:0 ""
 
 
  #GENERIC
@@ -357,4 +357,4 @@
  POLITICS_ZHANG_XUE_LIANG_DESC:0 "Zhang Xue Liang"
  POLITICS_YANG_HUCHENG_DESC:0 "Yang Hucheng"
  emperor_and_autocrat_of_all_the_russians:0 "Emperor and Autocrat of All Russians"
- ## EOF ##
+ ### EOF ###

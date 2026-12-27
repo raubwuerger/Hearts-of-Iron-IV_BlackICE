@@ -1,9 +1,9 @@
 ﻿l_english:
  HSD_COST_TT:0 "[HSD_COST_COLOR] £navy_experience [?cost|0] §!"
- 
+
  Y_C:0 "§Y"
  R_C:0 "§R"
- 
+
  #GER
  BB_scharnhorst: "Scharnhorst Class"
  BB_scharnhorst_38cm: "Scharnhorst Class (38cm)"
@@ -40,7 +40,7 @@
  SS_TypeIXC: "Type IXC Class"
  SS_TypeXVII: "Type XVII Class"
  SS_TypeXXIII: "Type XXIII Class"
- 
+
  #USA
  CV_yorktown: "Yorktown Class"
  CV_wasp: "Wasp Class"
@@ -89,7 +89,7 @@
  CVE_casablanca: "Casablanca Class"
  CVE_commencementbay: "Commencement Bay Class"
  CVL_Independence: "Independence Class"
- 
+
  #ENG
  CV_ark_royal: "Ark Royal Class"
  CV_illustrious: "Illustrious Class"
@@ -105,7 +105,7 @@
  CL_dido: "Dido Class"
  CL_fiji: "Fiji Class"
  CL_swiftsure: "Swiftsure Class"
- 
+
  DD_I_class: "I Class"
  DD_Tribal: "Tribal Class"
  DD_JK_class: "J/K Class"
@@ -134,7 +134,7 @@
  SSc_U_class: "U Class"
  SSc_V_class: "V Class"
  SS_A_class: "A Class"
- 
+
  #JAP
  CV_soryu: "Soryu Class"
  CV_hiryu: "Hiryu Class"
@@ -182,7 +182,7 @@
  SS_kaichu7: "Kaichu VII Class"
  SS_kaidai7: "Kaidai VII Class"
  SS_i201: "I-201 Class"
- 
+
  #ITA
  CV_aquila: "Aquila Class"
  BB_vittorio: "Vittorio Veneto Class"
@@ -204,7 +204,7 @@
  SS_Liuzzi: "Liuzzi Class"
  SS_Marconi: "Marconi Class"
  SS_Fluto: "Fluto Class"
- 
+
  #FRA
  CV_joffre: "Joffre Class"
  BB_richelieu: "Richelieu Class"
@@ -229,10 +229,9 @@
  SM_emeraude_desc:0 "An enlarged and improved version of the Saphir class minelayers."
  SSc_phenix: "Phénix Class"
  SSc_phenix_desc: "Coastal developments of the Aurore class submarines."
- 
+
  #SOV
  BB_sovetskiy_soyuz: "Sovetskiy Soyuz Class"
  CB_kronshtadt: "Kronshtadt Class"
  CA_stalingrad: "Stalingrad Class"
  CL_chapaev: "Chapaev Class"
- 

@@ -402,3 +402,8 @@ SELECT_GROUP_TOOLTIP_WITH_HQ:	"§GKlicken Sie auf §!, um alle Divisionen auszuw
 SELECT_GROUP_HQ_REASSIGN_BLOCKED_TOOLTIP:	"§YArmeehauptquartiere§! §Rkönnen§! nicht einer neuen Armee zugewiesen werden"
 COMMAND_GROUP_CANT_REASSIGN:	"§RKeine der ausgewählten Divisionen kann aus ihrer aktuellen Armee versetzt werden§!"
 ARMY_HQ_BADGE_TOOLTIP:	"Das §YArmeehauptquartier§! von §Y$NAME$§! befindet sich im Kampf."
+LAND_COMBAT_CAS_INFO:	"Insgesamt abgeschossen: $LOST|R$\n£organization_texticon Schaden $ORG|R0$\n£strenght_texticon Schaden: $STR|R0$"
+LAND_COMBAT_CAS_INFO_TOOLTIP:	"Etwa $NUM|Y$ Unterstützungsflugzeuge der $SIDE$ Seite haben kürzlich in diesem Gefecht geholfen. \n\n§YVerursachter Schaden§!\n  Organisation: $ORG|G0$ (verbleibend: $ORG_MAX|Y0$)\n  Stärke: $STR|G0$ (verbleibend: $STR_MAX|Y0$)\n\n§YFeindliche Luftabwehr§! ($AA_EFFECTIVENESS|H%1$ wirksam)\n  Abgeschossene Flugzeuge: $KILL|R$\n  Verhinderter Schaden: $ORG_PREVENT|R0$ Organisation, $STR_PREVENT|R0$ Stärke"
+LAND_COMBAT_CAS_STATE_GROUND_ATTACK_HEADER:	"\n\n§YModifikatoren§!"
+LAND_COMBAT_CAS_STATE_GROUND_ATTACK:	"\n  $NAME$: $VALUE|=+%0$"
+LAND_COMBAT_CAS_INFO_TOOLTIP_DETAIL:	"Max. Flugzeuge: $MAX_PLANES|Y$. Eine größere Kampfbreite bietet Platz für mehr Flugzeuge."

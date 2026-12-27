@@ -56,29 +56,29 @@
  EQ_MOD_CAT_light_hull_twin_turrets_TITLE:0 "Twin-Turrets"
  EQ_MOD_CAT_light_hull_triple_turrets_TITLE:0 "Triple-Turrets"
  EQ_MOD_CAT_ship_crew_quarters_TITLE:0 "Interior"
- 
+
  crew_quarters:0 "Crew Quarters"
- 
+
  cruiser_hull_experimental_single_turret:0 "Exp. Single-Turret"
  cruiser_hull_standard_single_turret:0 "Std. Single-Turret"
  cruiser_hull_improved_single_turret:0 "Impr. Single-Turret"
- 
+
  cruiser_hull_experimental_twin_turret:0 "Exp. Twin-Turret"
  cruiser_hull_standard_twin_turret:0 "Std. Twin-Turret"
  cruiser_hull_improved_twin_turret:0 "Impr. Twin-Turret"
- 
+
  cruiser_hull_experimental_triple_turret:0 "Exp. Triple-Turret"
  cruiser_hull_standard_triple_turret:0 "Std. Triple-Turret"
  cruiser_hull_improved_triple_turret:0 "Impr. Triple-Turret"
- 
+
  light_hull_experimental_single_turret:0 "Exp. Single-Turret"
  light_hull_standard_single_turret:0 "Std. Single-Turret"
  light_hull_improved_single_turret:0 "Impr. Single-Turret"
- 
+
  light_hull_experimental_twin_turret:0 "Exp. Twin-Turret"
  light_hull_standard_twin_turret:0 "Std. Twin-Turret"
  light_hull_improved_twin_turret:0 "Impr. Twin-Turret"
- 
+
  light_hull_unarmoured_mounts:0 "Unarmoured Mounts"
  light_hull_unarmoured_mounts_desc:0 "Simple, unarmored mounts for small-caliber guns kept costs down, but left sailor vulnerable to shell fire and splinters."
  light_hull_twin_unarmoured_mounts:0 "Twin Unarmoured Mounts"
@@ -88,7 +88,7 @@
  twin_splinter_screen:0 "Twin Splinter Screen"
  casemates:0 "Casemates"
  casemates_desc:0 "Casemates were a simple and reliable alternative to turrets, but narrow fields of fire rendered them weight inefficient and precluded anti-aircraft use."
- 
+
  ### EQUIPMENT MODULES ###
  ship_light_battery_1:0 "85 mm RF. Cannon"
  ship_light_battery_1_short:0 "Light Battery I"
@@ -708,7 +708,7 @@
  ITA_ship_armor_bc_2:0 "305mm Belt/100mm Deck"
  ITA_ship_armor_bb_3:0 "295mm Belt/162mm Deck"
  ITA_ship_armor_bc_3:0 "330mm Belt/130mm Deck"
- #ITA_ship_armor_cruiser_2:0 "24mm Belt/20mm Deck" 
+ #ITA_ship_armor_cruiser_2:0 "24mm Belt/20mm Deck"
  ITA_ship_armor_cruiser_1:0 "70mm Belt/50mm Deck"
  ITA_ship_armor_cruiser_2:0 "100mm Belt/50mm Deck"
  ITA_ship_armor_cruiser_3:0 "150mm Belt/70mm Deck"
@@ -1263,11 +1263,11 @@
  TUR_heavy_ship_engine_1:0 "Parsons 52,000 Shp"
  TUR_ship_armor_bc_1:0 "270mm Belt/50mm Deck"
  TUR_ship_armor_cruiser_1:0 "70mm Belt/38mm Deck"
- 
+
  URG_ship_light_battery_1:0 "120 mm/45 Krupp QF"
  URG_ship_light_battery_2:0 "120 mm/50 Cannon"
  URG_ship_torpedo_1:0 "2x 450mm Torpedo Launcher"
- 
+
  YUG_ship_light_battery_1:0 "120 mm/46 Skoda"
  YUG_ship_light_battery_2:0 "120 mm/56 Skoda"
  YUG_ship_secondaries_1:0 "83mm/52 Skoda"

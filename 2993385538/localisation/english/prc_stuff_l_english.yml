@@ -476,8 +476,8 @@
  PRC_yang_hu_cheng:0 "Yang Hucheng" #楊虎城
  PRC_xu_lanzhou:0 "Xu Lanzhou" #許蘭州
  PRC_wang_tehan:0 "Wang Tiehan" #王鐵漢
- PRC_dong_biwu:0 "Dong Biwu" 
- PRC_liu_shaoqi:0 "Liu Shaoqi" 
+ PRC_dong_biwu:0 "Dong Biwu"
+ PRC_liu_shaoqi:0 "Liu Shaoqi"
  ## 10/2/2017 ##
  PRC_revanchism:0 "Revanchism"
  PRC_anti_jap_sentiment:0 "Anti-Japanese Sentiment"
@@ -1091,6 +1091,7 @@
  prc.158.a:0 "Chinese will never be slaves!"
  prc.158.b:0 "Bring down the corrupted bureaucrats in [CHI.GetRulingParty]!"
  prc.158.c:0 "Both the imperialists and the bureaucrats will die at our hands!"
+ prc.158.e: "Let them fight"
  ## 22/3/2018 ##
  prc.159.t:0 "Enemy Guerilla Activities in [PRC_temp_decision_target_state.GetName]"
  prc.159.d:0 "Enemy guerilla activities have been detected in [PRC_temp_decision_target_state.GetName], we should response to the situation at once."
@@ -1433,4 +1434,3 @@
  PRC_support_weapons4:0 "DShK & M1938 120mm"
 
  one_china:0 "One China"
-

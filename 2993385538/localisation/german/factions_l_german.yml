@@ -2327,3 +2327,5 @@ SCALING_MODIFIER_SECTION_TITLE_REVERSED:	"$faction_divider_dashes$\n\n§HBei 0 %
 faction_divider_dashes:	"--------------"
 TRIGGER_HAS_ACTIVE_FACTION_RULE:	"$COUNTRY_OR_FACTION|H$ hat eine aktive Regel $RULE|H$"
 TRIGGER_HAS_NOT_ACTIVE_FACTION_RULE:	" $COUNTRY_OR_FACTION|H$ hat keine aktive Regel $RULE|H$"
+the_northern_lights:	"Die Nordlichter"
+arab_faction:	"Die Arabische Liga"

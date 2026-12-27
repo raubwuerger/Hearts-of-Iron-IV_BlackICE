@@ -73,3 +73,7 @@ STATE_OWNER_MODIFIER_INFO:0	"Der Staat erhält aufgrund seines Besatzungsstatus 
 STATE_FOREIGN_RESOURCE_OWNER:0	"Geht an $COUNTRY|H$"
 PROVINCE_BUILDING_LEVEL:	"$BUILDING|H$ (Ebene: $LEVEL|H$/$MAX_LEVEL|H$)"
 STATE_CONTESTED_OWNER:	"§T$COUNTRY|H$ ist umstrittener Eigentümer von $STATE|H$.§!"
+small_island_limit:	"Winzige Insel"
+medium_island_limit:	"Kleine Insel"
+small_island_tt:	"$air_base$ Max. Stufe: §R2§!\n$radar_station$ Max. Stufe: §R1§!"
+medium_island_tt:	" $air_base$ Max. Stufe: §R5§!\n$radar_station$ Max. Stufe: §R2§!"

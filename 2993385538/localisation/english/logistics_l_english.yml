@@ -123,4 +123,3 @@
  LOGISTICS_NEED_OPERATION_REQUEST_LOW_VALUE:1 "On average, $NEED|^1Y$ units per day are needed for operations"
  LOGISTICS_NEED_OPERATION_REQUEST_HIGH_VALUE:1 "On average, $NEED|^0Y$ units per day are needed for operations"
  LOGISTICS_VIEWING_WHICH_COUNTRY:0 "Currently viewing logistics for $COUNTRY|H$."
- 

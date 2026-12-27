@@ -8,12 +8,12 @@
  SOV_2nd_year_plan_succeeded: "2nd 5-Year Plan completed successfully"
  SOV_2nd_year_plan_failed: "2nd 5-Year Plan failed"
  MR_pact_cheated_sov: "Soviet Union has broken the Molotov-Ribbentrop Pact"
- 
+
  bessarabia_ceded: "Bessarabia has been ceded to [SOV.GetNameDef]"
  second_vienna_accepted_all: "Transylvania has been ceded to [HUN.GetNameDef]"
  second_vienna_accepted_north: "Northern Transylvania has been ceded to [HUN.GetNameDef]"
  craiova_accepted: "Southern Dobruja has been ceded to [BUL.GetNameDef]"
- 
+
  purge_over: "The Great Purge is over"
  initiative_purged: "Punished Army Independence"
  risk_purged: "Punished Army Risk Takers"
@@ -36,9 +36,11 @@
  lagg_purged: "$air_design_purged$"
  ilyushin_purged: "$air_design_purged$"
  tupolev_purged: "$air_design_purged$"
- 
+ SOV_german_treaty_accepted: "German-Soviet Tank Treaty signed"
  czech_equipment: "Czechoslovak Equipment has been seized"
- 
+ FRA_election_crisis: "CRISIS: 1936 Elections active"
+ FRA_budget_crisis_flag: "CRISIS: Inflation active"
+ FRA_spanish_crisis: "CRISIS: Spanish Civil War active"
  overlord_start: "§YOperation Overlord§! has begun"
- 
+
  UNLOCK_FOCUS: "§CUnlocks conditions§! for §Y$FOCUS$§! focus"

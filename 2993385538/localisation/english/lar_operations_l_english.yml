@@ -393,8 +393,8 @@
  compliance_uncover_propaganda: "Dispute Propaganda"
  compliance_uncover_propaganda_desc: "Our operatives will distribute radios to inform the population of the true state of the war, disputing the enemy propaganda and renewing their will to fight."
  compliance_uncover_propaganda_outcome: "Our operatives successfully distributed radios amongst the local populace and will frequently inform them about the true state of the war."
- 
- 
+
+
  agency_upgrade_cost: "Intelligence Agency"
  AGENCY_UPGRADE_TOOLTIP: "§Y[?v.GetTokenLocalizedKey]§!\n[!upgrade_button_click_enabled]\n[!upgrade_button_click]"
  AGENCY_UPGRADE_COST: "Cost: [?cost|Y0]"
@@ -408,24 +408,24 @@
  AGENCY_MUTUALLY_EXCLUSIVE: "§RMutually exclusive with $AGAINST$§!"
  AGENCY_UPGRADE_TAB_TOOLTIP: "[?days_remaining|Y0] days"
  is_assigned_as_faction: "Can be Faction Advisor"
- 
+
  keep_asset_chance_bad: "[?asset_chance|%0R]"
  keep_asset_chance_ok: "[?asset_chance|%0Y]"
  keep_asset_chance_good: "[?asset_chance|%0G]"
- 
+
  civilian_asset_status_tooltip: "Max Civilian Assets: [?max_asset_civilian|=+0]\nChance to use Civilian Asset: [GetCivilianAssetChance]"
  army_asset_status_tooltip: "Max Army Assets: [?max_asset_army|=+0]\nChance to use Army Asset: [GetArmyAssetChance]"
  air_asset_status_tooltip: "Max Air Assets: [?max_asset_air|=+0]\nChance to use Air Asset: [GetAirAssetChance]"
  navy_asset_status_tooltip: "Max Navy Assets: [?max_asset_navy|=+0]\nChance to use Navy Asset: [GetNavyAssetChance]"
  resistance_asset_status_tooltip: "Max Resistance Assets: [?max_asset_resistance|=+0]\nChance to use Resistance Asset: [GetResistanceAssetChance]"
- 
- 
+
+
  upgrade_steal_tech_special_project_tt: "\n§YLevel: 3§!\n§YSpecial Project§! progress stolen will be §Ysubtracted§! from the victim."
  upgrade_training_centers_tt: "\n§YLevel: 3§!\nUnlocks §YLocal Agent Recruitment§! decisions"
  upgrade_operation_target_army_leader_meeting_tt: "\n§YLevel: 1§!\nEnables a §Yspread effect§! towards the targets §YArmy Group§!"
  upgrade_operation_target_attache_tt: "\n§YLevel: 1§!\nUnlocks an operation to target a foreign §YMilitary Attache§!"
  upgrade_steal_tech_switch_critical_tt: "\n§YLevel: 1§!\nUnlock a general Steal tech Operation which grants a research bonus for the next X techs the target researches."
- 
+
  agency_modifier_positive_percentage: "[?modifier_value@var:v^i|%+=]"
  agency_modifier_negative_percentage: "[?modifier_value@var:v^i|%-]"
  agency_modifier_positive_number: "[?modifier_value@var:v^i|0+=]"
@@ -434,9 +434,9 @@
  agency_modifier_positive_boolean: "§GYes§!"
  disable_cryptology_department: "Lock Cryptology Department: §RYes§!"
  disable_cryptology: "Sabotaged Cryptology Department"
- 
+
  operation_max_asset_trigger: "§RWe have the maximum amount of assets already ([?t])§!"
- 
+
  AGENCY_UPGRADE_QUEUE: "Upgrade Queue"
  AGENCY_UPGRADE_QUEUE_DESC: "§GClick§! on an upgrade to §Yadd it to this queue.§!"
  enable_operations: "Unlock Intelligence Operations"
@@ -453,11 +453,11 @@
  RESISTANCE_AREA_TOOLTIP_DELAYED: "§GClick§! to select this Resistance Area as target for operations.\n§GRight-Click§! to move the camera over this area."
  RESISTANCE_AREA_SELECTED: "This Resistance area is §Gselected§!. §YStrengthen Resistance§! & §YSupport Occupied Civilians§! will use it as their §Garea of operation§!.\n"
  RESISTANCE_AREA_CLEAR: "This Resistance area is no longer active. Click to delete."
- 
+
  FAKE_INTEL_UNIT_TOOLTIP: "§YFake Intel Divisions§!\n[!open_fake_unit_click_enabled]\n[!open_fake_unit_click]"
  FAKE_INTEL_UNIT_MAX: "At most [?num_to_create|Y0] fake intel divisions (25% of our total army or minimum of 24 units). Current: [?num_fake_intel_divisions]"
  FAKE_INTEL_UNIT_AMOUNT: "Create [?num_to_create|G0] §YFake Intel Divisions§! that can be used to deceive our enemies. They only exist in theory and will be revealed & disbanded immediately when in combat. After §Y365§! days they will disband automatically unless we pay their equipment cost in time."
- 
+
  ADD_INTEL_TOKEN: "Receive §Y$TOKEN$§! in §Y[From.GetNameWithFlag]§!, which grants: $MODIFIER$: $AMOUNT$%"
  LOCAL_OPERATION_EFFECT_TOOLTIP: "Local Operation Effect: [?local_effect|%+=1]"
  ADD_CIVILIAN_ASSET: "Increases £text_infiltrate_civilian_token §YCivilian Asset§! by §G+1§!"
@@ -470,20 +470,20 @@
  SUBTRACT_AIR_ASSET: "Decreases £text_infiltrate_air_token §YAirforce Asset§! by §R-1§!"
  SUBTRACT_NAVY_ASSET: "Decreases £text_infiltrate_navy_token §YNavy Asset§! by §R-1§!"
  SUBTRACT_RESISTANCE_ASSET: "Decreases £text_contact_resistance_token §YResistance Asset§! by §R-1§!"
- 
+
  REQUIRE_CIVILIAN_ASSET: "Requires £text_infiltrate_civilian_token §YCivilian Asset§! towards §Y[From.GetFlag][From.GetNameDef]§!"
  REQUIRE_ARMY_ASSET: "Requires £text_infiltrate_army_token §YArmy Asset§! towards §Y[From.GetFlag][From.GetNameDef]§!"
  REQUIRE_AIR_ASSET: "Requires £text_infiltrate_air_token §YAirforce Asset§! towards §Y[From.GetFlag][From.GetNameDef]§!"
  REQUIRE_NAVY_ASSET: "Requires £text_infiltrate_navy_token §YNavy Asset§! towards §Y[From.GetFlag][From.GetNameDef]§!"
- 
+
  OPERATION_KEEP_ASSET: "We keep our asset"
- CRITICAL_SUCCESS: "§GCritical Success!§! §YWe gain the following bonuses:§!\n" 
+ CRITICAL_SUCCESS: "§GCritical Success!§! §YWe gain the following bonuses:§!\n"
  OPERATION_OUTCOME_CRITICAL_SUCCESS: "\n§YCritical Success Chance:§! §G[?CRITICAL_SUCCESS]%§!, which grants:\n"
  OPERATION_CHANCE_ARMY_TOKEN: "This Operation has a [GetArmyAssetChance] Chance to burn an £text_infiltrate_army_token §YArmy Asset§!\n"
  OPERATION_CHANCE_AIR_TOKEN: "This Operation has a [GetAirAssetChance] Chance to burn an £text_infiltrate_air_token §YAirforce Asset§!\n"
  OPERATION_CHANCE_NAVY_TOKEN: "This Operation has a [GetNavyAssetChance] Chance to burn an £text_infiltrate_navy_token §YNavy Asset§!\n"
- OPERATION_CHANCE_CIVILIAN_TOKEN: "This Operation has a [GetCivilianAssetChance] Chance to burn an £text_infiltrate_civilian_token §YCIvilian Asset§!\n"
- 
+ OPERATION_CHANCE_CIVILIAN_TOKEN: "This Operation has a [GetCivilianAssetChance] Chance to burn an £text_infiltrate_civilian_token §YCivilian Asset§!\n"
+
  COLLABORATION_POTENTIAL_OUTCOME: "\n    Base: [?base|%+=]\n    [?ROOT.current_party_ideology_group.GetTokenLocalizedKey] Support: [?ideology|+=%]\n    Scaled by existing Collaboration: §Yx[?scale|2]§!"
  COLLABORATION_OUTCOME: "Base: [?base|%+=]\n    [?ROOT.current_party_ideology_group.GetTokenLocalizedKey] Support: [?ideology|+=%]\n    Scaled by existing Collaboration: §Yx[?scale|2]§!"
  STEAL_TECH_CIVILIAN_TOOLTIP: "Receive the following effects for the next [?operation_steal_tech_civilian_uses@FROM|G0] technologies §Y[From.GetNameWithFlag]§! researches:\n - Research Speed Bonus: [?operation_steal_tech_civilian_bonus@FROM|%G0]\n - Ahead of Time Bonus: [?operation_steal_tech_civilian_ahead_of_time@FROM|%G0]"
@@ -498,14 +498,14 @@
  army_steal_tech_critical: "Stolen Military Blueprints"
  air_steal_tech_critical: "Stolen Aviation Industry Blueprints"
  navy_steal_tech_critical: "Stolen Naval Blueprints"
- 
+
  operation_sabotage_fuel: "Sabotage Fuel Silos"
  operation_sabotage_fuel_desc: "§LTarget highly flameable and explosive Fuel Silos vital to the enemies war efforts.§!"
  SABOTAGE_FUEL_OUTCOME_POTENTIAL_TOOLTIP: "§YFuel Silo§!:\n - Receive $DAMAGE|R$ levels of damage.\n - Receive §R$REPAIR$%§! repair speed until fully repaired.\n§YSpread Effect§! will target a random state.\n§YCritical Success Chance:§! §G[?CRITICAL_SUCCESS]%§!, which grants:\n §YInfrastructure:§!\n  - Receive §R2.0§! levels of damage."
  SABOTAGE_FUEL_TOOLTIP: "§YFuel Silo:§!\n - Received [?ROOT.operation_sabotage_fuel_damage@FROM|R] levels of damage.\n - Received [?ROOT.operation_sabotage_fuel_repair@FROM|R%] repair speed until fully repaired."
  SABOTAGE_FUEL_SPREAD_TOOLTIP: "§Y(Spread Effect)§! §YFuel Silo:§!\n - Received [?ROOT.operation_sabotage_fuel_damage_spread@FROM|R] levels of damage.\n - Received [?ROOT.operation_sabotage_fuel_repair_spread@FROM|R%] repair speed until fully repaired."
  SABOTAGE_FUEL_CRITICAL_TOOLTIP: "§YInfrastructure:§!\n - Received §R2.00§! levels of damage."
- 
+
  operation_sabotage_infra: "Sabotage Infrastructure"
  operation_sabotage_infra_desc: "§LDestroying vital Infrastructure used for transportation of men and materials will significantly hamper the enemies ability to produce more weapons of war.§!"
  SABOTAGE_INFRA_OUTCOME_POTENTIAL_TOOLTIP: "§YInfrastructure§!:\n - Receive $DAMAGE|R$ levels of damage.\n - Receive §R$REPAIR$%§! repair speed until fully repaired.\n§YSpread Effect§! will target all neighboring states.\n§YCritical Success Chance:§! §G[?CRITICAL_SUCCESS]%§!, which grants:\n - Remove §R1§! Infrastructure"
@@ -517,42 +517,42 @@
  operation_oil_damaged: "Sabotaged Oil Refineries"
  operation_sabotage_oil: "Sabotage Oil Refineries"
  operation_sabotage_oil_desc: "§LOil Refineries producing fuel products are the lifeblood of the enemies war economy. Without it the enemies' armor, air and naval forces grind to a halt.§!"
- SABOTAGE_OIL_OUTCOME_POTENTIAL_TOOLTIP: "§YOil Refinery§!:\n - Receive $DAMAGE|R$ levels of damage.\n - Receive §R$REPAIR$%§! repair speed until fully repaired.\n - Receive §R-[?damage|%0]§! £resources_strip|1 Oil Extraction until fully repaired.\n§YSpread Effect§! will target the nearest state.\n§YCritical Success Chance:§! §G[?CRITICAL_SUCCESS]%§!, which grants:\n - £resources_strip|1 Oil Extraction: §R-25%§!"
- SABOTAGE_OIL_TOOLTIP: "§YOil Refinery:§!\n - Received [?effect|R] levels of damage.\n - Received [?repair|R%] repair speed until fully repaired.\n - Received £resources_strip|1 Oil Extraction: §R-25%§!"
- SABOTAGE_OIL_SPREAD_TOOLTIP: "§Y(Spread Effect)§! §YNearest Oil Refinery:§!\n - Received [?ROOT.operation_sabotage_oil_damage_spread@FROM|R] levels of damage.\n - Received [?ROOT.operation_sabotage_oil_repair_spread@FROM|R%] repair speed until fully repaired.\n - Received £resources_strip|1 Oil Extraction: §R-25%§!"
- SABOTAGE_OIL_CRITICAL_TOOLTIP: " - Received additional £resources_strip|1 Oil Extraction: §R-25%§!"
+ SABOTAGE_OIL_OUTCOME_POTENTIAL_TOOLTIP: "§YOil Refinery§!:\n - Receive $DAMAGE|R$ levels of damage.\n - Receive §R$REPAIR$%§! repair speed until fully repaired.\n - Receive §R[?output|%0]§! £resources_strip|1 Oil Extraction until fully repaired. Does not stack.\n§YSpread Effect§! will target the nearest state.\n§YCritical Success Chance:§! §G[?CRITICAL_SUCCESS]%§!, which grants:\n - Add Fuel: §R-50000§!"
+ SABOTAGE_OIL_TOOLTIP: "§YOil Refinery:§!\n - Received [?effect|R] levels of damage.\n - Received [?repair|R%] repair speed until fully repaired.\n - Received £resources_strip|1 Oil Extraction: [?output_effect|%+]"
+ SABOTAGE_OIL_SPREAD_TOOLTIP: "§Y(Spread Effect)§! §YNearest Oil Refinery:§!\n - Received [?ROOT.operation_sabotage_oil_damage_spread@FROM|R] levels of damage.\n - Received [?ROOT.operation_sabotage_oil_repair_spread@FROM|R%] repair speed until fully repaired.\n - Received £resources_strip|1 Oil Extraction: [?spread|%+]"
+ SABOTAGE_OIL_CRITICAL_TOOLTIP: " - Add Fuel: §R-50000§!"
  SABOTAGE_OIL_TOOLTIP_EVENT: "§YOil Refinery:§!\n - Received [?effect|R] levels of damage.\n - Received [?repair|R%] repair speed until fully repaired.\n - Received £resources_strip|1 Oil Extraction: [?critical|%R0]"
- 
+
  operation_target_army_leader: "Target Army Leader"
  operation_target_army_leader_desc: "§LHigh skilled officers and generals leading the enemy armies are a high priority for liquidation, disorienting the enemy and allowing us to strike hard.§!"
  TARGET_ARMY_LEADER_TOOLTIP: "§YMain Army Leader in [From.From.GetName]§!:\n - Gains §YWounded§! for [?effect|Y0] days."
- TARGET_ARMY_LEADER_SPREAD_TOOLTIP:"§Y(Spread Effect)§! Target Army Group:\n - Gains §YWounded§! for [?spread_effect|Y0] days."
+ TARGET_ARMY_LEADER_SPREAD_TOOLTIP: "§Y(Spread Effect)§! Target Army Group:\n - Gains §YWounded§! for [?spread_effect|Y0] days."
  TARGET_ARMY_LEADER_CRITICAL_TOOLTIP: "§YMain Army Leader in [From.From.GetName]§!:\n - Gains §YHeavily Wounded§! for [?ROOT.operation_target_army_leader_damage_critical@FROM|Y0] days."
- TARGET_ARMY_LEADER_OUTCOME_POTENTIAL_TOOLTIP: "§YMain Army Leader in Target State§!:\n - Gains §YWounded§! for [?days|Y0] days.\n§YSpread Effect§! will target the army group the target is assigned to."
+ TARGET_ARMY_LEADER_OUTCOME_POTENTIAL_TOOLTIP: "§YMain Army Leader in Target State§!:\n - Gains §YWounded§! for [?days|Y0] days.\n§YSpread Effect§! will target the army group the target is assigned to.\n "
  TARGET_ARMY_LEADER_CRITICAL_OUTCOME_POTENTIAL_TOOLTIP: "§YCritical Success Chance:§! §G[?CRITICAL_SUCCESS]%§!, which grants:\n§YMain Army Leader in Target State§!:\n - Gains §YHeavily Wounded§! for [?critical|Y0] days."
  TARGET_ARMY_LEADER_STATE_TOOLTIP: "Is a border or a frontline state"
- 
+
  operation_target_attache: "Target Attache Abroad"
  operation_target_attache_desc: "§LTarget an enemy military attache sent to a conflict to prevent them from learning valuable lessons about war.§!"
- TARGET_ATTACHE_TOOLTIP: "§Y[?target_country.GetFlag][?target_country.GetName]:§!\nCancel §YSend Attache§! with §Y[?attache_target.GetNameWithFlag]§! for [?days|Y0] days.\n  - During this time another attache can not be sent."
+ TARGET_ATTACHE_TOOLTIP: "§Y[?target_country.GetFlag][?target_country.GetName]:§!\nCancel §YSend Attache§! with §Y[?attache_target.GetNameWithFlag]§! for [?days|Y0] days.\n  - During this time another attache can not be sent.\n "
  TARGET_ATTACHE_CRITICAL_TOOLTIP: " - The attache §Rwont be reinstated§! after the duration is over."
  TARGET_ATTACHE_OUTCOME_POTENTIAL_TOOLTIP: "Cancel §YSend Attache§! with §YTarget Country§! for [?days|Y0] days.\n  - During this time another attache can not be sent."
  TARGET_ATTACHE_CRITICAL_POTENTIAL_TOOLTIP: "§YCritical Success Chance:§! §G[?CRITICAL_SUCCESS]%§!, which grants:\n - The attache §Rwont be reinstated§! after the duration is over."
- 
+
  operation_fortification_plans: "Retrieve Fortification Layout"
  operation_fortification_plans_desc: "§LRetrieve building plans and layouts of fortifications to severely degrade their effectiveness and exploit weakpoints.§!"
  operation_fort_layout: "Fortification Weakpoints revealed"
  operation_fort_layout_critical: "Fortification Weakpoints revealed Critical"
- FORT_PLANS_OUTCOME_POTENTIAL_TOOLTIP: "§YTarget State§!:\n - Receive §YFortification Weakpoints revealed§! for §Y90§! days, which grants:\n - $MODIFIER_LAND_BUNKER_EFFECTIVENESS_FACTOR$: [?effect|+%]\n - $MODIFIER_COASTAL_BUNKER_EFFECTIVENESS_FACTOR$: [?effect|+%]"
+ FORT_PLANS_OUTCOME_POTENTIAL_TOOLTIP: "§YTarget State§!:\n - Receive §YFortification Weakpoints revealed§! for §Y90§! days, which grants:\n - $MODIFIER_LAND_BUNKER_EFFECTIVENESS_FACTOR$: [?effect|+%]\n - $MODIFIER_COASTAL_BUNKER_EFFECTIVENESS_FACTOR$: [?effect|+%]\n "
  FORT_PLANS_CRITICAL_OUTCOME_POTENTIAL_TOOLTIP: "§YCritical Success Chance:§! §G[?CRITICAL_SUCCESS]%§!, which grants:\n - Receive §R-75%§! §YBunker§! repair speed factor"
  FORT_PLANS_TOOLTIP: "§YTarget State§!:\n - Received §YFortification Weakpoints revealed§! for §Y90§! days, which grants:\n - $MODIFIER_LAND_BUNKER_EFFECTIVENESS_FACTOR$: [?effect|+%]\n - $MODIFIER_COASTAL_BUNKER_EFFECTIVENESS_FACTOR$: [?effect|+%]"
  FORT_PLANS_CRITICAL_TOOLTIP: " - Received §R-75%§! §YBunker§! repair speed factor"
- 
+
  COORDINATED_STRIKE_TOOLTIP: "§Y[GetCoordinatedStrikeRegion]§!\n - Our Airforce has flown [?effect|G0] §YStrategic Bombing§! and §YPort Strike§! missions without the enemy able to intercept them."
  COORDINATED_STRIKE_OUTCOME_POTENTIAL_TOOLTIP: "§YTarget Region:§!\n - Our Airforce will fly [?damage|G0] §YStrategic Bombing§! and §YPort Strike§! missions without the enemy able to intercept them.\n§YCritical Success Chance:§! §G[?CRITICAL_SUCCESS|0]%§!, which grants:\n - State Repair Speed: §R-50%§! for §Y30§! days."
- COORDINATED_STRIKE_CRITICAL_TOOLTIP: " - £repairing  Factory Repair Speed: §R-50%§! for §Y30§! days."
+ COORDINATED_STRIKE_CRITICAL_TOOLTIP: " - £repairing  State Repair Speed: §R-50%§! for §Y30§! days."
  operation_coordinated_strike_critical: "Coordinated Strike Critical"
- 
+
  operation_sabotage_radar: "Sabotage Radar Station"
  operation_sabotage_radar_desc: "§LDisrupt highly valuable radar systems used by the enemy to track our airforce.§!"
  SABOTAGE_RADAR_OUTCOME_POTENTIAL_TOOLTIP: "§YRadar Station§!:\n - Receive $DAMAGE|R$ levels of damage.\n - Receive §R$REPAIR$%§! repair speed until fully repaired.\n§YSpread Effect§! will target the nearest state.\n§YCritical Success Chance:§! §G[?CRITICAL_SUCCESS]%§!, which grants:\n §YRadar Station:§!\n - Reduce building level by §G1§!."
@@ -560,7 +560,7 @@
  SABOTAGE_RADAR_SPREAD_TOOLTIP: "§Y(Spread Effect)§! §YNearest Radar Station:§!\n - Received [?ROOT.operation_sabotage_radar_damage_spread@FROM|R] levels of damage.\n - Received [?ROOT.operation_sabotage_radar_repair_spread@FROM|R%] repair speed until fully repaired."
  SABOTAGE_RADAR_CRITICAL_TOOLTIP: "§YRadar Station:§!\n - Reduce building level by §G1§!."
  SABOTAGE_RADAR_TOOLTIP_CRITICAL_EVENT: "\nRemove §Y1 Radar Station§!"
- 
+
  operation_sabotage_port: "Sabotage Naval Base"
  operation_sabotage_port_desc: "§LTarget and destroy naval bases to hinder the enemies movement of supply, ships and troops by sea.§!"
  SABOTAGE_PORT_TOOLTIP: "§YHighest Level Naval Base:§!\n - Received [?effect|R] levels of damage.\n - Received [?repair|R%] repair speed until fully repaired."
@@ -568,17 +568,17 @@
  SABOTAGE_PORT_CRITICAL_TOOLTIP: " - Received §Y10%§! damage to all ships present in the highest naval base."
  SABOTAGE_PORT_OUTCOME_POTENTIAL_TOOLTIP: "§YHighest Level Naval Base§!:\n - Receive $DAMAGE|R$ levels of damage.\n - Receive §R$REPAIR$%§! repair speed until fully repaired.\n§YSpread Effect§! will target the second highest §Ynaval base§! in the state.\n§YCritical Success Chance:§! §G[?CRITICAL_SUCCESS]%§!, which grants:\n  - Receive §Y10%§! damage to all ships present in the highest naval base."
  SABOTAGE_PORT_SPREAD_TOOLTIP_EVENT: "§YSecond-Highest Naval Base:§!\n - Received [?effect|R] levels of damage.\n - Received [?repair|R%] repair speed until fully repaired."
- 
+
  MAKE_RESISTANCE_CONTACT_TOOLTIP: "Received §YResistance Leadership§! over §Y[From.From.GetName]§!"
  MAKE_RESISTANCE_CONTACT_OUTCOME_POTENTIAL_TOOLTIP: "Receive §YResistance Leadership§! over the §YTarget State§!"
  MAKE_RESISTANCE_CONTACT_STATE_TOOLTIP: "Does not have a Resistance Leader already or neighboring a state with one"
- 
+
  operation_resistance: "Strengthen Resistance"
  STRENGTHEN_RESISTANCE_TOOLTIP: "§Y[?ROOT.selected_resistance_area@FROM.GetName]:§!\nThe following effects apply for §Y120§! days:\n - Received [?effect|R%0] Resistance Target\n - Received [?growth|R%0] Resistance Growth"
  STRENGTHEN_RESISTANCE_SPREAD_TOOLTIP: "§Y(Spread Effect) Every Neighbor State:§!\n - Received [?ROOT.operation_strengthen_resistance_target_spread@FROM|R%0] Resistance Target\n - Received [?ROOT.operation_strengthen_resistance_growth_spread@FROM|R%0] Resistance Growth"
  STRENGTHEN_RESISTANCE_OUTCOME_POTENTIAL_TOOLTIP: "§YTarget State:§!\nThe following effects apply for §Y120§! days:\n - Receive [?resistance_target|R0%] Resistance Target\n - Receive [?resistance_growth|R0%] Resistance Growth\n§YSpread Effect§! will target all neighboring states."
  STRENGTHEN_RESISTANCE_OUTCOME_POTENTIAL_TOOLTIP_CRITICAL: " - Receive §R5%§! Resistance instantly"
- 
+
  operation_compliance: "Support Occupied Civilians"
  operation_boost_society: "Support Occupied Civilians"
  operation_boost_society_desc: "§LThe Civilians occupied by the enemy must be reassured in their will to resist and fight by refuting propaganda and supporting them in their passive resistance.§!"
@@ -586,23 +586,23 @@
  STRENGTHEN_SOCIETY_SPREAD_TOOLTIP: "§Y(Spread Effect) Every Neighbor State:§!\n - Received [?ROOT.operation_strengthen_society_target_spread@FROM|R%0] Compliance Growth\n - Received [?ROOT.operation_strengthen_society_growth_spread@FROM|R%0] Daily Compliance Gain"
  STRENGTHEN_SOCIETY_OUTCOME_POTENTIAL_TOOLTIP: "§YTarget State:§!\nThe following effects apply for §Y120§! days:\n - Receive [?compliance_growth|R0%] Compliance Growth\n - Receive [?compliance_gain|R0%] Daily Compliance Gain\n§YSpread Effect§! will target all neighboring states."
  STRENGTHEN_SOCIETY_OUTCOME_POTENTIAL_TOOLTIP_CRITICAL: " - Receive §R-5%§! Compliance instantly"
- 
+
  ASSET_ACTION_TOOLTIP: "§Y[?asset_action.GetTokenLocalizedKey]§!\n[!asset_action_button_click_enabled]\n[!asset_action_button_click]"
  ASSET_ACTION_COOLDOWN_TOOLTIP: "Did not use an Asset Action in the last §Y90§! days"
- 
+
  asset_risk_days_tooltip: "Days: [?asset_days|Y0][GetAssetCPCost]"
  asset_cp_cost: "\nCost: [?cp_cost|Y1]£command_power"
  asset_action_generic_desc: "[This.GetName] has sent their final report."
- 
+
  asset_action.2.t: "Report received"
  asset_action.2.desc: "[This.GetName] has sent their final report. The most industrialized area of [From.From.GetNameWithFlag] is:"
  asset_action.4.desc: "[This.GetName] has sent their final report. [From.From.GetNameWithFlag] is currently researching:"
  asset_action.25.desc: "[This.GetName] has sent their final report. The most aircraft are amassed in:"
  asset_action.27.desc: "[This.GetName] has sent their final report. The most ships are amassed in:"
- 
+
  asset_mio_overview_result: "Size: [?size|Y0] | Traits: [?number_of_unlocked_traits|Y0] | Tasks: [?number_of_currently_assigned_tasks|Y0]\n"
  asset_civilian_request_most_built_area_result: "§Y[GetMostBuildArea]§!, with a total of [?highest_num_buildings|Y0] buildings."
- 
+
  army_request_doctrine_result: "$TYPE$: $DOCTRINE$\n"
  army_request_doctrine_none: "Has not started research on $TYPE$ yet."
  army_request_doctrine_title: "Land Doctrine Overview\n"
@@ -612,27 +612,27 @@
  asset_army_request_highest_armor_result: "The most capable tank unit has an armor value of [?max_armor]"
  asset_army_request_earned_traits: "$TRAIT$: $VAL$"
  asset_air_request_air_location_result: "§Y[GetMostBuildArea]§!, with a total of [?highest_amount|Y0] Aircraft."
- 
- 
+
+
  air_request_doctrine_result: "Air Doctrine: $DOCTRINE$\n"
  air_request_doctrine_none: "Has not started research on Air Doctrines yet."
  air_request_doctrine_ww2: "Total Amount of researched Air Doctrines: [?FROM.FROM.modifier@air_doctrine_level] (Us: [?[?FROM.modifier@air_doctrine_level])\n"
- 
+
  asset_air_request_air_capacity_production: "Total Air Production Capacity: [From.From.GetTrueAirProduction]"
  asset_air_request_air_capacity_consumed: "    - Used: [?From.From.resource_consumed@air_production]"
  asset_air_request_air_capacity_uses: "    - Unused: [?unused]"
  asset_air_request_air_assembly: "\nTotal Air Assembly Plants: [?From.From.num_air_assembly]"
  asset_air_request_air_assembly_modifier: "    - Capacity per Plant: [?From.From.modifier@air_production_capacity]"
- 
+
  navy_request_doctrine_ww2: "Total Amount of researched Naval Doctrines: [?FROM.FROM.modifier@navy_doctrine_level] (Us: [?[?FROM.modifier@navy_doctrine_level])\n"
- 
+
  asset_navy_request_navy_capacity_production: "Total Capital Shipyard Capacity: [From.From.GetTrueCapitalProduction]"
  asset_navy_request_navy_capacity_consumed: "    - Used: [?From.From.resource_consumed@shipyard_capital]"
  asset_navy_request_navy_capacity_uses: "    - Unused: [?unused]"
  asset_navy_request_navy_assembly: "\nTotal Capital Shipyards: [?From.From.num_capital_shipyard]"
  asset_navy_request_navy_assembly_modifier: "    - Capacity per Shipyard: [?From.From.modifier@shipyard_capital_capacity]"
  asset_navy_request_navy_location_result: "§Y[?highest_navy_region_id.GetName]§!, with a total of [?highest_amount|Y0] Ships."
- 
+
  civilian_request_most_built_area: "Industrial Heart"
  civilian_request_most_built_area_desc: "Retrieve information about the most industrialized area of the country."
  civilian_request_current_research: "Current Research"
@@ -645,7 +645,7 @@
  army_request_highest_pierce_desc: "Retrieve information about their most capable anti-tank weapon."
  army_request_earned_mio: "Military Industrial Organisations Breakdown"
  army_request_earned_mio_desc: "Retrieve information about their Military Industrial Organisations size and tasks."
- 
+
  air_request_doctrine: "Air Doctrine Level"
  air_request_doctrine_desc: "Retrieve information about the level of their air doctrines."
  air_request_air_capacity: "Air Production Capacity"
@@ -654,7 +654,7 @@
  air_request_air_location_desc: "Retrieve information about the region with the most aircraft deployed."
  air_request_earned_mio: "Military Industrial Organisations Breakdown"
  air_request_earned_mio_desc: "Retrieve information about their Military Industrial Organisations size and tasks."
- 
+
  navy_request_doctrine: "Navy Doctrine Level"
  navy_request_doctrine_desc: "Retrieve information about the level of their navy doctrines."
  navy_request_csy_production: "Capital Shipyard Capacity"
@@ -663,8 +663,8 @@
  navy_request_navy_location_desc: "Retrieve information about the Naval Base with the most ships present."
  navy_request_earned_mio: "Military Industrial Organisations Breakdown"
  navy_request_earned_mio_desc: "Retrieve information about their Military Industrial Organisations size and tasks."
- 
- 
+
+
  asset_setting_resistance_sabotage_resources: "Prioritize Resource Sabotage"
  asset_setting_resistance_sabotage_industry: "Prioritize Industry Sabotage"
  subasset_resistance_sabotage: "Sabotaging Spree"
@@ -685,7 +685,7 @@
  subasset_navy_research_steal: "$operation_steal_tech_navy$ Result"
  subasset_navy_research_steal_desc: ""
  subasset_navy_research_steal_tooltip: "[?PREV.research_steal_uses_navy@ROOT|Y0] uses remaining\n[?PREV.research_steal_bonus_navy@ROOT|G0%] bonus research speed\n[?PREV.research_steal_ahead_of_time_navy@ROOT|C2] ahead of time bonus"
- 
+
 
  upgrade_army_enemy_intel_reduction: "Classify Army Reports"
  upgrade_army_stackable: "Vast Operative Networks"
@@ -716,6 +716,7 @@
  upgrade_operation_target_army_leader_sick: "Unrestricted Assasinations"
  upgrade_operation_target_army_leader_meeting: "Staff Meeting Bombings"
  upgrade_operation_target_attache: "Liquidate Attaches"
+ enable_army_leader_attache_target: "Enable Target Attache Operation"
 
  upgrade_operation_sabotage: "Industrial Sabotage"
  upgrade_operation_sabotage_damage: "Plastic Explosives"
@@ -802,7 +803,7 @@
  operation_fortification_plans_outcome: "£operatives_build_intel_network_texticon  Retrieve Fortification Layout Success Chance"
  operation_fortification_plans_cost: "£operatives_build_intel_network_texticon  Retrieve Fortification Layout Success Cost"
  operation_fortification_plans_risk: "£operatives_build_intel_network_texticon  Retrieve Fortification Layout Success Risk"
- 
+
  passive_decryption_operation: "£operatives_build_intel_network_texticon  Operation Effect against country: §G+7.0%§!"
  active_decryption_operation: "£operatives_build_intel_network_texticon  Operation Effect against country: §G+25.0%§!"
  local_operation_effect: "£operatives_build_intel_network_texticon  Local Operation Effect"
@@ -830,7 +831,7 @@
  lar_operative_event.9.t: "[From.GetAdjective] Navy Asset almost lost!"
  lar_operative_event.9.desc: "[This.GetName], an operative from [From.GetNameDef] today came close to uncovering one of our intelligence assets in their Naval Forces. Our asset quickly took all necessary precautions to throw them of their tail."
  lar_operative_event.9.a: "Understood"
- 
+
  lar_operative_event.10.t: "[From.GetAdjective] Airforce Asset found!"
  lar_operative_event.10.desc: "Today [This.GetName], tasked with Counter Intelligence against foreign threats, has successfully liquidated a [From.GetAdjective] intelligence asset operating inside our Aerial Forces."
  lar_operative_event.10.a: "Understood"
@@ -840,7 +841,7 @@
  lar_operative_event.12.t: "[From.GetAdjective] Airforce Asset almost lost!"
  lar_operative_event.12.desc: "[This.GetName], an operative from [From.GetNameDef] today came close to uncovering one of our intelligence assets in their Aerial Forces. Our asset quickly took all necessary precautions to throw them of their tail."
  lar_operative_event.12.a: "Understood"
- 
+
  lar_operative_event.13.t: "[From.GetAdjective] Army Asset found!"
  lar_operative_event.13.desc: "Today [This.GetName], tasked with Counter Intelligence against foreign threats, has successfully liquidated a [From.GetAdjective] intelligence asset operating inside our Armed Forces."
  lar_operative_event.13.a: "Understood"
@@ -850,7 +851,7 @@
  lar_operative_event.15.t: "[From.GetAdjective] Army Asset almost lost!"
  lar_operative_event.15.desc: "[This.GetName], an operative from [From.GetNameDef] today came close to uncovering one of our intelligence assets in their Armed Forces. Our asset quickly took all necessary precautions to throw them of their tail."
  lar_operative_event.15.a: "Understood"
- 
+
  lar_operative_event.16.t: "[From.GetAdjective] Civilian Asset found!"
  lar_operative_event.16.desc: "Today [This.GetName], tasked with Counter Intelligence against foreign threats, has successfully liquidated a [From.GetAdjective] intelligence asset operating inside our economy."
  lar_operative_event.16.a: "Understood"
@@ -860,21 +861,22 @@
  lar_operative_event.18.t: "[From.GetAdjective] Civilian Asset almost lost!"
  lar_operative_event.18.desc: "[This.GetName], an operative from [From.GetNameDef] today came close to uncovering one of our intelligence assets in their economy. Our asset quickly took all necessary precautions to throw them of their tail."
  lar_operative_event.18.a: "Understood"
- 
  lar_operative_event.19.t: "Select Attache Target"
- lar_operative_event.19.desc: ""
- lar_operative_event.19.a: "[?From.attache_targets^0.GetName]"
- lar_operative_event.19.b: "[?From.attache_targets^1.GetName]"
- lar_operative_event.19.c: "[?From.attache_targets^2.GetName]"
- lar_operative_event.19.d: "[?From.attache_targets^3.GetName]"
- lar_operative_event.19.e: "[?From.attache_targets^4.GetName]"
- lar_operative_event.19.f: "[?From.attache_targets^5.GetName]"
- 
+ lar_operative_event.19.desc: "Our operatives have identified several military attache missions abroad. We must decide which mission to target."
+ lar_operative_event.19.a: "[?FROM.attache_targets@FROM.FROM^0.GetName]"
+ lar_operative_event.19.b: "[?FROM.attache_targets@FROM.FROM^1.GetName]"
+ lar_operative_event.19.c: "[?FROM.attache_targets@FROM.FROM^2.GetName]"
+ lar_operative_event.19.d: "[?FROM.attache_targets@FROM.FROM^3.GetName]"
+ lar_operative_event.19.e: "[?FROM.attache_targets@FROM.FROM^4.GetName]"
+ lar_operative_event.19.f: "[?FROM.attache_targets@FROM.FROM^5.GetName]"
+ BI_on_action.450.t: "Military Attache Recovered!"
+ BI_on_action.450.desc: "Our military attache, who was previously injured in an attack by enemy operatives, has fully recovered from his wounds. He has resumed his mission in [FROM.GetNameDef]."
+ BI_on_action.450.a: "Back to duty."
  lar_operative_event.20.t: "Operation concluded"
  lar_operative_event.20.desc: "The operation '[?operation_type.GetTokenLocalizedKey]' has been concluded."
- 
+
  operative_linguist_tt: "Chance to acquire foreign Nationality: §G+20%§!"
- 
+
  lar_operative_event.100.t: "Fuel Silo Sabotaged!"
  lar_operative_event.100.desc: "Enemy Operatives managed to evade our agents and sabotaged one of our fuel storage facilities."
  lar_operative_event.101.t: "Oil Refinery Sabotaged!"
@@ -890,4 +892,3 @@
  lar_operative_event.106.t: "Military Attache killed!"
  lar_operative_event.106.desc: "Enemy Operatives operating unlawfully on the territory of [?FROM.attache_target@ROOT.GetNameDef] managed to kill our military attache!"
  lar_operative_event.105.tt: "Attache will have recovered from his injuries in [?FROM.operation_target_attache_damage@ROOT|Y0] days."
- 

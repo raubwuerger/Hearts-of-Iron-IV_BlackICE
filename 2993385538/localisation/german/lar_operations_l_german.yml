@@ -823,3 +823,7 @@ lar_operative_event.106.desc:	"Feindliche Agenten, die unrechtmäßig auf dem Ge
 lar_operative_event.105.tt:	"Der Attaché wird sich in [?FROM.operation_target_attache_damage@ROOT|Y0] Tagen von seinen Verletzungen erholt haben."
 lar_operative_event.20.t:	"Vorgang abgeschlossen"
 lar_operative_event.20.desc:	"Der Vorgang "[?operation_type.GetTokenLocalizedKey]" wurde abgeschlossen."
+enable_army_leader_attache_target:	"Einsatz des Militärattachés aktivieren"
+BI_on_action.450.t:	"Militärattaché geborgen!"
+BI_on_action.450.desc:	"Unser Militärattaché, der zuvor bei einem Angriff feindlicher Agenten verletzt worden war, hat sich vollständig von seinen Verletzungen erholt. Er hat seinen Einsatz in [FROM.GetNameDef] wieder aufgenommen."
+BI_on_action.450.a:	"Zurück im Dienst."

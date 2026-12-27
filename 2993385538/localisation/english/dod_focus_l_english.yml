@@ -202,8 +202,8 @@
  ROM_ground_support_desc:0 "Combined arms is an essential tenet of modern-day warfare. The air force must be trained to support our land forces, when needed."
  ROM_medium_bombers:0 "Medium Bombers"
  ROM_medium_bombers_desc:0 "The era is past when armies could win wars without looking to the skies. We must develop our tactical bombers to provide our soldiers with the air support they need."
- ROM_cas:0 "CAS"
- ROM_cas_desc:0 "We require dedicated airplane models, specifically designed for close air support, if we are to get the most out of our combined forces."
+ ROM_cas_focus:0 "CAS"
+ ROM_cas_focus_desc:0 "We require dedicated airplane models, specifically designed for close air support, if we are to get the most out of our combined forces."
  ROM_acquire_fighters:0 "Acquire Fighters"
  ROM_acquire_fighters_desc:0 "Air superiority is key for our defense, and it is therefore essential that we expand our fighter forces by any means possible."
  ROM_local_development:0 "Local Development"
@@ -668,4 +668,3 @@
  ##### BICE #####
  HUN_lean_germany:0 "Lean Towards Germany"
  HUN_lean_germany_desc:0 "With Germany's rise and clear intention of revising the international order, Hungary now has an opportunity to reclaim her rightful territories, lost to her in the Treaty of Trianon. While we cannot truly trust them and some of their policies are loathsome, perhaps the Germans can be our means of restoring Greater Hungary and forming a bulwark against the Communist threat in the East."
-

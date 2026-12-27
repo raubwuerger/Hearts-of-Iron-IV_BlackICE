@@ -699,39 +699,39 @@ tank_destroyer_board:0 "Tank Destroyer Board"
  has_export_focus:0 "Has §Y$trade_laws$: Free Trade§!"
  has_limited_exports:0 "Has §Y$trade_laws$: Protectionist Economy§!"
  has_closed_economy:0 "Has §Y$trade_laws$: Closed Economy§!"
- 
+
  exploitation_export:0 "Exploitation Economy"
  unrefined_export:0 "Unrefined Export Economy"
  refined_export:0 "Refined Export Economy"
  balanced_export:0 "Balanced Export Economy"
  low_volume_export:0 "Low-Volume Export Economy"
- 
+
  free_trade_export_focus:0 "Free Trade Export Focused"
  free_trade_law:0 "Free Trade"
  free_trade_protectionist:0 "Free Trade Protectionist"
- 
+
  protectionist_economy:0 "Protectionist Economy"
  export_autarky:0 "Export Autarky"
  autarky_economy:0 "Autarky Economy"
- 
+
  closed_economy_law:0 "Closed Economy"
- 
+
  exploitation_export_name:0 "Exploitation Economy"
  unrefined_export_name:0 "Unrefined Export Economy"
  refined_export_name:0 "Refined Export Economy"
  balanced_export_name:0 "Balanced Export Economy"
  low_volume_export_name:0 "Low-Volume Export Economy"
- 
+
  free_trade_export_focus_name:0 "Free Trade Export Focused"
  free_trade_law_name:0 "Free Trade"
  free_trade_protectionist_name:0 "Free Trade Protectionist"
- 
+
  protectionist_economy_name:0 "Protectionist Economy"
  export_autarky_name:0 "Export Autarky"
  autarky_economy_name:0 "Autarky Economy"
- 
+
  closed_economy_law_name:0 "Closed Economy"
- 
+
  ENROUTE:0 "We have sent a diplomatic request. We cannot bother them with another until §Y$DATE$§!."
  pzinz_rom:0 "PZinż"
  POL_fb:0 "FB"
@@ -1400,6 +1400,10 @@ tank_destroyer_board:0 "Tank Destroyer Board"
  CZE_karel_vaclav_petrik:0 "Karel Václav Petrík"
  CZE_frantisek_havel:0 "Frantisek Havel"
  CZE_antonin_hasal:0 "Antonin Hasal"
+ NOR_trotsky_allowed: "Trotsky allowed"
+ NOR_trotsky_allowed_desc: "$NOR_trotsky_desc$"
+ NOR_trotsky_start:0 "Leon Trotsky"
+ NOR_trotsky_desc_start:0 "After being kicked out of the Soviet Union, then Turkey and then France, Leon Trotsky is currently living in Norway. He has agreed not to involve himself in Norwegian Politics.\n vistors and mail continues to arrive from around the world."
  NOR_trotsky:0 "Leon Trotsky"
  NOR_trotsky_desc:0 "After being kicked out of the Soviet Union, then Turkey and then France, Leon Trotsky is currently living in Norway. It is anything but a warm welcome though with constant surveillance and restricted movement"
  NOR_british_bonus:0 "Aligned to the British"
@@ -1428,6 +1432,20 @@ tank_destroyer_board:0 "Tank Destroyer Board"
  NOR_honefoss_karosserifabrikk:0 "Hønefoss Karosserifabrikk"
  NOR_tandbergs_radiofabrikk:0 "Tandbergs Radiofabrikk"
  NOR_norsk_hydro:0 "Norsk Hydro"
+ NOR_fishing_agreement: "Fishing Coordination"
+ NOR_fishing_agreement_desc: ""
+ NOR_cod_crisis: "Cod Industry in Crisis"
+ NOR_decrepit_fortifications_1: "Crumbling Fortifications"
+ NOR_decrepit_fortifications_2: "Poorly Maintained Fortifications"
+ NOR_decrepit_fortifications_3C: "Underfunded Land Forts"
+ NOR_decrepit_fortifications_3L: "Underfunded Coastal Forts"
+ NOR_fortification_repairs: "Fortification Investments"
+ NOR_military_1: "Det brukne geværs politikk"
+ NOR_military_1_desc: "The Policy of the Broken Rifle"
+ NOR_army_1: "The Royal Norwegian Army"
+ NOR_farmer_leadership: "Protection for small farms"
+ NOR_rushing_rearmament: "Rushed Rearmament"
+
  YUG_generic_fascist_demagogue:0 "Petar Grabovski"
  YUG_generic_democratic_reformer:0 "Milovan Dilas"
  YUG_generic_communist_revolutionary:0 "Ivo Lola Ribar"
@@ -1774,7 +1792,7 @@ tank_destroyer_board:0 "Tank Destroyer Board"
  AST_radio:0 "Radio Physics Laboratory"
  AST_macfarlane_burnet:0 "Macfarlane Burnet"
  AST_macfarlane_burnet_desc:0 "Frank Macfarlane Burnet"
- 
+
  IRE_king:0 "British Monarchy"
  IRE_king_desc:0 "The British Monarch still serves as head of State for Ireland, despite our many victories in the War of Independence. Due to the short-sightedness of the electorate in 1922, the government was forced to sign the Anglo-Irish Treaty which forced the oppressive Oath of Allegiance upon our members of government and public service. Not only that, but the King still remains (while distantly) the head of the Irish Free State. Since the election of 1932, Fianna Fáil has constantly vowed to remove such stipulations from the Free State Constitution and finally transition to a full Republic. While steps have already been taken, such as the removal of the Oath of Allegiance in 1932, many despised associations with Britain still remain — the most symbolic being the British Monarch assuming head of our great country."
  IRE_generic_fascist_demagogue:0 "Thomas F. O'Higgins"
@@ -1820,7 +1838,7 @@ tank_destroyer_board:0 "Tank Destroyer Board"
  IRE_payments:0 "Payments"
  IRE_henry_somerville:0 "Henry Somerville"
  IRE_henry_somerville_desc:0 "Vice-Admiral Henry Boyle Townshend Somerville"
- 
+
  GRE_generic_fascist_demagogue:0 "Demosthenes Nicoladis"
  GRE_generic_democratic_reformer:0 "Themistocles Sophoulis"
  GRE_generic_communist_revolutionary:0 "Nikos Zachariadis"
@@ -1910,7 +1928,7 @@ tank_destroyer_board:0 "Tank Destroyer Board"
  HOL_royal_dutch_shell:0 "Royal Dutch Shell"
  HOL_philips:0 "Philips"
  HOL_DAF_trucks:0 "DAF Trucks"
- 
+
  DEN_wilhelm_prior:0 "Wilhelm W. Prior"
  DEN_karl_steincke:0 "Karl Kristian Steincke"
  DEN_ebbe_gortz:0 "Ebbe Gørtz"
@@ -2007,7 +2025,7 @@ tank_destroyer_board:0 "Tank Destroyer Board"
  LAT_krisjanis_berkis:0 "Krisjanis Berkis"
  LAT_janis_berzins:0 "Janis Berzins"
  LAT_arturs_silgailis:0 "Arturs Silgailis"
- 
+
  Cockerill_industry:0 "Société anonyme John Cockerill"
  solvay:0 "Solvay S.A."
  srb_bel:0 "Barco"
@@ -2037,7 +2055,7 @@ tank_destroyer_board:0 "Tank Destroyer Board"
  BEL_fritz_lob:0 "Fritz Löb"
  BEL_georges_deffontaine:0 "Georges Deffontaine"
  BEL_oscar_michiels:0 "Oscar Michiels"
- 
+
  SWI_neutral:0 "Swiss Neutrality"
  SWI_neutral_desc:0 "The Swiss people have no need to involve themselves in the petty squables of other nations, we live as a free and independent people with no kings or queens to rule over us"
  SWI_hermann_obrecht:0 "Hermann Obrecht"
@@ -2432,7 +2450,7 @@ tank_destroyer_board:0 "Tank Destroyer Board"
  RAJ_lolly_water:0 "Beverage Supplies"
  RAJ_ottawa_treaty:0 "Ottawa Trade Agreements"
  RAJ_harmony: "Sectarian violence"
- RAJ_harmony_desc: "Multiple Faiths and traditions call our land home, often the situation is boiling away under the surface ready to explode at the slightest provacation\n§CA Higher §YStability§!§C & §YReligious Harmony§!§C will decrease the number of adverse events."
+ RAJ_harmony_desc: "Multiple Faiths and traditions call our land home, often the situation is boiling away under the surface ready to explode at the slightest provocation.\n§CA Higher §YStability§!§C & §YReligious Harmony§!§C will decrease the number of adverse events.§!"
  india_religous_riots_cap: "Religious Harmony"
  RAJ_harmony_tt: "Religious Harmony: §Y[?india_religous_riots_cap]"
  PRC_generic_fascist_demagogue:0 "Luo Wu Sun"
@@ -2680,6 +2698,7 @@ tank_destroyer_board:0 "Tank Destroyer Board"
  ETH_gabriel_zawde_gilaneh:0 "Gabriel Zawde Gilaneh"
  ETH_ancient_army:0 "Ancient Army"
  ETH_ancient_army_desc:0 "The army of the Negus Selassie was composed mainly of warriors armed with sword, lancets and ancient rifles, not really a modern army."
+ PHI_ambushed: "Ambushed!"
  PHI_generic_fascist_demagogue:0 "José P. Laurel"
  PHI_generic_democratic_reformer:0 "Elpidio Quirino"
  PHI_generic_communist_revolutionary:0 "Crisanto Evangelista"
@@ -2776,6 +2795,8 @@ tank_destroyer_board:0 "Tank Destroyer Board"
  OMA_jassim_bin_hani:0 "Jassim bin Hani"
  OMA_zahir_ibn_timur:0 "Zahir ibn Timur"
  OMA_angus_douglas_hamilton:0 "Angus Douglas-Hamilton"
+ OMA_seeb_treaty: "Seeb Treaty"
+ OMA_seeb_treaty_desc: "The treaty grants autonomy to the imamate in the interior of Oman but recognizes the sovereignty of the Sultanate of Muscat"
  SIK_generic_fascist_demagogue:0 "Liang Wei"
  SIK_generic_democratic_reformer:0 "Zhu Peng"
  SIK_generic_communist_revolutionary:0 "Deng Ma"
@@ -3218,6 +3239,9 @@ tank_destroyer_board:0 "Tank Destroyer Board"
  ENG_the_colonies_state_lost: "        §R[This.GetName]§!, occupied by [This.Controller.GetFlag]§Y[This.Controller.GetName]§!"
  ENG_the_colonies_state: "        [This.GetName]"
  ENG_the_colonies_change: "\n§YThe following happens when the spirit degrades:§!\n$MODIFIER_STABILITY_FACTOR$: §R-2.5%§!\n$MODIFIER_CONSUMER_GOODS_FACTOR$: §R+3.0%§!"
+ ENG_convoy_stability_tt: "£stability_texticon  Convoy Loss affects Stability: §RYes§!"
+ ENG_convoy_stability_tt2: "     £stability_texticon  Convoy Loss affects Stability: §RYes§!"
+ ENG_convoy_stability: "Convoys Raided"
  ENG_Power: "Fund Power Jets"
  ENG_Power_desc: ""
  ENG_commonwealth_officers:0 "British Officers"
@@ -3319,7 +3343,7 @@ tank_destroyer_board:0 "Tank Destroyer Board"
  american_protection_drift_fascism_desc:0 "If an American country declares war on this country @USA §YUnited States§! can intervene."
  american_protection_defence_fascism:0 "Under US Protection"
  american_protection_defence_fascism_desc:0 "If an American country declares war on this country @USA §YUnited States§! can intervene."
- 
+
  #ITALY LEADERS
  ITA_benito_mussolini:0 "Benito Mussolini" #capo governo, ministro interni, 26-43, MoD 33-43, ministro colonie 37-39
  benito_mussolini_desc:0 "Benito Mussolini"
@@ -3338,8 +3362,8 @@ tank_destroyer_board:0 "Tank Destroyer Board"
  ITA_ferruccio_lantini:0 "Ferruccio Lantini" #ministro corporazioni mid36-39, INFPS 39-43
  #"Renato Ricci" #ministro corporazioni 39-43
  ITA_crollalanza:0 "Araldo di Crollalanza" #<1935 Lavori pubblici, 1939-1943 presiedente l'Opera nazionale combattenti
- ITA_giuseppe_cobolli_gigli:0 "Giuseppe Cobolli Gigli" #1936-1939 Ministro dei lavori pubblici 
- #Giuseppe Gorla #40-43 Ministro dei lavori pubblici 
+ ITA_giuseppe_cobolli_gigli:0 "Giuseppe Cobolli Gigli" #1936-1939 Ministro dei lavori pubblici
+ #Giuseppe Gorla #40-43 Ministro dei lavori pubblici
  ardito_desio:0 "Ardito Desio"
  a_desio:0 "Explorer of the Desert"
  #ITA_giacomo_acerbo:0 "Giacomo Acerbo" #1929-1935 Ministro dell’agricoltura e foreste, top agrarian but ww2 colonel
@@ -3356,11 +3380,11 @@ tank_destroyer_board:0 "Tank Destroyer Board"
  #Carlo Alberto Biggini Ministro dell'educazione nazionale 1943
  #Leonardo Severi Biggini Ministro dell'educazione nazionale 1943
  ITA_gabriele_annunzio:0 "Gabriele D'Annunzio"
- ITA_giovanni_gentile:0 "Giovanni Gentile" #most important fascist ideologist and philosophist 
+ ITA_giovanni_gentile:0 "Giovanni Gentile" #most important fascist ideologist and philosophist
  ITA_filippo_tommaso_marinetti:0 "Filippo Tommaso Marinetti" #important poet and artist, founder of fascist movement and of Futurist current, hero from ww1 and fascmism
- #ITA_ezra_pound:0 "Ezra Pound" #american fascist propaganda 
+ #ITA_ezra_pound:0 "Ezra Pound" #american fascist propaganda
  ITA_giovanni_marinelli:0 "Giovanni Marinelli" #sottosegretario comunicazioni 39-43
- ITA_roberto_farinacci:0 "Roberto Farinacci" fascist politician of the council as previous secretary"
+ ITA_roberto_farinacci:0 "Roberto Farinacci\" fascist politician of the council as previous secretary"
  #ITA_serafino_mazzolini:0 "Serafino Mazzolini" #ministro esteri RSI to remove
  ITA_giovanni_host_venturi:0 "Giovanni Host-Venturi"  #Ministro delle comunicazioni 1939-1943
  ITA_dino_alfieri:0 "Dino Alfieri" # Ministro della cultura popolare 1937-1939
@@ -3379,12 +3403,12 @@ tank_destroyer_board:0 "Tank Destroyer Board"
  #Emilio Faldella
  #Santo Emanuele
  #Paolo Angioy
- #Donato Tripiccione 
+ #Donato Tripiccione
  #Arturo Bocchini capo polizia 1926-1940
- #Carmine Senise capo polizia 1941-1943 
+ #Carmine Senise capo polizia 1941-1943
  #ITALY AOI GENERALS
  ITA_di_savoiaaosta_amedeo:0 "Principe Amedeo di Savoia-Aosta"
- #ITA GENERALS 
+ #ITA GENERALS
  #Luigi Russo 1935-1939 chief and commander MSVN
 
  ITA_mario_caracciolo:0 "Mario Tiberio Caracciolo di Feroleto"
@@ -3424,7 +3448,7 @@ tank_destroyer_board:0 "Tank Destroyer Board"
  #roberto_tremelloni:0 "Roberto Tremelloni"
  #ezio_vanoni:0 "Ezio Vanoni"
  #giuseppe_pella:0 "Giuseppe Pella"
- #Alessandro Casati 
+ #Alessandro Casati
  #ITALY FOCUS AND IDEAS
  vittoria_mutilata:0 "Vittoria Mutilata"
  vittoria_mutilata_desc:0 "§LOur allies betrayed Italy and stabbed us in the back when they broke the Pact of London. We sacrificed so much blood for their victory and they in turn denied us what was ours by right. Now Italy will take her destiny into her own hands and ensure that justice is done.§!"
@@ -3555,9 +3579,9 @@ tank_destroyer_board:0 "Tank Destroyer Board"
  ENG_leslie_hore_belisha:0 "Leslie Hore-Belisha"
  ENG_ernest_bevin:0 "Ernest Bevin"
  ENG_the_war_to_end_all_wars:0 "The War to End All Wars"
- ENG_the_war_to_end_all_wars_desc:0 "With the Great War in recent memory, both the nation's people and leaders are reluctant to send another generation to die in the trenches.\n\n§YIf war does break out, new National Focuses will unlock that will diminish or remove this spirit."
+ ENG_the_war_to_end_all_wars_desc:0 "With the Great War in recent memory, both the nation's people and leaders are reluctant to send another generation to die in the trenches.\n\n§YIf war does break out, new National Focuses will unlock that will diminish or remove this spirit.§!"
  ENG_the_war_to_end_all_wars_2:0 "The War to End All Wars"
- ENG_the_war_to_end_all_wars_2_desc:0 "With the Great War in recent memory, both the nation's people and leaders are reluctant to send another generation to die in the trenches.\n\n§YIf war does break out, new National Focuses will unlock that will diminish or remove this spirit."
+ ENG_the_war_to_end_all_wars_2_desc:0 "With the Great War in recent memory, both the nation's people and leaders are reluctant to send another generation to die in the trenches.\n\n§YIf war does break out, new National Focuses will unlock that will diminish or remove this spirit.§!"
  communist_pressure:0 "Communist pressure"
  rhineland_challenge_met:0 "Rhineland Challenge Met"
  rhineland_challenge_met_desc:0 "After predictions that the Rhineland could be remilitarized without Allied intervention, Germany ended up pressured to back down after this turned out to be a mistake."
@@ -4239,19 +4263,19 @@ tank_destroyer_board:0 "Tank Destroyer Board"
  ITA_supreme_commander:0 "Comando Supremo"
 
  #Monarchism
-  generic_monarchism_advisor:0 "Devoted Royalist"
-  idea_monarchist_1:0 "Royal Tradition"
-  idea_monarchist_1_desc:0 "Our country traditions are what unites us"
-  idea_monarchist_2:0 "Armed Forces Prestige"
-  idea_monarchist_2_desc:0 "Joining the Armed Forces is a great way for thoses of poor birth to gain status,power and wealth"
-  idea_monarchist_3:0 "The Aristocracy"
-  idea_monarchist_3_desc:0 "A smart Government knows how to deal with palace politics and turn them in their favor"
-  idea_monarchist_4:0 "For the King"
-  idea_monarchist_4_desc:0 "Our men fight and die for the holy line"
+ generic_monarchism_advisor:0 "Devoted Royalist"
+ idea_monarchist_1:0 "Royal Tradition"
+ idea_monarchist_1_desc:0 "Our country traditions are what unites us"
+ idea_monarchist_2:0 "Armed Forces Prestige"
+ idea_monarchist_2_desc:0 "Joining the Armed Forces is a great way for thoses of poor birth to gain status,power and wealth"
+ idea_monarchist_3:0 "The Aristocracy"
+ idea_monarchist_3_desc:0 "A smart Government knows how to deal with palace politics and turn them in their favor"
+ idea_monarchist_4:0 "For the King"
+ idea_monarchist_4_desc:0 "Our men fight and die for the holy line"
 
-  idea_royal_restoration:0 "Royal Restoration"
-  idea_royal_restoration_desc:0 "We have recently restored our rightful ruler, ever may they reign!"
-  idea_royal_check:0 "Royal Check"
+ idea_royal_restoration:0 "Royal Restoration"
+ idea_royal_restoration_desc:0 "We have recently restored our rightful ruler, ever may they reign!"
+ idea_royal_check:0 "Royal Check"
 # French Colonies
  FRI_voong_huu_trieu:0 "Voong Huu Trieu"
 
@@ -4360,9 +4384,9 @@ tank_destroyer_board:0 "Tank Destroyer Board"
  BEL_karel_bossart:0 "Karel Jan Bossart"
  BEL_joris_van_severen:0 "Joris Van Severen"
  BEL_julien_lahaut:0 "Julien Lahaut"
- BEL_yvan_gerard:0"Ivan Gérard"
- BEL_jean_de_lannoy:0"Jean de Lannoy"
- BEL_henri_denis:0"Henri Denis"
+ BEL_yvan_gerard:0 "Ivan Gérard"
+ BEL_jean_de_lannoy:0 "Jean de Lannoy"
+ BEL_henri_denis:0 "Henri Denis"
  BEL_edouard_van_den_bergen:0 "Edouard Van den Bergen"
  BEL_paul_hiernaux:0 "Paul Hiernaux"
  BEL_paul_van_waesberghe:0 "Paul Van Waesberghe"
@@ -4401,7 +4425,7 @@ tank_destroyer_board:0 "Tank Destroyer Board"
 
  WLL_auguste_buisseret:0 "Auguste Buisseret"
  WLL_georges_thone:0 "Georges Thone"
- WLL_arille_carlier:0"Arille Carlier"
+ WLL_arille_carlier:0 "Arille Carlier"
  WLL_Prosper_Theugels:0 "Prosper Theugels"
  WLL_fernand_rouleau:0 "Fernand Rouleau"
  WLL_Jules_Mahieu:0 "Jules Mahieu"
@@ -4948,16 +4972,16 @@ tank_destroyer_board:0 "Tank Destroyer Board"
  vichy_case_anton_desc:0 "Naval Situation after British Bombardment"
  vichy_4th_republic:0 "4th Republic"
  VIC_rule_economy2:0 "Forced Reforms"
- deeply_neutral:0"Neutrality Act"
- deloncle:0"Deloncle Ideas"
- vichy_spies:0"Intelligence Services"
- vichy_spies_lar:0"Intelligence Services"
+ deeply_neutral:0 "Neutrality Act"
+ deloncle:0 "Deloncle Ideas"
+ vichy_spies:0 "Intelligence Services"
+ vichy_spies_lar:0 "Intelligence Services"
  vichy_defence:0 "Defence Act"
- betrayed_country:0"Betrayed the Country"
- vichy_military_germany:0"Military Restrictions"
+ betrayed_country:0 "Betrayed the Country"
+ vichy_military_germany:0 "Military Restrictions"
  german_payments_vichy:0 "War Payments from Vichy"
  vichy_colonial_income:0 "Colonial Income"
- vichy_ss:0"SS of Vichy"
+ vichy_ss:0 "SS of Vichy"
  ### Placeholders
  placeholder_feature_unused:0 "Not in use"
  placeholder_feature_unused_2:0 "Not in use"
@@ -5079,8 +5103,8 @@ tank_destroyer_board:0 "Tank Destroyer Board"
  CHI_construct_desc:0 "Recent Foreign investsments have benefited our construction industry"
  CHI_cmd:0 "Foreign Officer Training"
  CHI_cmd_desc:0 "Recent Foreign investsments have benefited our Officers Command Structure"
- CHI_industry:0 "Foreign Industrial Investment"
- CHI_industry_desc:0 "Recent Foreign investsments have improved Factory Production"
+ CHI_industry_spirit:0 "Foreign Industrial Investment"
+ CHI_industry_spirit_desc:0 "Recent Foreign investsments have improved Factory Production"
  CHI_roads:0 "Foreign Road Building"
  CHI_roads_desc:0 "Recent Foreign investsments have begun building a number of small roads and bridges"
  CHI_ideas:0 "Joint Research Project"
@@ -5109,11 +5133,11 @@ tank_destroyer_board:0 "Tank Destroyer Board"
  counterfeit_money_desc:0 "Large amounts of forged bank notes have made their way into circulation, removing them will take some time"
 
  advisor_limit_reached_warning:0 "§RWe already have 2 Advisors of this type, assigning this advisor without replacing an existing one will have no effect.§!\n"
- 
+
  advisor_limit_army_chief:0 "§RTo assign an Advisor of this type we first need an §YArmy Chief.§!§!"
  advisor_limit_air_chief:0 "§RTo assign an Advisor of this type we first need an §YAir Chief.§!§!"
  advisor_limit_navy_chief:0 "§RTo assign an Advisor of this type we first need a §YNavy Chief.§!§!"
- 
+
  MTG_naval_treaty_adherent:0 "London Naval Treaty Signatory"
  kesago_nakajima:0 "Kesago Nakajima"
  EGY_huda:0 "Huda Sha'arawi"
@@ -5136,10 +5160,10 @@ tank_destroyer_board:0 "Tank Destroyer Board"
 
  scrap_metals_collected:0 "Collecting Scrap Metals"
  scrap_metals_collected_TT:0 "$MODIFIER_PRODUCTION_SPEED_BUILDINGS_FACTOR$: §R-5%§!"
- steel_col_TT:0" $RIGHT|+=0$ £resources_strip|5 collected"
+ steel_col_TT:0 " $RIGHT|+=0$ £resources_strip|5 collected"
  aluminium_col_TT:0 " $RIGHT|+=0$ £resources_strip|2 collected"
- tungsten_col_TT:0" $RIGHT|+=0$ £resources_strip|4 collected"
- chromium_col_TT:0" $RIGHT|+=0$ £resources_strip|6 collected"
+ tungsten_col_TT:0 " $RIGHT|+=0$ £resources_strip|4 collected"
+ chromium_col_TT:0 " $RIGHT|+=0$ £resources_strip|6 collected"
 
  modifier_tactic_elastic_defense_preferred_weight_factor:1 "§YElastic Defense§! Tactic Chance"
  modifier_tactic_overwhelming_fire_preferred_weight_factor:1 "§YOverwhelming Fire§! Tactic Chance"
@@ -5163,9 +5187,9 @@ tank_destroyer_board:0 "Tank Destroyer Board"
  tactic_planned_attack_preferred_weight_factor:1 "§YWell Planned Attack§! Tactic Chance"
  tactic_relentless_assault_preferred_weight_factor:1 "§YRelentless Assault§! Tactic Chance"
 
-  SPIRIT_ADD_IDEA:0 "§GClick to add $GROUP|H$§!"
-  ALREADY_HAS_ADVISOR_WITH_TRAIT:0 "There is already an appointed advisor with this trait."
-  CHANGE_ADVISOR:1 "\nYou can replace this advisor by clicking here and selecting a replacement."
+ SPIRIT_ADD_IDEA:0 "§GClick to add $GROUP|H$§!"
+ ALREADY_HAS_ADVISOR_WITH_TRAIT:0 "There is already an appointed advisor with this trait."
+ CHANGE_ADVISOR:1 "\nYou can replace this advisor by clicking here and selecting a replacement."
 
  unit_design_cost_spirit_start_tt:0 "\nTemplate Design Cost: [?design_cost|-2%] for the following units: §Y"
  spirit_effect_end_tt:0 "§!"
@@ -5258,17 +5282,17 @@ tank_destroyer_board:0 "Tank Destroyer Board"
  signals_training_spirit_tt:0 "Admirals: §G20% chance§! to gain §Y+1 Maneuvering and Coordination§! on level up."
  fleet_in_being_academy_spirit:0 "Grand Fleet"
  fleet_in_being_academy_spirit_desc:1 "Large scale tactics training."
- fleet_in_being_academy_spirit_tt:0 "New Admirals: §G50% chance§! to begin with §Y"Gunnery Expert"§! trait."
- merchant_mariners_spirit_tt:1 "New Admirals: §G50% chance§! to begin with §Y"Naval Lineage"§! trait"."
+ fleet_in_being_academy_spirit_tt:0 "New Admirals: §G50% chance§! to begin with §Y\"Gunnery Expert\"§! trait."
+ merchant_mariners_spirit_tt:1 "New Admirals: §G50% chance§! to begin with §Y\"Naval Lineage\"§! trait."
  trade_interdiction_academy_spirit:0 "Convoy Warfare"
  trade_interdiction_academy_spirit_desc:1 "Merchant convoys require special tactics and training."
- trade_interdiction_academy_spirit_tt:0 "New Admirals: §G50% chance§! to begin with §Y"Seawolf"§! or §Y"Blockade Runner"§! traits."
+ trade_interdiction_academy_spirit_tt:0 "New Admirals: §G50% chance§! to begin with §Y\"Seawolf\"§! or §Y\"Blockade Runner\"§! traits."
  base_strike_academy_spirit:0 "Integrated Air Arm"
  base_strike_academy_spirit_desc:1 "Close co-operation between air and sea units is vital!"
- base_strike_academy_spirit_tt:0 "New Admirals: §G50% chance§! to begin with §Y"Aviation Enthusiast"§! trait."
+ base_strike_academy_spirit_tt:0 "New Admirals: §G50% chance§! to begin with §Y\"Aviation Enthusiast\"§! trait."
  damage_control_training_spirit:0 "Damage Control"
  damage_control_training_spirit_desc:0 "Well drilled crews means less casualties on our side."
- damage_control_training_spirit_tt:0 "New Admirals: §G50% chance§! to begin with §Y"Chief Engineer"§! trait."
+ damage_control_training_spirit_tt:0 "New Admirals: §G50% chance§! to begin with §Y\"Chief Engineer\"§! trait."
  best_of_the_best_naval_academy_spirit:0 "Best of the Best"
  best_of_the_best_naval_academy_spirit_desc:1 "Tough competition and strict selection breeds the captains we want."
  best_of_the_best_naval_academy_spirit_tt:0 "New Admirals: begin without any personality traits."
@@ -5279,7 +5303,7 @@ tank_destroyer_board:0 "Tank Destroyer Board"
  underfunded_naval_academy_spirit_desc:0 "At least we have one..."
  traditionalism_naval_academy_spirit:0 "Traditionalism"
  traditionalism_naval_academy_spirit_desc:0 "This is the way we have always done it. Why change now?"
- traditionalism_naval_academy_spirit_tt:0 "Increased chance of new admirals having the §Y"Old Guard"§! trait.\n§G50% chance§! that new admirals gain an extra skill point in two categories."
+ traditionalism_naval_academy_spirit_tt:0 "Increased chance of new admirals having the §Y\"Old Guard\"§! trait.\n§G50% chance§! that new admirals gain an extra skill point in two categories."
  political_appointments_naval_academy_spirit:0 "Political Appointments"
  political_appointments_naval_academy_spirit_desc:0 "It's important that only teachers with the right attitude teach at our academy."
  nepotism_naval_academy_spirit:0 "Nepotism"
@@ -5463,7 +5487,7 @@ tank_destroyer_board:0 "Tank Destroyer Board"
  traditionalism_academy_spirit_tt:0 "§R-20% chance§! that a new officer is recruited with the §YArmor Officer§! trait. §R20% chance§! that a new officer is recruited with lower §YAttack§! or §YDefense§! skill."
  research_academy_tt: "New Officers: §G50% chance§! to begin with §YArmor Officer§! trait."
  new_army_leader_trait: "New Army Leaders:\n§G50%§! chance to begin with\n"
- 
+
  academy_spirit:0 "Spirit of the Academy"
  army_spirit:0 "Spirit of the Army"
  division_command_spirit:0 "Spirit of Division Command"
@@ -5486,11 +5510,17 @@ tank_destroyer_board:0 "Tank Destroyer Board"
  food_imports:0 "Imported Food"
  ENG_maud_research50:0 "Fission Understanding"
  CW_sent_away:0 "Scientists Sent to England"
- 
+
  damage_to_naval_base_low:0 "$naval_base$ raided"
  damage_to_naval_base_medium:0 "$damage_to_naval_base_low$"
  damage_to_naval_base_high:0 "$damage_to_naval_base_low$"
  YUG_banovina_of_croatia: "Banovina of Croatia"
  SER_resistance: "Yugoslavian Partisans"
  SER_resistance_tt: "Every State with §Y$SER_resistance$§! modifier:"
+
+ race_for_the_bomb: "Race for the Bomb"
+ race_for_the_bomb_desc: "We have taken it upon ourselves to be the first nation to successfully deploy an atomic weapon."
+ race_for_the_bomb_outclassed: "The Bomb Eludes"
+ race_for_the_bomb_outclassed_desc: "Another nation has beaten us to the bomb. We must redouble our efforts at any cost, to achieve strategic security and lessen the national embarrassment."
+
  ### EOF ###

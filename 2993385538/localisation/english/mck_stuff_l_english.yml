@@ -173,16 +173,16 @@
  man.60.d:0 "Knowing this is for the greater good of the [From.GetNameADJ] and the [Root.GetNameADJ] people, [From.GetLeader] has agreed to [From.GetName] becoming part of [Root.GetNameDEF]."
  man.60.a:0 "A glorious day."
  ## news ##
- 
+
 
  ### focus ###
  MAN_command:0 "Establish Imperial Guard"
  MAN_command_desc:0 ""
- 
+
  ### trait ###
  overlord_guy:0 "Subservient"
 
- 
+
  ### country ###
  puyi:0 "Puyi"
  kantogun_administration:0 "Kwantung Army Administration"
@@ -209,7 +209,7 @@
  tadashi_katakura:0 "Tadashi Katakura"
  manshu_hikoki:0 "Manshuria Airplane"
  south_manchuria_railway:0 "South Manchuria Railway"
- 
+
  MEN_equipment_effort:0 "Equipment Effort"
  MEN_equipment_effort_desc:0 "The limits for what equipment can be carried by infantry are constantly being pushed. We will focus on giving our troops the best tools available."
  MEN_motorization_effort:0 "Motorization Effort"
@@ -243,66 +243,66 @@
  MEN_request_zaibatsu_investment_on_military_industry_desc:0 "The Japanese can invest in our economy to help restart the arms industry."
  MEN_request_zaibatsu_investment_on_industry:0 "Zaibatsu Industrial Investment"
  MEN_request_zaibatsu_investment_on_industry_desc:0 "The Japanese can invest in our economy to help restart the civilian industry."
- 
+
  MEN_sow_anti_japanese_sentiment:0 "Sow Anti-Japanese Sentiment"
  MEN_sow_anti_japanese_sentiment_desc:0 "If our anyone amongst our ranks have been fooled to see the Japanese as the saviour, the plan of restoring our once free nation will undoutedly face some obstacles. Spreading information that damage the Japanese's image shall help remedy the situation."
  MEN_assassination_of_japanese_officials:0 "Assassinate Japanese Officials"
  MEN_assassination_of_japanese_officials_desc:0 "Local Japanese officials poses a threat to the restoration plan. To minimise the chance of compromising the plan, they must be get rid of."
  MEN_freedom:0 "Freedom"
  MEN_freedom_desc:0 "Restart the War of Resistance!"
- 
+
  MEN_jap_industrial_development_company:0 "£tech_mod Japanese Investments"
  MEN_jap_industrial_development_company_desc:0 "Japanese capitalists can't wait to pour money into our economy in hope of a good deal now that the economy is at rock bottom."
 
- 
+
  MEN_japanese_advisors:0 "Request Military Advisors"
  MEN_japanese_advisors_desc:0 "The Japanese officers stationed here have a lot of experience that could improve our military. Hiring one as our military advisor would benefit our military greatly, as well as improving our tie with Japan."
 
  MEN_embrace_the_opium_trade:0 "Embrace the Opium Trade"
  MEN_embrace_the_opium_trade_desc:0 "Opium is a doubled edge sword to the people, however, we can sharpen the edge that point towards the enemy to increse the profit we gain from the plantations."
- 
+
  MEN_claim_territory:0 "Claim Chinese Territory"
  MEN_claim_territory_desc:0 ""
- 
+
  MEN_ban_communism:0 "Ban Communism"
  MEN_ban_communism_desc:0 ""
- 
+
  MEN_war_propaganda:0 "War Propaganda"
  MEN_war_propaganda_desc:0 ""
- 
+
  MEN_military_first:0 "£tech_mod Military First"
  MEN_military_first_desc:0 ""
- 
+
  MEN_study_foreign_ship:0 "Study Foreign Ship Designs"
  MEN_study_foreign_ship_desc:0 ""
- 
+
  MEN_planning_our_empire:0 "Reclaim the Empire"
  MEN_planning_our_empire_desc:0 ""
- 
+
  MEN_military_dictatorship:0 "Assert Military Control"
  MEN_military_dictatorship_desc:0 ""
- 
+
  MEN_supreme_leader:0 "Strengthen Dictatorship"
  MEN_supreme_leader_desc:0 ""
- 
+
  MEN_demand_taiwan:0 "Request Transfer of Taiwan"
  MEN_demand_taiwan_desc:0 ""
- 
+
  MEN_taiwan_fleet_hub:0 "Taiwan Fleet Base"
  MEN_taiwan_fleet_hub_desc:0 ""
- 
+
  MEN_pacific_fleet:0 "Pacific Fleet Focus"
  MEN_pacific_fleet_desc:0 ""
- 
+
  MEN_sea_fleet:0 "Asian Fleet Focus"
  MEN_sea_fleet_desc:0 ""
- 
+
  MEN_pacific_expansion:0 "Capital Doctrine"
  MEN_pacific_expansion_desc:0 ""
- 
+
  MEN_sea_expansion:0 "Light Forces Doctrine"
  MEN_sea_expansion_desc:0 ""
- 
+
  MEN_chen_gongbo:0 "Chen Gongbo"
  MEN_chu_minyi:0 "Chu Minyi"
 

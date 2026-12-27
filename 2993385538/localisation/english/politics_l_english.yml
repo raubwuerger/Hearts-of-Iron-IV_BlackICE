@@ -190,7 +190,6 @@
  partitioned_poland_refused:0 "Refused to partition Poland"
  refused_to_make_peace_opinion:0 "Refused to make peace"
  returned_vilnius_opinion:0 "Return of Vilnius"
- refused_to_give_vilnius_opinion:0 "Refused to cede Vilnius"
  BALTIC_investments:0 "Baltic Investments"
  BALTIC_trade:0 "Invested in Baltic trade"
  refused_baltic_entente_opinion:0 "Refused the Baltic Entente"
@@ -202,7 +201,7 @@
 
  ##### BICE #####
  dismal_enigma:0 "Intelligence Officer"
- 
+
  ideology_icon_communism: "YYYcommunism  "
  ideology_icon_fascism: "YYYfascism  "
  ideology_icon_monarchism: "YYYmonarchism  "
@@ -214,7 +213,7 @@
  ideology_icon_anti_communist: "YYYanti_communist  "
  ideology_icon_anti_fascist: "YYYanti_fascist  "
  ideology_icon_apolitical: "YYYapolitical  "
- 
+
  ideology_icon_communism_alt: "YYYcommunism_alt  "
  ideology_icon_fascism_alt: "YYYfascism_alt  "
  ideology_icon_monarchism_alt: "YYYmonarchism_alt  "
@@ -226,12 +225,12 @@
  ideology_icon_anti_communist_alt: "YYYanti_communist_alt  "
  ideology_icon_anti_fascist_alt: "YYYanti_fascist_alt  "
  ideology_icon_apolitical_alt: "YYYapolitical_alt  "
- 
- ideology_advisor_list: "[GetAdvisorConservatism][GetAdvisorLiberalism][GetAdvisorSocialism][GetAdvisorAgrarianism][GetAdvisorFascism][GetAdvisorCommunism][GetAdvisorMonarchism][GetAdvisorNeutrality][GetAdvisorApolitical]"    
+
+ ideology_advisor_list: "[GetAdvisorConservatism][GetAdvisorLiberalism][GetAdvisorSocialism][GetAdvisorAgrarianism][GetAdvisorFascism][GetAdvisorCommunism][GetAdvisorMonarchism][GetAdvisorNeutrality][GetAdvisorApolitical]"
  ideology_advisor_tooltip: "§YAdvisor Ideologies§!\n[GetAdvisorIdeologyList]"
  ideology_advisor_tooltip_delayed: "Advisors with an Ideology contribute §G+0.01§! towards their daily political party drift."
  ideology_advisor_tooltip_list: "[?ideology_advisor_array^iteration.GetName]\n[GetAdvisorIdeologyEntry]"
- 
+
  ideology_icon_communism_num: "  [?t] £communism  "
  ideology_icon_fascism_num: "  [?t] £fascism  "
  ideology_icon_monarchism_num: "  [?t] £monarchism  "
@@ -241,7 +240,7 @@
  ideology_icon_conservatism_num: "  [?t] £conservatism  "
  ideology_icon_agrarianism_num: "  [?t] £agrarianism  "
  ideology_icon_apolitical_num: "  [?t] £apolitical  "
-  
+
  IDEOLOGY_FASCISM_ADVISOR: "Ideology: §YFascist§!, which grants:\n$fascism_drift$: §G+0.01§!"
  IDEOLOGY_CONSERVATISM_ADVISOR: "Ideology: §YConservative§!, which grants:\n$conservatism_drift$: §G+0.01§!"
  IDEOLOGY_LIBERALISM_ADVISOR: "Ideology: §YLiberal§!, which grants:\n$liberalism_drift$: §G+0.01§!"
@@ -253,4 +252,15 @@
  IDEOLOGY_ANTI_COMMUNIST_ADVISOR: "Ideology: §YAnti-Communist§!, which grants:\n$communism_drift$: §R-0.01§!"
  IDEOLOGY_ANTI_FASCIST_ADVISOR: "Ideology: §YAnti-Fascist§!, which grants:\n$fascism_drift$: §R-0.01§!"
  IDEOLOGY_APOLITICAL_ADVISOR: "Ideology: §YApolitical§!, which grants:\n$opposition_party_drift$: §R+0.01§!"
-  
+
+ GOVERNMENT_OVERVIEW_TOOLTIP: "§YGovernment§!\nRuling Ideology: §Y[?current_party_ideology_group.GetTokenLocalizedKey]§!\nPopularity: [?ruling_popularity|%0+]\n[!ruling_party_click]"
+ GOVERNMENT_OVERVIEW_COALITION: "Coalition Members:\n[GetCoalitionMember]"
+ COALITION_MEMBER_ENTRY: "    - §Y[?coalition^entry.GetTokenLocalizedKey]§! Party\n[GetCoalitionMember]"
+ GOVERNMENT_OVERVIEW_COALITION_DESC: "\nPolitical Parties in the Ruling Coalition will receive §Y50%§! of the §YRuling Party Drift§! and contribute their popularity to the £stability_texticon §YRuling Party / Coalition Popularity§! modifier.\n "
+
+ ban_political_party: "Bans the §Y$ideology$§! party"
+ legalize_political_party: "Legalizes the §Y$ideology$§! party"
+ add_to_coalition: "Forms a coalition with the §Y$ideology$§! party"
+ remove_from_coalition: "The §Y$ideology$§! party will leave the coalition"
+ has_coalition_with: "Is in a coalition with the §Y$ideology$§! party"
+ has_coalition_with_NOT: "Is not in a coalition with the §Y$ideology$§! party"

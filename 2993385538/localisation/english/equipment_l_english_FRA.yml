@@ -912,7 +912,7 @@ subtech_french_tank_destroyer_equipment_2_desc:0 "Tank Destroyer"
  arsenal_vb10_fighter_equipment_1_desc:0 "The VB.10 is a heavy fighter."
  tech_arsenal_vb10_fighter_equipment_1:0 "VB.10"
  tech_arsenal_vb10_fighter_equipment_1_desc:0 "The VB.10 is a heavy fighter."
- 
+
  tech_fra_curtiss_p36_equipment_1:0 "Curtiss Hawk 75"
  FRA_curtiss_p36_equipment_1:0 "Curtiss Hawk 75"
  FRA_curtiss_p36_equipment_1_desc:0 "Export version of the P-36 ordered by France."
@@ -933,7 +933,7 @@ subtech_french_tank_destroyer_equipment_2_desc:0 "Tank Destroyer"
  FRA_late_spitfire_equipment_1:0 "Supermarine Spitfire Mk IX"
  FRA_late_spitfire_equipment_1_short:0 "Spitfire Mk IX Fighter"
  FRA_late_spitfire_equipment_1_desc:0 "Lendlease version of the Spitfire Mk IX."
- 
+
  tech_fra_bell_p39_equipment_2:0 "Bell P-39N"
  FRA_bell_p39_equipment_2:0 "Bell P-39N Airacobra"
  FRA_bell_p39_equipment_2_desc:0 "Lendlease version of the P-39N."
@@ -942,7 +942,7 @@ subtech_french_tank_destroyer_equipment_2_desc:0 "Tank Destroyer"
  FRA_bell_p63_equipment_1:0 "Bell P-63 Kingcobra"
  FRA_bell_p63_equipment_1_desc:0 "Lendlease version of the P-63."
  FRA_bell_p63_equipment_1_short:0 "P-63 Interceptor"
- 
+
  tech_fra_hawker_hurricane_equipment_2:0 "Hawker Hurricane Mk II"
  FRA_hawker_hurricane_equipment_2:0 "Hawker Hurricane Mk II"
  FRA_hawker_hurricane_equipment_2_short:0 "Hurricane Mk II Multirole"
@@ -951,7 +951,7 @@ subtech_french_tank_destroyer_equipment_2_desc:0 "Tank Destroyer"
  FRA_republic_p47d_equipment_1:0 "Republic P-47D Thunderbolt"
  FRA_republic_p47d_equipment_1_desc:0 "Lendlease version of the P-47D."
  FRA_republic_p47d_equipment_1_short:0 "P-47D Multirole"
- 
+
  tech_fra_vought_vindicator_equipment_1:0 "Vought V-156"
  FRA_vought_vindicator_equipment_1:0 "Vought V-156 Vindicator"
  FRA_vought_vindicator_equipment_1_desc:0 "Export version of the SB2U ordered by France."
@@ -964,7 +964,7 @@ subtech_french_tank_destroyer_equipment_2_desc:0 "Tank Destroyer"
  FRA_douglas_dauntless_equipment_1:0 "Douglas SBD Dauntless"
  FRA_douglas_dauntless_equipment_1_short:0 "SBD Carrier CAS"
  FRA_douglas_dauntless_equipment_1_desc:0 "Export version of the SBD ordered by France."
- 
+
  tech_fra_hawker_hurricane_iic_equipment_1:0 "Hawker Hurricane Mk IIc"
  FRA_hawker_hurricane_iic_equipment_1:0 "Hawker Hurricane Mk IIc"
  FRA_hawker_hurricane_iic_equipment_1_short:0 "Hurricane Mk IIc CAS"
@@ -973,7 +973,7 @@ subtech_french_tank_destroyer_equipment_2_desc:0 "Tank Destroyer"
  FRA_douglas_a24_equipment_1:0 "Douglas A-24 Banshee"
  FRA_douglas_a24_equipment_1_short:0 "A-24 CAS"
  FRA_douglas_a24_equipment_1_desc:0 "Lendlease version of the A-24."
- 
+
  tech_fra_martin_a22_equipment_1:0 "Martin 167"
  FRA_martin_a22_equipment_1:0 "Martin 167 Maryland"
  FRA_martin_a22_equipment_1_short:0 "Martin 167 Light Bomber"
@@ -986,7 +986,7 @@ subtech_french_tank_destroyer_equipment_2_desc:0 "Tank Destroyer"
  FRA_northamerican_b25_equipment_3:0 "North American B-25J Mitchell"
  FRA_northamerican_b25_equipment_3_short:0 "B-25J Light Bomber"
  FRA_northamerican_b25_equipment_3_desc:0 "Lendlease version of the B-25J."
- 
+
  tech_douglas_db7_equipment_1:0 "Douglas DB-7"
  douglas_db7_equipment_1:0 "Douglas DB-7"
  douglas_db7_equipment_1_short:0 "DB-7 Fast Bomber"
@@ -995,12 +995,12 @@ subtech_french_tank_destroyer_equipment_2_desc:0 "Tank Destroyer"
  FRA_douglas_a20_equipment_2:0 "Douglas A-20C Havoc"
  FRA_douglas_a20_equipment_2_short:0 "A-20C Fast Bomber"
  FRA_douglas_a20_equipment_2_desc:0 "Lendlease version of A-20C."
- 
+
  tech_fra_martin_b26_equipment_2:0 "Martin B-26"
  FRA_martin_b26_equipment_1:0 "Martin B-26B Marauder"
  FRA_martin_b26_equipment_1_short:0 "B-26B Medium Bomber"
  FRA_martin_b26_equipment_1_desc:0 "Lendlease version of the B-26B."
- 
+
  tech_fra_vickers_wellington_gr_bomber_equipment_1:0 "Vickers Wellington GR Mk VIII"
  FRA_vickers_wellington_gr_bomber_equipment_1:0 "Vickers Wellington GR Mk VIII"
  FRA_vickers_wellington_gr_bomber_equipment_1_short:0 "Wellington GR Mk VIII Naval Bomber"
@@ -1009,12 +1009,12 @@ subtech_french_tank_destroyer_equipment_2_desc:0 "Tank Destroyer"
  FRA_lockheed_pv1_equipment_1:0 "Lockheed PV-1 Ventura"
  FRA_lockheed_pv1_equipment_1_short:0 "PV-1 Naval Bomber"
  FRA_lockheed_pv1_equipment_1_desc:0 "Lendlease version of the PV-1."
- 
+
  tech_fra_grumman_f4f_equipment_1:0 "Grumman G-36"
  FRA_grumman_f4f_equipment_1:0 "Grumman G-36 Wildcat"
  FRA_grumman_f4f_equipment_1_desc:0 "Export version of the F4F."
  FRA_grumman_f4f_equipment_1_short:0 "G-36 Carrier Fighter"
- 
+
  tech_mureaux_113_scout_equipment_1:0 "A.N.F. Les Mureaux 113"
  mureaux_113_scout_equipment_1:0 "A.N.F. Les Mureaux 113 (Recon)"
  mureaux_113_scout_equipment_1_short:0 "Les Mureaux 113 Recon"
@@ -1035,7 +1035,7 @@ subtech_french_tank_destroyer_equipment_2_desc:0 "Tank Destroyer"
  bloch_174_scout_equipment_1:0 "Bloch MB.174"
  bloch_174_scout_equipment_1_short:0 "MB.174 Recon"
  bloch_174_scout_equipment_1_desc:0 "A plane developed specifically for photo reconnaissance. Relies primarily on speed and stealth to survive and will generally lose in any stand-up fight."
- 
+
  FRA_lockheed_p38_scout_equipment_1:0 "Lockheed F-4 Lightning"
  FRA_lockheed_p38_scout_equipment_1_short:0 "F-4 Recon"
  FRA_lockheed_p38_scout_equipment_1_desc:0 "Lendlease version of the F-4."
@@ -1166,7 +1166,7 @@ subtech_french_tank_destroyer_equipment_2_desc:0 "Tank Destroyer"
  FRA_battleship_1_desc:0 "The Courbet-class battleships were the first super-dreadnoughts built for the French Navy before and during the First World War. Authorized in the 1910 and 1911 naval programs, they saw limited service during World War I, but were active during WW2. Though they had thicker armor and stronger guns than the previous Dante class battleships, they were still inferior to contemporary USN and RN battleships. They displaced just over 22,000 tons and their only modernizations before WW2 were an improved AA armament and improved boilers."
  FRA_battleship_1b:0 "Paris Class BB"
  FRA_battleship_2:0 "Bretagne Class BB"
- FRA_battleship_2_desc:0 "The Bretagne-class battleships were the first \"super-dreadnoughts\" built for the French Navy during the First World War. The class comprised three vessels: Bretagne, the lead ship, Provence, and Lorraine. They were an improvement of the previous Courbet class, and mounted ten 340 mm (13.4 in) guns instead of twelve 305 mm (12 in) guns as on the Courbets.	Armor protection and firepower were state of the art at that time but it cannot compete against newer battleship designs, therefore the ships were held in reserve during WW2."
+ FRA_battleship_2_desc:0 "The Bretagne-class battleships were the first \"super-dreadnoughts\" built for the French Navy during the First World War. The class comprised three vessels: Bretagne, the lead ship, Provence, and Lorraine. They were an improvement of the previous Courbet class, and mounted ten 340 mm (13.4 in) guns instead of twelve 305 mm (12 in) guns as on the Courbets. Armor protection and firepower were state of the art at that time but it cannot compete against newer battleship designs, therefore the ships were held in reserve during WW2."
  FRA_battleship_2b:0 "Lorraine Class BB"
  FRA_battleship_2b_desc:0 "The Lorraine-class is the upgraded and re-constructed design of the former Bretagne-class battleships. The ships got a facelift during the 1920s where the armor protection was significantly reduced in order to free up space for additional four 450 mm (18 in) torpedo tubes. These changes would allow the battleship to leave the battle line to close onto enemy battleships firing deadly torpedos at it."
  FRA_battleship_3:0 "Gascogne Class BB"
@@ -1617,4 +1617,4 @@ subtech_french_tank_destroyer_equipment_2_desc:0 "Tank Destroyer"
  WLL_anti_air_equipment_1_short:0 "Bofors 40 mm"
  WLL_anti_air_equipment_2:0 "75 mm Bourges/FRC Mle 1936"
  WLL_anti_air_equipment_2_short:0 "75 mm FRC Mle 1936"
- ## EOF ##
+ ### EOF ###

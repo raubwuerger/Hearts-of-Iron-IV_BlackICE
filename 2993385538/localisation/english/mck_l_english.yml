@@ -21,8 +21,8 @@
  jap.8.a: "Welcome"
  jap.9.t:0 "Fumimaro Konoe becomes Prime Minister"
  jap.9.desc:0 "Emperor Hirohito has accepted the proposition to declare Fumimaro Konoe new Prime Minister."
- jap.11.t:0 "Hideki Todo becomes Prime Minister"
- jap.11.d:0 "Emperor Hirohito has accepted the proposition to declare Hideki Todo new Prime Minister."
+ jap.11.t:0 "Hideki Tojo becomes Prime Minister"
+ jap.11.d:0 "Emperor Hirohito has accepted the proposition to declare Hideki Tojo new Prime Minister."
  jap.11.a:0 "Bakayarou!"
  jap.11.b:0 "Whatever"
  jap.12.t:0 "Assassinations In Manchuria"
@@ -497,7 +497,7 @@
  MCK_go_back_to_beijing:0 "Move Capital To [608.GetName]"
 
 
- 
+
 
  ### ideas ###
  MCK_zheng_xiaoxu:0 "Zheng Xiaoxu"
@@ -634,6 +634,7 @@
  low_legitimacy:0 "Low Legitimacy"
  ceremonial_air:0 "Ceremonial"
  ceremonial_army:0 "Ceremonial"
+ ceremonial_navy:0 "Ceremonial"
  ceremonial:0 "Ceremonial"
  lawrence_of_manchuria:0 "Lawrence of Manchuria"
  joan_of_arc_of_manchukuo:0 "Jean d'Arc of Manchukuo"
@@ -731,7 +732,7 @@
  MCK_gw_tank_equipment_short:0 "FT 17"
  MCK_artillery_equipment_1:0 "75mm Type 10"
  MCK_artillery_equipment_1_short:0 "75mm Type 10"
- 
+
     ##REORGANIZED CHINA (in focus_)
  MEN_establish_new_regime:0 "Establish the New Regime"
  MEN_assert_military_control:0 "Assert Military Control"
@@ -817,7 +818,7 @@
  MEN_complete_unification:0 "Complete the Unification of China"
  MEN_integrate_sinkiang:0 "Integrate Sinkiang"
  MEN_integrate_tibet:0 "Integrate Tibet"
- 
+
  #REORGANIZED China (In ideas_)
  MEN_new_regime:0 "Establish the New Regime"
  MEN_reduced_excavation:0 "Inefficient Excavation"

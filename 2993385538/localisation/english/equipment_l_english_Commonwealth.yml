@@ -110,7 +110,7 @@
  RAJ_EQUIPMENT_VERSION_15:0 "Mk16"
 
  ## Commonwealth Army equipment ##
- 
+
  ## Immersive Equipment Names ##
  ENG_infantry_uniforms_1:0 "1937 Pattern, Serge"
  ENG_infantry_uniforms_1_short:0 "1937 Pattern, Serge"
@@ -121,7 +121,7 @@
  ENG_infantry_uniforms_3:0 "P49 Battledress"
  ENG_infantry_uniforms_3_short:0 "P49 Battledress"
  ENG_infantry_uniforms_3_desc:0 "$infantry_uniforms_desc$"
-  
+
  ENG_mechanized_at_0:0 "Bren Carrier (QF 2-pounder)"
  ENG_mechanized_at_0_short:0 "Bren Carrier (QF 2-Pounder)"
  ENG_mechanized_at_0_desc:0 "AT Halftrack"
@@ -134,7 +134,7 @@
  ENG_mechanized_mortar_0:0 "AEC Deacon Mech-Mortar"
  ENG_mechanized_mortar_0_short:0 "AEC Deacon"
  ENG_mechanized_mortar_0_desc:0 "Mechanized Mortar"
-  AST_mechanized_at_0:0 "Bren Carrier (QF 2-pounder)"
+ AST_mechanized_at_0:0 "Bren Carrier (QF 2-pounder)"
  AST_mechanized_at_0_short:0 "Bren Carrier (QF 2-Pounder)"
  AST_mechanized_at_0_desc:0 "AT Halftrack"
  AST_mechanized_aa_0:0 "Humber AC Mk.1 A"
@@ -146,7 +146,7 @@
  AST_mechanized_mortar_0:0 "AEC Deacon Mech-Mortar"
  AST_mechanized_mortar_0_short:0 "AEC Deacon"
  AST_mechanized_mortar_0_desc:0 "Mechanized Mortar"
-  BUR_mechanized_at_0:0 "Bren Carrier (QF 2-pounder)"
+ BUR_mechanized_at_0:0 "Bren Carrier (QF 2-pounder)"
  BUR_mechanized_at_0_short:0 "Bren Carrier (QF 2-Pounder)"
  BUR_mechanized_at_0_desc:0 "AT Halftrack"
  BUR_mechanized_aa_0:0 "Humber AC Mk.1 A"
@@ -158,7 +158,7 @@
  BUR_mechanized_mortar_0:0 "AEC Deacon Mech-Mortar"
  BUR_mechanized_mortar_0_short:0 "AEC Deacon"
  BUR_mechanized_mortar_0_desc:0 "Mechanized Mortar"
-  CAN_mechanized_at_0:0 "Bren Carrier (QF 2-pounder)"
+ CAN_mechanized_at_0:0 "Bren Carrier (QF 2-pounder)"
  CAN_mechanized_at_0_short:0 "Bren Carrier (QF 2-Pounder)"
  CAN_mechanized_at_0_desc:0 "AT Halftrack"
  CAN_mechanized_aa_0:0 "Humber AC Mk.1 A"
@@ -170,7 +170,7 @@
  CAN_mechanized_mortar_0:0 "AEC Deacon Mech-Mortar"
  CAN_mechanized_mortar_0_short:0 "AEC Deacon"
  CAN_mechanized_mortar_0_desc:0 "Mechanized Mortar"
-  NZL_mechanized_at_0:0 "Bren Carrier (QF 2-pounder)"
+ NZL_mechanized_at_0:0 "Bren Carrier (QF 2-pounder)"
  NZL_mechanized_at_0_short:0 "Bren Carrier (QF 2-Pounder)"
  NZL_mechanized_at_0_desc:0 "AT Halftrack"
  NZL_mechanized_aa_0:0 "Humber AC Mk.1 A"
@@ -182,7 +182,7 @@
  NZL_mechanized_mortar_0:0 "AEC Deacon Mech-Mortar"
  NZL_mechanized_mortar_0_short:0 "AEC Deacon"
  NZL_mechanized_mortar_0_desc:0 "Mechanized Mortar"
-  RAJ_mechanized_at_0:0 "Bren Carrier (QF 2-pounder)"
+ RAJ_mechanized_at_0:0 "Bren Carrier (QF 2-pounder)"
  RAJ_mechanized_at_0_short:0 "Bren Carrier (QF 2-Pounder)"
  RAJ_mechanized_at_0_desc:0 "AT Halftrack"
  RAJ_mechanized_aa_0:0 "Humber AC Mk.1 A"
@@ -194,7 +194,7 @@
  RAJ_mechanized_mortar_0:0 "AEC Deacon Mech-Mortar"
  RAJ_mechanized_mortar_0_short:0 "AEC Deacon"
  RAJ_mechanized_mortar_0_desc:0 "Mechanized Mortar"
-  SAF_mechanized_at_0:0 "Bren Carrier (QF 2-pounder)"
+ SAF_mechanized_at_0:0 "Bren Carrier (QF 2-pounder)"
  SAF_mechanized_at_0_short:0 "Bren Carrier (QF 2-Pounder)"
  SAF_mechanized_at_0_desc:0 "AT Halftrack"
  SAF_mechanized_aa_0:0 "Humber AC Mk.1 A"
@@ -206,7 +206,7 @@
  SAF_mechanized_mortar_0:0 "AEC Deacon Mech-Mortar"
  SAF_mechanized_mortar_0_short:0 "AEC Deacon"
  SAF_mechanized_mortar_0_desc:0 "Mechanized Mortar"
- 
+
  ENG_infantry_radio_equipment_0:0 "Wireless Set No. 31"
  ENG_infantry_radio_equipment_0_desc:0 "Portable Two-way Radio Communication for Infantry units"
  ENG_infantry_radio_equipment_0_short:0 "Wireless Set No. 31"
@@ -222,85 +222,85 @@
  ENG_HQ_radio_equipment_0:0 "Wireless Set No. 22 HQ Radio"
  ENG_HQ_radio_equipment_0_desc:0 "Portable Two-way Radio Communication for command posts"
  ENG_HQ_radio_equipment_0_short:0 "Wireless Set No. 22"
- 
+
  AST_SMG_equipment_0:0 "Owen"
- AST_SMG_equipment_0_short:0 "Owen"  
+ AST_SMG_equipment_0_short:0 "Owen"
  AST_SMG_equipment_0_desc:0 "SMG equipped Infantry units with close combat focus and rough terrain training. These units sacrifice heavy weapons for close range firepower. "
  AST_SMG_equipment_1:0 "STEN Mark II"
- AST_SMG_equipment_1_short:0 "STEN Mark II"  
+ AST_SMG_equipment_1_short:0 "STEN Mark II"
  AST_SMG_equipment_1_desc:0 "SMG equipped Infantry units with close combat focus and rough terrain training. These units sacrifice heavy weapons for close range firepower. "
  AST_SMG_equipment_2:0 "Austen"
- AST_SMG_equipment_2_short:0 "Austen"  
+ AST_SMG_equipment_2_short:0 "Austen"
  AST_SMG_equipment_2_desc:0 "SMG equipped Infantry units with close combat focus and rough terrain training. These units sacrifice heavy weapons for close range firepower. "
  AST_SMG_equipment_3:0 "STEN Mark V"
- AST_SMG_equipment_3_short:0 "STEN Mark V"  
+ AST_SMG_equipment_3_short:0 "STEN Mark V"
  AST_SMG_equipment_3_desc:0 "SMG equipped Infantry units with close combat focus and rough terrain training. These units sacrifice heavy weapons for close range firepower. "
- 
+
  NZL_SMG_equipment_0:0 "Owen"
- NZL_SMG_equipment_0_short:0 "Owen"  
+ NZL_SMG_equipment_0_short:0 "Owen"
  NZL_SMG_equipment_0_desc:0 "SMG equipped Infantry units with close combat focus and rough terrain training. These units sacrifice heavy weapons for close range firepower. "
  NZL_SMG_equipment_1:0 "STEN Mark II"
- NZL_SMG_equipment_1_short:0 "STEN Mark II"  
+ NZL_SMG_equipment_1_short:0 "STEN Mark II"
  NZL_SMG_equipment_1_desc:0 "SMG equipped Infantry units with close combat focus and rough terrain training. These units sacrifice heavy weapons for close range firepower. "
  NZL_SMG_equipment_2:0 "Austen"
- NZL_SMG_equipment_2_short:0 "Austen"  
+ NZL_SMG_equipment_2_short:0 "Austen"
  NZL_SMG_equipment_2_desc:0 "SMG equipped Infantry units with close combat focus and rough terrain training. These units sacrifice heavy weapons for close range firepower. "
  NZL_SMG_equipment_3:0 "STEN Mark V"
- NZL_SMG_equipment_3_short:0 "STEN Mark V"  
+ NZL_SMG_equipment_3_short:0 "STEN Mark V"
  NZL_SMG_equipment_3_desc:0 "SMG equipped Infantry units with close combat focus and rough terrain training. These units sacrifice heavy weapons for close range firepower. "
 
  ENG_SMG_equipment_0:0 "STEN Mark I"
- ENG_SMG_equipment_0_short:0 "STEN Mark I"  
+ ENG_SMG_equipment_0_short:0 "STEN Mark I"
  ENG_SMG_equipment_0_desc:0 "SMG equipped Infantry units with close combat focus and rough terrain training. These units sacrifice heavy weapons for close range firepower. "
  ENG_SMG_equipment_1:0 "STEN Mark II"
- ENG_SMG_equipment_1_short:0 "STEN Mark II"  
+ ENG_SMG_equipment_1_short:0 "STEN Mark II"
  ENG_SMG_equipment_1_desc:0 "SMG equipped Infantry units with close combat focus and rough terrain training. These units sacrifice heavy weapons for close range firepower. "
  ENG_SMG_equipment_2:0 "STEN Mark III"
- ENG_SMG_equipment_2_short:0 "STEN Mark III"  
+ ENG_SMG_equipment_2_short:0 "STEN Mark III"
  ENG_SMG_equipment_2_desc:0 "SMG equipped Infantry units with close combat focus and rough terrain training. These units sacrifice heavy weapons for close range firepower. "
  ENG_SMG_equipment_3:0 "STEN Mark V"
- ENG_SMG_equipment_3_short:0 "STEN Mark V"  
+ ENG_SMG_equipment_3_short:0 "STEN Mark V"
  ENG_SMG_equipment_3_desc:0 "SMG equipped Infantry units with close combat focus and rough terrain training. These units sacrifice heavy weapons for close range firepower. "
- 
+
  RAJ_SMG_equipment_0:0 "STEN Mark I"
- RAJ_SMG_equipment_0_short:0 "STEN Mark I"  
+ RAJ_SMG_equipment_0_short:0 "STEN Mark I"
  RAJ_SMG_equipment_0_desc:0 "SMG equipped Infantry units with close combat focus and rough terrain training. These units sacrifice heavy weapons for close range firepower. "
  RAJ_SMG_equipment_1:0 "STEN Mark II"
- RAJ_SMG_equipment_1_short:0 "STEN Mark II"  
+ RAJ_SMG_equipment_1_short:0 "STEN Mark II"
  RAJ_SMG_equipment_1_desc:0 "SMG equipped Infantry units with close combat focus and rough terrain training. These units sacrifice heavy weapons for close range firepower. "
  RAJ_SMG_equipment_2:0 "STEN Mark III"
- RAJ_SMG_equipment_2_short:0 "STEN Mark III"  
+ RAJ_SMG_equipment_2_short:0 "STEN Mark III"
  RAJ_SMG_equipment_2_desc:0 "SMG equipped Infantry units with close combat focus and rough terrain training. These units sacrifice heavy weapons for close range firepower. "
  RAJ_SMG_equipment_3:0 "STEN Mark V"
- RAJ_SMG_equipment_3_short:0 "STEN Mark V"  
+ RAJ_SMG_equipment_3_short:0 "STEN Mark V"
  RAJ_SMG_equipment_3_desc:0 "SMG equipped Infantry units with close combat focus and rough terrain training. These units sacrifice heavy weapons for close range firepower. "
- 
+
  SAF_SMG_equipment_0:0 "Thompson M1928"
- SAF_SMG_equipment_0_short:0 "Thompson M1928"  
+ SAF_SMG_equipment_0_short:0 "Thompson M1928"
  SAF_SMG_equipment_0_desc:0 "SMG equipped Infantry units with close combat focus and rough terrain training. These units sacrifice heavy weapons for close range firepower. "
  SAF_SMG_equipment_1:0 "STEN Mark II"
- SAF_SMG_equipment_1_short:0 "STEN Mark II"  
+ SAF_SMG_equipment_1_short:0 "STEN Mark II"
  SAF_SMG_equipment_1_desc:0 "SMG equipped Infantry units with close combat focus and rough terrain training. These units sacrifice heavy weapons for close range firepower. "
  SAF_SMG_equipment_2:0 "STEN Mark III"
- SAF_SMG_equipment_2_short:0 "STEN Mark III"  
+ SAF_SMG_equipment_2_short:0 "STEN Mark III"
  SAF_SMG_equipment_2_desc:0 "SMG equipped Infantry units with close combat focus and rough terrain training. These units sacrifice heavy weapons for close range firepower. "
  SAF_SMG_equipment_3:0 "STEN Mark V"
- SAF_SMG_equipment_3_short:0 "STEN Mark V"  
+ SAF_SMG_equipment_3_short:0 "STEN Mark V"
  SAF_SMG_equipment_3_desc:0 "SMG equipped Infantry units with close combat focus and rough terrain training. These units sacrifice heavy weapons for close range firepower. "
- 
+
  CAN_SMG_equipment_0:0 "Thompson M1928"
- CAN_SMG_equipment_0_short:0 "Thompson M1928"  
+ CAN_SMG_equipment_0_short:0 "Thompson M1928"
  CAN_SMG_equipment_0_desc:0 "SMG equipped Infantry units with close combat focus and rough terrain training. These units sacrifice heavy weapons for close range firepower. "
  CAN_SMG_equipment_1:0 "STEN Mark I"
- CAN_SMG_equipment_1_short:0 "STEN Mark I"  
+ CAN_SMG_equipment_1_short:0 "STEN Mark I"
  CAN_SMG_equipment_1_desc:0 "SMG equipped Infantry units with close combat focus and rough terrain training. These units sacrifice heavy weapons for close range firepower. "
  CAN_SMG_equipment_2:0 "STEN Mark III"
- CAN_SMG_equipment_2_short:0 "STEN Mark III"  
+ CAN_SMG_equipment_2_short:0 "STEN Mark III"
  CAN_SMG_equipment_2_desc:0 "SMG equipped Infantry units with close combat focus and rough terrain training. These units sacrifice heavy weapons for close range firepower. "
  CAN_SMG_equipment_3:0 "STEN Mark V"
- CAN_SMG_equipment_3_short:0 "STEN Mark V"  
+ CAN_SMG_equipment_3_short:0 "STEN Mark V"
  CAN_SMG_equipment_3_desc:0 "SMG equipped Infantry units with close combat focus and rough terrain training. These units sacrifice heavy weapons for close range firepower. "
- 
+
  ENG_assault_rifle_equipment_0:0 "Patchett Machine Carbine Mk 1"
  ENG_assault_rifle_equipment_0_short:0 "Patchett Carbine Mk 1"
  ENG_assault_rifle_equipment_0_desc:0 ""
@@ -319,7 +319,7 @@
  RAJ_assault_rifle_equipment_0:0 "Patchett Machine Carbine Mk 1"
  RAJ_assault_rifle_equipment_0_short:0 "Patchett Carbine Mk 1"
  RAJ_assault_rifle_equipment_0_desc:0 ""
- 
+
  ENG_motorized_rocket_equipment_1:0 "Tulip RP-3"
  ENG_motorized_rocket_equipment_1_short:0 "Tulip RP-3"
  ENG_rocket_artillery_equipment_1:0 "Rocket Artillery"
@@ -580,7 +580,7 @@ SAF_artytruck_equipment_0:0 "AEC Matador Heavy Truck"
  ENG_artillery_equipment_4:0 "QF 25-pounder Mk III"
  ENG_artillery_equipment_4_short:0 "QF 25-pounder Mk III"
  ENG_artillery_equipment_4_desc:0 "New howitzer designs, taking advantage of new hydraulic recoil devices and longer barrels."
-  
+
  AST_artillery_equipment_0:0 "QF 4.5-in"
  AST_artillery_equipment_0_short:0 "QF 4.5-in"
  AST_artillery_equipment_0_desc:0 "WW1 Artillery refers to Light-caliber weapons, such as cannons and howitzers that are operated by crews, which can project munitions far beyond the effective range of personal weapons."
@@ -596,7 +596,7 @@ SAF_artytruck_equipment_0:0 "AEC Matador Heavy Truck"
  AST_artillery_equipment_4:0 "QF 25-pounder Mk III"
  AST_artillery_equipment_4_short:0 "QF 25-pounder Mk III"
  AST_artillery_equipment_4_desc:0 "New howitzer designs, taking advantage of new hydraulic recoil devices and longer barrels."
-   
+
  BUR_artillery_equipment_0:0 "QF 4.5-in"
  BUR_artillery_equipment_0_short:0 "QF 4.5-in"
  BUR_artillery_equipment_0_desc:0 "WW1 Artillery refers to Light-caliber weapons, such as cannons and howitzers that are operated by crews, which can project munitions far beyond the effective range of personal weapons."
@@ -611,8 +611,8 @@ SAF_artytruck_equipment_0:0 "AEC Matador Heavy Truck"
  BUR_artillery_equipment_3_desc:0 "New howitzer designs, taking advantage of new hydraulic recoil devices and longer barrels."
  BUR_artillery_equipment_4:0 "QF 25-pounder Mk III"
  BUR_artillery_equipment_4_short:0 "QF 25-pounder Mk III"
- BUR_artillery_equipment_4_desc:0 "New howitzer designs, taking advantage of new hydraulic recoil devices and longer barrels."  
-  
+ BUR_artillery_equipment_4_desc:0 "New howitzer designs, taking advantage of new hydraulic recoil devices and longer barrels."
+
  CAN_artillery_equipment_0:0 "QF 4.5-in"
  CAN_artillery_equipment_0_short:0 "QF 4.5-in"
  CAN_artillery_equipment_0_desc:0 "WW1 Artillery refers to Light-caliber weapons, such as cannons and howitzers that are operated by crews, which can project munitions far beyond the effective range of personal weapons."
@@ -627,7 +627,7 @@ SAF_artytruck_equipment_0:0 "AEC Matador Heavy Truck"
  CAN_artillery_equipment_3_desc:0 "New howitzer designs, taking advantage of new hydraulic recoil devices and longer barrels."
  CAN_artillery_equipment_4:0 "QF 25-pounder Mk III"
  CAN_artillery_equipment_4_short:0 "QF 25-pounder Mk III"
- CAN_artillery_equipment_4_desc:0 "New howitzer designs, taking advantage of new hydraulic recoil devices and longer barrels."  
+ CAN_artillery_equipment_4_desc:0 "New howitzer designs, taking advantage of new hydraulic recoil devices and longer barrels."
 
  NZL_artillery_equipment_0:0 "QF 4.5-in"
  NZL_artillery_equipment_0_short:0 "QF 4.5-in"
@@ -767,7 +767,7 @@ SAF_artytruck_equipment_0:0 "AEC Matador Heavy Truck"
  CAN_medartillery_equipment_4:0 "BL 5.5-inch Gun"
  CAN_medartillery_equipment_4_short:0 "BL 5.5-inch Gun"
  CAN_medartillery_equipment_4_desc:0 "New howitzer designs, taking advantage of new hydraulic recoil devices and longer barrels."
- 
+
  RAJ_medartillery_equipment_0:0 "Ordnance BL 60-pounder"
  RAJ_medartillery_equipment_0_short:0 "BL 60-pounder"
  RAJ_medartillery_equipment_0_desc:0 "New howitzer designs, taking advantage of new hydraulic recoil devices and longer barrels."
@@ -783,7 +783,7 @@ SAF_artytruck_equipment_0:0 "AEC Matador Heavy Truck"
  RAJ_medartillery_equipment_4:0 "BL 5.5-inch Gun"
  RAJ_medartillery_equipment_4_short:0 "BL 5.5-inch Gun"
  RAJ_medartillery_equipment_4_desc:0 "New howitzer designs, taking advantage of new hydraulic recoil devices and longer barrels."
- 
+
  SAF_medartillery_equipment_0:0 "Ordnance BL 60-pounder"
  SAF_medartillery_equipment_0_short:0 "BL 60-pounder"
  SAF_medartillery_equipment_0_desc:0 "New howitzer designs, taking advantage of new hydraulic recoil devices and longer barrels."
@@ -799,7 +799,7 @@ SAF_artytruck_equipment_0:0 "AEC Matador Heavy Truck"
  SAF_medartillery_equipment_4:0 "BL 5.5-inch Gun"
  SAF_medartillery_equipment_4_short:0 "BL 5.5-inch Gun"
  SAF_medartillery_equipment_4_desc:0 "New howitzer designs, taking advantage of new hydraulic recoil devices and longer barrels."
- 
+
  BUR_medartillery_equipment_0:0 "Ordnance BL 60-pounder"
  BUR_medartillery_equipment_0_short:0 "BL 60-pounder"
  BUR_medartillery_equipment_0_desc:0 "New howitzer designs, taking advantage of new hydraulic recoil devices and longer barrels."
@@ -815,7 +815,7 @@ SAF_artytruck_equipment_0:0 "AEC Matador Heavy Truck"
  BUR_medartillery_equipment_4:0 "BL 5.5-inch Gun"
  BUR_medartillery_equipment_4_short:0 "BL 5.5-inch Gun"
  BUR_medartillery_equipment_4_desc:0 "New howitzer designs, taking advantage of new hydraulic recoil devices and longer barrels."
- 
+
  NZL_medartillery_equipment_0:0 "Ordnance BL 60-pounder"
  NZL_medartillery_equipment_0_short:0 "BL 60-pounder"
  NZL_medartillery_equipment_0_desc:0 "New howitzer designs, taking advantage of new hydraulic recoil devices and longer barrels."
@@ -896,7 +896,7 @@ SAF_artytruck_equipment_0:0 "AEC Matador Heavy Truck"
  NZL_Hvartillery_equipment_4:0 "BL 7.2-inch Mk6"
  NZL_Hvartillery_equipment_4_short:0 "BL 7.2-inch Mk6"
  NZL_Hvartillery_equipment_4_desc:0 "New howitzer designs, taking advantage of new hydraulic recoil devices and longer barrels."
- 
+
  RAJ_Hvartillery_equipment_0:0 "BL 8-inch Mk I"
  RAJ_Hvartillery_equipment_0_short:0 "BL 8-inch howitzer"
  RAJ_Hvartillery_equipment_0_desc:0 "Heavy Artillery refers to Heavy-caliber weapons, such as cannons and howitzers that are operated by crews, which can project munitions far beyond the effective range of personal weapons."
@@ -955,14 +955,14 @@ SAF_artytruck_equipment_0:0 "AEC Matador Heavy Truck"
  ENG_anti_air_equipment_2:0 "Polsten 20mm"
  ENG_anti_air_equipment_2_desc:0 "Anti-air guns with longer cartridges and barrels, able to target high-flying aircraft."
  ENG_anti_air_equipment_3:0 "Bofors 40mm"
- ENG_anti_air_equipment_3_desc:0 "An advanced mobile flak gun with greater reach and firing capacity, to combat even the fastest and highest-flying enemy aircraft." 
+ ENG_anti_air_equipment_3_desc:0 "An advanced mobile flak gun with greater reach and firing capacity, to combat even the fastest and highest-flying enemy aircraft."
  AST_anti_air_equipment_1:0 "Oerlikon 20mm AA cannon"
  AST_anti_air_equipment_1_short:0  "Oerlikon 20mm"
  AST_anti_air_equipment_1_desc:0 "Anti-air artillery is primarily designed to shoot down hostile planes, although the rapid fire cannons can also be effective against ground targets."
  AST_anti_air_equipment_2:0 "Polsten 20mm"
  AST_anti_air_equipment_2_desc:0 "Anti-air guns with longer cartridges and barrels, able to target high-flying aircraft."
  AST_anti_air_equipment_3:0 "Bofors 40mm"
- AST_anti_air_equipment_3_desc:0 "An advanced mobile flak gun with greater reach and firing capacity, to combat even the fastest and highest-flying enemy aircraft." 
+ AST_anti_air_equipment_3_desc:0 "An advanced mobile flak gun with greater reach and firing capacity, to combat even the fastest and highest-flying enemy aircraft."
 BUR_anti_air_equipment_1:0 "Oerlikon 20mm AA cannon"
 BUR_anti_air_equipment_1_short:0  "Oerlikon 20mm"
 BUR_anti_air_equipment_1_desc:0 "Anti-air artillery is primarily designed to shoot down hostile planes, although the rapid fire cannons can also be effective against ground targets."
@@ -971,7 +971,7 @@ BUR_anti_air_equipment_2_short:0  "Polsten 20mm"
 BUR_anti_air_equipment_2_desc:0 "Anti-air guns with longer cartridges and barrels, able to target high-flying aircraft."
 BUR_anti_air_equipment_3:0 "Bofors 40mm"
 BUR_anti_air_equipment_3_short:0 "Bofors 40mm"
-BUR_anti_air_equipment_3_desc:0 "An advanced mobile flak gun with greater reach and firing capacity, to combat even the fastest and highest-flying enemy aircraft." 
+BUR_anti_air_equipment_3_desc:0 "An advanced mobile flak gun with greater reach and firing capacity, to combat even the fastest and highest-flying enemy aircraft."
 CAN_anti_air_equipment_1:0 "Oerlikon 20mm AA cannon"
 CAN_anti_air_equipment_1_short:0  "Oerlikon 20mm"
 CAN_anti_air_equipment_1_desc:0 "Anti-air artillery is primarily designed to shoot down hostile planes, although the rapid fire cannons can also be effective against ground targets."
@@ -980,7 +980,7 @@ CAN_anti_air_equipment_2_short:0  "Polsten 20mm"
 CAN_anti_air_equipment_2_desc:0 "Anti-air guns with longer cartridges and barrels, able to target high-flying aircraft."
 CAN_anti_air_equipment_3:0 "Bofors 40mm"
 CAN_anti_air_equipment_3_short:0 "Bofors 40mm"
-CAN_anti_air_equipment_3_desc:0 "An advanced mobile flak gun with greater reach and firing capacity, to combat even the fastest and highest-flying enemy aircraft." 
+CAN_anti_air_equipment_3_desc:0 "An advanced mobile flak gun with greater reach and firing capacity, to combat even the fastest and highest-flying enemy aircraft."
 NZL_anti_air_equipment_1:0 "Oerlikon 20mm AA cannon"
 NZL_anti_air_equipment_1_short:0  "Oerlikon 20mm"
 NZL_anti_air_equipment_1_desc:0 "Anti-air artillery is primarily designed to shoot down hostile planes, although the rapid fire cannons can also be effective against ground targets."
@@ -989,7 +989,7 @@ NZL_anti_air_equipment_2_short:0 "Polsten 20mm"
 NZL_anti_air_equipment_2_desc:0 "Anti-air guns with longer cartridges and barrels, able to target high-flying aircraft."
 NZL_anti_air_equipment_3:0 "Bofors 40mm"
 NZL_anti_air_equipment_3_short:0 "Bofors 40mm"
-NZL_anti_air_equipment_3_desc:0 "An advanced mobile flak gun with greater reach and firing capacity, to combat even the fastest and highest-flying enemy aircraft." 
+NZL_anti_air_equipment_3_desc:0 "An advanced mobile flak gun with greater reach and firing capacity, to combat even the fastest and highest-flying enemy aircraft."
 RAJ_anti_air_equipment_1:0 "Oerlikon 20mm AA cannon"
 RAJ_anti_air_equipment_1_short:0  "Oerlikon 20mm"
 RAJ_anti_air_equipment_1_desc:0 "Anti-air artillery is primarily designed to shoot down hostile planes, although the rapid fire cannons can also be effective against ground targets."
@@ -998,7 +998,7 @@ RAJ_anti_air_equipment_2_short:0  "Polsten 20mm"
 RAJ_anti_air_equipment_2_desc:0 "Anti-air guns with longer cartridges and barrels, able to target high-flying aircraft."
 RAJ_anti_air_equipment_3:0 "Bofors 40mm"
 RAJ_anti_air_equipment_3_short:0 "Bofors 40mm"
-RAJ_anti_air_equipment_3_desc:0 "An advanced mobile flak gun with greater reach and firing capacity, to combat even the fastest and highest-flying enemy aircraft." 
+RAJ_anti_air_equipment_3_desc:0 "An advanced mobile flak gun with greater reach and firing capacity, to combat even the fastest and highest-flying enemy aircraft."
 SAF_anti_air_equipment_1:0 "Oerlikon 20mm AA cannon"
 SAF_anti_air_equipment_1_short:0  "Oerlikon 20mm"
 SAF_anti_air_equipment_1_desc:0 "Anti-air artillery is primarily designed to shoot down hostile planes, although the rapid fire cannons can also be effective against ground targets."
@@ -1007,7 +1007,7 @@ SAF_anti_air_equipment_2_short:0  "Polsten 20mm"
 SAF_anti_air_equipment_2_desc:0 "Anti-air guns with longer cartridges and barrels, able to target high-flying aircraft."
 SAF_anti_air_equipment_3:0 "Bofors 40mm"
 SAF_anti_air_equipment_3_short:0  "Bofors 40mm"
-SAF_anti_air_equipment_3_desc:0 "An advanced mobile flak gun with greater reach and firing capacity, to combat even the fastest and highest-flying enemy aircraft." 
+SAF_anti_air_equipment_3_desc:0 "An advanced mobile flak gun with greater reach and firing capacity, to combat even the fastest and highest-flying enemy aircraft."
  ######## UK/Commonwealth AT
  ENG_handheld_at_equipment_0:0 "Rifle, Anti-Tank, .55in, Boys rifle + mines"
  ENG_handheld_at_equipment_0_short:0 "Boys AT Rifle"
@@ -1210,7 +1210,7 @@ SAF_HVanti_air_equipment_3_desc:0 "Combining different kinds of new ammunition t
  ENG_recovery_tank_equipment_0_short:0 "Centaur ARV"
  ENG_heavy_tank_equipment_1:0 "Vickers A1E1 'Independent'"
  ENG_heavy_tank_equipment_1_short:0 "Vickers"
- 
+
  ENG_british_light_tank_equipment_1:0 "Vickers Light Mk.VI"
  CAN_british_light_tank_equipment_1:0 "Vickers Light Mk.VI"
  AST_british_light_tank_equipment_1:0 "Vickers Light Mk.VI"
@@ -1502,7 +1502,7 @@ SAF_HVanti_air_equipment_3_desc:0 "Combining different kinds of new ammunition t
  RAJ_churchill_tank_art_equipment_1:0 "Churchill Mk.V"
  churchill_tank_art_equipment_1:0 "Heavy Close Support Tank"
  churchill_tank_art_equipment_1_short:0 "Churchill Mk.V"
- churchill_tank_art_equipment_1_desc:0 "Unit Type: Close Support Heavy Tank\n\n The Churchill Mk V was equipped with a close support QF 95mm howitzer inside a cast turret. About 240 of these vehicles were produced.\n\nObsolete Churchill Mk.III can be converted to Mk. Vs."  
+ churchill_tank_art_equipment_1_desc:0 "Unit Type: Close Support Heavy Tank\n\n The Churchill Mk V was equipped with a close support QF 95mm howitzer inside a cast turret. About 240 of these vehicles were produced.\n\nObsolete Churchill Mk.III can be converted to Mk. Vs."
  ENG_churchill_tank_amph_equipment_1:0 "Churchill Mk.I (Amph.)"
  CAN_churchill_tank_amph_equipment_1:0 "Churchill Mk.I (Amph.)"
  AST_churchill_tank_amph_equipment_1:0 "Churchill Mk.I (Amph.)"
@@ -1511,7 +1511,7 @@ SAF_HVanti_air_equipment_3_desc:0 "Combining different kinds of new ammunition t
  RAJ_churchill_tank_amph_equipment_1:0 "Churchill Mk.I (Amph.)"
  churchill_tank_amph_equipment_1:0 "Heavy Amphibious Tank"
  churchill_tank_amph_equipment_1_short:0 "Churchill Mk.I"
- churchill_tank_amph_equipment_1_desc:0 "Unit Type: Heavy Amphibious Tank\n\n The Churchill Mk I was fitted with a Duplex Drive or Donald Duck flotation device to allow tanks to be amphibious. The tank saw its trial by fire at the Dieppe Raid.\n\nObsolete Churchill Mk.I can be converted to Mk.I Amphibious."  
+ churchill_tank_amph_equipment_1_desc:0 "Unit Type: Heavy Amphibious Tank\n\n The Churchill Mk I was fitted with a Duplex Drive or Donald Duck flotation device to allow tanks to be amphibious. The tank saw its trial by fire at the Dieppe Raid.\n\nObsolete Churchill Mk.I can be converted to Mk.I Amphibious."
  ENG_churchill_tank_amph_equipment_2:0 "Churchill Mk.III (Amph.)"
  CAN_churchill_tank_amph_equipment_2:0 "Churchill Mk.III (Amph.)"
  AST_churchill_tank_amph_equipment_2:0 "Churchill Mk.III (Amph.)"
@@ -1520,7 +1520,7 @@ SAF_HVanti_air_equipment_3_desc:0 "Combining different kinds of new ammunition t
  RAJ_churchill_tank_amph_equipment_2:0 "Churchill Mk.III (Amph.)"
  churchill_tank_amph_equipment_2:0 "Heavy Amphibious Tank"
  churchill_tank_amph_equipment_2_short:0 "Churchill Mk.III"
- churchill_tank_amph_equipment_2_desc:0 "Unit Type: Heavy Amphibious Tank\n\n The Churchill Mk III was fitted with a Duplex Drive or Donald Duck flotation device to allow tanks to be amphibious. The tank saw its trial by fire at the Dieppe Raid.\n\nObsolete Churchill Mk.III can be converted to Mk.III Amphibious."  
+ churchill_tank_amph_equipment_2_desc:0 "Unit Type: Heavy Amphibious Tank\n\n The Churchill Mk III was fitted with a Duplex Drive or Donald Duck flotation device to allow tanks to be amphibious. The tank saw its trial by fire at the Dieppe Raid.\n\nObsolete Churchill Mk.III can be converted to Mk.III Amphibious."
  ENG_churchill_tank_equipment_3:0 "Churchill Mk.VII"
  CAN_churchill_tank_equipment_3:0 "Churchill Mk.VII"
  AST_churchill_tank_equipment_3:0 "Churchill Mk.VII"
@@ -1613,7 +1613,7 @@ SAF_HVanti_air_equipment_3_desc:0 "Combining different kinds of new ammunition t
  firefly_equipment_1:0 "Medium Tank"
  firefly_equipment_1_short:0 "Sherman Firefly"
  firefly_equipment_1_desc:0 "Unit Type: Medium Tank\n\n The Sherman Firefly was based on the United States Army’s M4 medium tank. The tank received a new weapon, the QF 17-pounder, which had proved an effective defensive weapon. The Firefly was intended as a stopgap until British designs like the Archer and Challenger could be completed, however the Sherman Firefly was soon mass produced.\n\nObsolete M4A3s can be converted to Sherman Fireflys."
- 
+
  tech_sherman_firefly_equipment_1:0 "Sherman Firefly Conversion"
  tech_sherman_firefly_equipment_1_short:0 "Sherman Firefly"
  tech_sherman_firefly_equipment_1_desc:0 ""
@@ -1682,7 +1682,7 @@ SAF_HVanti_air_equipment_3_desc:0 "Combining different kinds of new ammunition t
  NZL_mechanized_equipment_3:0 "Windsor Carrier LP"
  NZL_mechanized_equipment_3_short:0 "Windsor Carrier"
  ######### Infantry Equipment
- 
+
  ENG_infantry_equipment_0:0 "Pattern 1914 Enfield"
  ENG_infantry_equipment_0_short:0 "Pattern 1914 Enfield"
  ENG_infantry_equipment_1:0 "Lee-Enfield No.1 Mk.III"
@@ -1740,7 +1740,7 @@ SAF_HVanti_air_equipment_3_desc:0 "Combining different kinds of new ammunition t
  AST_garrison_equipment_0:0 "Garrison Maintenance Equipment"
  AST_garrison_equipment_0_short:0 "Garrison Equipment (Pattern 1914)"
  RAJ_garrison_equipment_0:0 "Garrison Maintenance Equipment"
- RAJ_garrison_equipment_0_short:0 "Garrison Equipment (Pattern 1914)" 
+ RAJ_garrison_equipment_0_short:0 "Garrison Equipment (Pattern 1914)"
 
  ENG_HMG_equipment_0:0 "Vickers Medium Machine Gun"
  ENG_HMG_equipment_0_desc:0 "$HMG_equipment_desc$"
@@ -1818,8 +1818,8 @@ SAF_HVanti_air_equipment_3_desc:0 "Combining different kinds of new ammunition t
  BUR_HMG_equipment_2_short:0 "Bren Gun Mk 2"
  BUR_HMG_equipment_3:0 "Bren Gun Mk 3"
  BUR_HMG_equipment_3_desc:0 "$HMG_equipment_desc$"
- BUR_HMG_equipment_3_short:0 "Bren Gun Mk 3" 
- 
+ BUR_HMG_equipment_3_short:0 "Bren Gun Mk 3"
+
  ENG_mortar_equipment_0:0 "Ordnance SBML 2-inch (51mm)"
  ENG_mortar_equipment_0_desc:0 "Mortars are the primary explosive support weapon in the platoon. Where larger artillery pieces maybe too cumbersome for flexible tactical deployment, the mortar can provide organic fire support to nearby soldiers. The high arcing trajectory of mortar shells make them ideal for landing in trenches, striking the vulnerable tops of buildings, or bypassing walls"
  ENG_mortar_equipment_0_short:0 "2-inch"
@@ -1834,11 +1834,11 @@ SAF_HVanti_air_equipment_3_desc:0 "Combining different kinds of new ammunition t
  ENG_mortar_equipment_3_short:0 "5-inch"
  ENG_infantrygun_equipment_0:0 "Ordnance QF 18-pounder Mk II"
  ENG_infantrygun_equipment_0_short:0 "QF 18-pounder Mk II"
- 
+
  ENG_infantrygun_equipment_1:0 "Ordnance QF 18-pounder Mk IV"
  ENG_infantrygun_equipment_1_short:0 "QF 18-pounder Mk IV"
- 
- 
+
+
  BUR_mortar_equipment_0:0 "Ordnance SBML 2-inch (51mm)"
  BUR_mortar_equipment_0_desc:0 "Mortars are the primary explosive support weapon in the platoon. Where larger artillery pieces maybe too cumbersome for flexible tactical deployment, the mortar can provide organic fire support to nearby soldiers. The high arcing trajectory of mortar shells make them ideal for landing in trenches, striking the vulnerable tops of buildings, or bypassing walls"
  BUR_mortar_equipment_0_short:0 "2-inch"
@@ -1853,11 +1853,11 @@ SAF_HVanti_air_equipment_3_desc:0 "Combining different kinds of new ammunition t
  BUR_mortar_equipment_3_short:0 "5-inch"
  BUR_infantrygun_equipment_0:0 "Ordnance QF 18-pounder Mk II"
  BUR_infantrygun_equipment_0_short:0 "QF 18-pounder Mk II"
- 
+
  BUR_infantrygun_equipment_1:0 "Ordnance QF 18-pounder Mk IV"
  BUR_infantrygun_equipment_1_short:0 "QF 18-pounder Mk IV"
- 
- 
+
+
  AST_mortar_equipment_0:0 "Ordnance SBML 2-inch (51mm)"
  AST_mortar_equipment_0_desc:0 "Mortars are the primary explosive support weapon in the platoon. Where larger artillery pieces maybe too cumbersome for flexible tactical deployment, the mortar can provide organic fire support to nearby soldiers. The high arcing trajectory of mortar shells make them ideal for landing in trenches, striking the vulnerable tops of buildings, or bypassing walls"
  AST_mortar_equipment_0_short:0 "2-inch"
@@ -1872,11 +1872,11 @@ SAF_HVanti_air_equipment_3_desc:0 "Combining different kinds of new ammunition t
  AST_mortar_equipment_3_short:0 "5-inch"
  AST_infantrygun_equipment_0:0 "Ordnance QF 18-pounder Mk II"
  AST_infantrygun_equipment_0_short:0 "QF 18-pounder Mk II"
- 
+
  AST_infantrygun_equipment_1:0 "Ordnance QF 18-pounder Mk IV"
  AST_infantrygun_equipment_1_short:0 "QF 18-pounder Mk IV"
- 
- 
+
+
  CAN_mortar_equipment_0:0 "Ordnance SBML 2-inch (51mm)"
  CAN_mortar_equipment_0_desc:0 "Mortars are the primary explosive support weapon in the platoon. Where larger artillery pieces maybe too cumbersome for flexible tactical deployment, the mortar can provide organic fire support to nearby soldiers. The high arcing trajectory of mortar shells make them ideal for landing in trenches, striking the vulnerable tops of buildings, or bypassing walls"
  CAN_mortar_equipment_0_short:0 "2-inch"
@@ -1891,11 +1891,11 @@ SAF_HVanti_air_equipment_3_desc:0 "Combining different kinds of new ammunition t
  CAN_mortar_equipment_3_short:0 "5-inch"
  CAN_infantrygun_equipment_0:0 "Ordnance QF 18-pounder Mk II"
  CAN_infantrygun_equipment_0_short:0 "QF 18-pounder Mk II"
- 
+
  CAN_infantrygun_equipment_1:0 "Ordnance QF 18-pounder Mk IV"
  CAN_infantrygun_equipment_1_short:0 "QF 18-pounder Mk IV"
- 
- 
+
+
  NZL_mortar_equipment_0:0 "Ordnance SBML 2-inch (51mm)"
  NZL_mortar_equipment_0_desc:0 "Mortars are the primary explosive support weapon in the platoon. Where larger artillery pieces maybe too cumbersome for flexible tactical deployment, the mortar can provide organic fire support to nearby soldiers. The high arcing trajectory of mortar shells make them ideal for landing in trenches, striking the vulnerable tops of buildings, or bypassing walls"
  NZL_mortar_equipment_0_short:0 "2-inch"
@@ -1910,11 +1910,11 @@ SAF_HVanti_air_equipment_3_desc:0 "Combining different kinds of new ammunition t
  NZL_mortar_equipment_3_short:0 "5-inch"
  NZL_infantrygun_equipment_0:0 "Ordnance QF 18-pounder Mk II"
  NZL_infantrygun_equipment_0_short:0 "QF 18-pounder Mk II"
- 
+
  NZL_infantrygun_equipment_1:0 "Ordnance QF 18-pounder Mk IV"
  NZL_infantrygun_equipment_1_short:0 "QF 18-pounder Mk IV"
- 
- 
+
+
  RAJ_mortar_equipment_0:0 "Ordnance SBML 2-inch (51mm)"
  RAJ_mortar_equipment_0_desc:0 "Mortars are the primary explosive support weapon in the platoon. Where larger artillery pieces maybe too cumbersome for flexible tactical deployment, the mortar can provide organic fire support to nearby soldiers. The high arcing trajectory of mortar shells make them ideal for landing in trenches, striking the vulnerable tops of buildings, or bypassing walls"
  RAJ_mortar_equipment_0_short:0 "2-inch"
@@ -1929,11 +1929,11 @@ SAF_HVanti_air_equipment_3_desc:0 "Combining different kinds of new ammunition t
  RAJ_mortar_equipment_3_short:0 "5-inch"
  RAJ_infantrygun_equipment_0:0 "Ordnance QF 18-pounder Mk II"
  RAJ_infantrygun_equipment_0_short:0 "QF 18-pounder Mk II"
- 
+
  RAJ_infantrygun_equipment_1:0 "Ordnance QF 18-pounder Mk IV"
  RAJ_infantrygun_equipment_1_short:0 "QF 18-pounder Mk IV"
- 
- 
+
+
  SAF_mortar_equipment_0:0 "Ordnance SBML 2-inch (51mm)"
  SAF_mortar_equipment_0_desc:0 "Mortars are the primary explosive support weapon in the platoon. Where larger artillery pieces maybe too cumbersome for flexible tactical deployment, the mortar can provide organic fire support to nearby soldiers. The high arcing trajectory of mortar shells make them ideal for landing in trenches, striking the vulnerable tops of buildings, or bypassing walls"
  SAF_mortar_equipment_0_short:0 "2-inch"
@@ -1948,12 +1948,12 @@ SAF_HVanti_air_equipment_3_desc:0 "Combining different kinds of new ammunition t
  SAF_mortar_equipment_3_short:0 "5-inch"
  SAF_infantrygun_equipment_0:0 "Ordnance QF 18-pounder Mk II"
  SAF_infantrygun_equipment_0_short:0 "QF 18-pounder Mk II"
- 
+
  SAF_infantrygun_equipment_1:0 "Ordnance QF 18-pounder Mk IV"
  SAF_infantrygun_equipment_1_short:0 "QF 18-pounder Mk IV"
- 
- 
- 
+
+
+
 
  ## Quebec new equipment
  QUE_motorized_equipment_1:0 "Canadian Military Pattern"
@@ -1968,7 +1968,7 @@ SAF_HVanti_air_equipment_3_desc:0 "Combining different kinds of new ammunition t
  QUE_mechanized_equipment_3:0 "Ram Kangaroo"
  QUE_mechanized_equipment_3_short:0 "Kangaroo"
  QUE_mechanized_equipment_3_desc:0 "An armoured personnel carrier conversion of the Ram tank. So successful it started to be adopted by all Commonwealth forces."
- 
+
  QUE_fighter_equipment_1933:0 "Grumman Goblin"
  QUE_fighter_equipment_1933_short:0 "Goblin"
  QUE_fighter_equipment_1933_desc:0 "The Grumman Goblin or G-5 was produced by the Canadian Car & Foundry Co under license and was pressed into Canadian service under the designation Goblin I."
@@ -2099,8 +2099,8 @@ NZL_cavalry_tank_equipment_0:0 "Schofield Mk.II"
 NZL_cavalry_tank_equipment_0_short:0 "Schofield II"
 NZL_cavalry_tank_equipment_0_desc:0 "This is a further rework of the stopgap prototype, with an improved suspension and a 2 pdr main gun. Other than it's speed and main gun, the design was in all other respects mediocre, but would have been better than no tank at all."
 
- ## Newfoundland 
- 
+ ## Newfoundland
+
  # Air
  NEW_fighter_equipment_1933:0 "Gloster Gladiator"
  NEW_fighter_equipment_1933_short:0 "Gladiator"
@@ -2224,7 +2224,7 @@ NZL_cavalry_tank_equipment_0_desc:0 "This is a further rework of the stopgap pro
  NEW_carrier_3:0 "Illustrious Class"
  NEW_carrier_3_desc:0 "The Illustrious class was designed within the restrictions of the Second London Naval Treaty of 1936, which limited carrier size to an upper limit of 23,000 tons. She was the first British carrier to have an armored flight deck, which reduced its air group size. Heavy armor and AA weaponry provided a strong defense for the ships, while powerful engines and a large fuel store gave the ships long operational range."
  NEW_carrier_4:0 "Implacable Class"
- NEW_carrier_4_desc:0 "The Implacable-class aircraft carriers were ordered under the 1938 Naval Program and were essentially improved versions of the earlier Illustrious class. The war and the shift of priority to smaller vessels for convoy protection duties in the early and middle stages of the war slowed the constriction of these vessels. They were larger vessels able to carry more planes while maintaining thick armor on both the hull and flight deck. More powerful engines gave it greater speed and operational range compared to the Illustrious class." 
+ NEW_carrier_4_desc:0 "The Implacable-class aircraft carriers were ordered under the 1938 Naval Program and were essentially improved versions of the earlier Illustrious class. The war and the shift of priority to smaller vessels for convoy protection duties in the early and middle stages of the war slowed the constriction of these vessels. They were larger vessels able to carry more planes while maintaining thick armor on both the hull and flight deck. More powerful engines gave it greater speed and operational range compared to the Illustrious class."
 
  ### Royal Air Arms general tree ###
  ##English Air ##
@@ -2821,7 +2821,7 @@ NZL_cavalry_tank_equipment_0_desc:0 "This is a further rework of the stopgap pro
  sea_mosquito_equipment_1_short:0 "Sea Mosquito Carrier Bomber"
  sea_mosquito_equipment_1_desc:0 "Naval bombers are designed to sink enemy ships. Carrier naval bombers have been modified or designed to operate from aircraft carriers."
  subtech_sea_mosquito_equipment_1:0 "De Havilland Sea Mosquito"
- 
+
  tech_vickers_valentia_transport_equipment_1:0 "Vickers Type 264 Valentia"
  vickers_valentia_transport_equipment_1:0 "Vickers Type 264 Valentia"
  vickers_valentia_transport_equipment_1_short:0 "Valentia Transport"
@@ -2858,7 +2858,7 @@ NZL_cavalry_tank_equipment_0_desc:0 "This is a further rework of the stopgap pro
  avro_lancastrian_transport_equipment_1:0 "Avro Lancastrian"
  avro_lancastrian_transport_equipment_1_short:0 "Lancastrian Transport"
  avro_lancastrian_transport_equipment_1_desc:0 "Unit Type: Transport Plan (represents several aircraft)\n\n The Avro Lancastrian was a passenger and mail transport derived from the Avro Lancaster heavy bomber. The plane was stripped of armor and defensive gun turrets were replaced with streamlined metal fairings. Initially the aircraft was converted from old Lancasters, however later variants were new constructions. When used as a military transport the Lancastrian could carry nine to thirteen soldiers depending on variant."
- 
+
  tech_hawker_audax_scout_equipment_1:0 "Hawker Audax"
  hawker_audax_scout_equipment_1:0 "Hawker Audax (Recon)"
  hawker_audax_scout_equipment_1_short:0 "Audax Recon"
@@ -2891,7 +2891,7 @@ NZL_cavalry_tank_equipment_0_desc:0 "This is a further rework of the stopgap pro
  spitfire_scout_equipment_2:0 "Supermarine Spitfire Mk XIX (Recon)"
  spitfire_scout_equipment_2_short:0 "Spitfire PR Mk XIX Recon"
  spitfire_scout_equipment_2_desc:0 "Unit Type: Recon Aircraft\n\n The Spitfire PR Mk XIX was a photo reconnaissance variant which combined the features of the Mk XI with the Griffon engine of the Mk XIV. The aircraft received a pressurized cabin and fuel capacity was increased to 256-gallons, three-and-a-half-times that of the original Spitfire Mk I. The Spitfire PR Mk XIX was used up until 1963, when it was used as a trial for the English Electric Lightning to determine the jet-fighters best approach to handling P-51 Mustangs employed by the Indonesian conflict.\n\nObsolete Mk XIV and XIVes can be converted into PR Mk XIX."
- 
+
  CAN_fighter_equipment_1933:0 "Gloster Gladiator"
  AST_fighter_equipment_1933:0 "Gloster Gladiator"
  NZL_fighter_equipment_1933:0 "Gloster Gladiator"
@@ -3552,8 +3552,8 @@ NZL_cavalry_tank_equipment_0_desc:0 "This is a further rework of the stopgap pro
  CAN_destroyer_1:0 "River Class"
  CAN_destroyer_1_desc:0 "The River class destroyers were an assortment of vessels and adaptations from Royal Navy A, C, D, E, F, G, and H class destroyers."
  #CAN_destroyer_1b: "River Class"
- CAN_destroyer_2:0 "Tribal Class" 
- CAN_destroyer_2_desc:0 "Designed by the Royal Navy to counter the threat of new Japanese, Italian, and German destroyers. In 1940 the Canadian government placed an order for four Tribal Class destroyers from British shipyards which were completed in 1942/43. In 1942 four more destroyers were ordered from Canadian shipyards but were not completed until after the War." 
+ CAN_destroyer_2:0 "Tribal Class"
+ CAN_destroyer_2_desc:0 "Designed by the Royal Navy to counter the threat of new Japanese, Italian, and German destroyers. In 1940 the Canadian government placed an order for four Tribal Class destroyers from British shipyards which were completed in 1942/43. In 1942 four more destroyers were ordered from Canadian shipyards but were not completed until after the War."
  CAN_destroyer_3:0 "U/V Class"
  CAN_destroyer_3_desc:0 "The U/V class was a class of sixteen destroyers built under the 'War Emergency Programme' by the Royal Navy in 1942/43. In February/ March of 1944 HMS Vixen and HMS Valentine were transferred to the Royal Canadian Navy and they were renamed them HMCS Algonquin and HMCS Sioux, respectively."
  CAN_destroyer_4:0 "Battle Class"
@@ -3829,4 +3829,4 @@ NZL_cavalry_tank_equipment_0_desc:0 "This is a further rework of the stopgap pro
  SAF_carrier_3_desc:0 "The Illustrious class was designed within the restrictions of the Second London Naval Treaty of 1936, which limited carrier size to an upper limit of 23,000 tons. She was the first British carrier to have an armored flight deck, which reduced its air group size. Heavy armor and AA weaponry provided a strong defense for the ships, while powerful engines and a large fuel store gave the ships long operational range. "
  SAF_carrier_4:0 "Implacable Class"
  SAF_carrier_4_desc:0 "The Implacable-class aircraft carriers were ordered under the 1938 Naval Program and were essentially improved versions of the earlier Illustrious class. The war and the shift of priority to smaller vessels for convoy protection duties in the early and middle stages of the war slowed the constriction of these vessels. They were larger vessels able to carry more planes while maintaining thick armor on both the hull and flight deck. More powerful engines gave it greater speed and operational range compared to the Illustrious class."
- ## EOF ##
+ ### EOF ###

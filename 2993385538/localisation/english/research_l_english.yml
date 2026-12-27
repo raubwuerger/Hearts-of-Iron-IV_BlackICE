@@ -15,8 +15,10 @@
  RESEARCH_RESEARCH:0 "Research"
  RESEARCH_TAB_SLOTS: "Research Slots"
  RESEARCH_TAB_FACILITIES: "Experimental Facilities"
+ RESEARCH_FOLDER_TAB_CYCLE_TOOLTIP: "£GFX_ctrl  + £GFX_tab: Cycle to the next tab.\n£GFX_shift  + £GFX_tab : Cycle to the previous tab.\n\n£GFX_tab : Cycle to the next Research Slot"
+ RESEARCH_FOLDER_TAB_KEY_TOOLTIP: "£GFX_$KEY$ : Jump to this tab."
  RESEARCH_SHARING_VALUE_SCIENTISTS: "$VALUE|H1%$"
- RESEARCH_DONE:0 "Researched"
+ RESEARCH_DONE:0 ""
  RESEARCH_TIME_TO_COMPLETE:0 "Research time: $TIME|H$"
  RESEARCH_IDEA_BONUS_ENTRY:0 "$IDEA$: $FACTOR|G=0%$"
  RESEARCH_IDEA_PENALTY_ENTRY:0 "$IDEA$: $FACTOR|R=0%$"
@@ -32,7 +34,7 @@
  RESEARCH_YEAR_AHEAD_PENALTY_NO_VALUE:0 "§RTechnology is $YEARS|2$ years ahead of time. The more ahead it is, the bigger the time penalty.§!"
  RESEARCH_YEAR_AHEAD_PENALTY:1 "§RTechnology is $YEARS|2$ years ahead of time (+$VALUE|%0$). The penalty will decrease over time.§!"
  RESEARCH_YEAR_AHEAD_PENALTY_RED:2 "§RTechnology is $YEARS|2$ years ahead of time (+$VALUE|%0$), but the ahead of time penalty have been reduced by $REDUCED_YEARS|.1$ years (+$RED|%0$) due to national focuses. The penalty will decrease over time.§!"
- RESEARCH_TECH_UNUSED:1 "§GClick to research§!\nWithin 30 days, you can choose a new area to research without loss of research time."
+ RESEARCH_TECH_UNUSED:1 "§GClick§! to open the §YResearch Trees§!"
  RESEARCH_NO_LONGER_AVAILABLE:0 "$RESEARCH|H$\n§RNo longer available - Will be removed next day§!"
  RESEARCH_EQUIPMENT_HEADER:0 "Equipment"
  RESEARCH_UPGRADES_HEADER:0 "Upgrades"
@@ -42,7 +44,7 @@
  RESEARCH_UNLOCKS_BUILDINGS_HEADER:0 "§TEnables Building: $BUILDINGS$§!"
  RESEARCH_UNLOCKS_SUBUNITS_HEADER:0 "§TEnables Unit: $SUBUNITS$§!"
  RESEARCH_UNLOCKS_TACTICS_HEADER:0 "§TEnables Tactic: $TACTICS$§!"
- RESEARCH_MODIFIERS_HEADER:0 "Global stats"
+ RESEARCH_MODIFIERS_HEADER:0 ""
  RESEARCH_MESSAGE_UNLOCKED_TITLE:0 "Research Finished!"
  RESEARCH_MESSAGE_UNLOCKED_DESC:0 "Our country has completed research into $NAME|Y$.\n $DESC$"
  RESEARCH_INSTANT_DESC:0 "Research is instant when changing the tree with more than one technology researched in the current tree."
@@ -79,6 +81,7 @@
  industry_folder_desc:0 "Industry and production development"
  electronics_folder:0 "Engineering and Advanced Tech"
  electronics_folder_desc:0 "Engineering, radar, encryption and advanced tech research"
+ nuclear_folder: "Nuclear Tech"
  secret_weapons_folder:0 "Secret Weapons"
  secret_weapons_folder_desc:0 "Wonder weapons, the product of mad science"
  mobile_warfare:0 "Mobile Warfare"
@@ -746,7 +749,7 @@
  artillery_radio_desc:0 "Provinding the artillery with radio the artillery can support the attacking/defending even better and faster with coordinated fires."
  ### GERMANY ###
  tech_panzer_i:0 "German Panzer"
- tech_panzer_i_desc:0 "In 1933 the German military issued a requirement for a light armored vehicle that could be used for training. Krupp's design won, and it was designated as a "industrial tractor" to conceal its true purpose. Production began in 1934. Originally intended to serve as a training vehicle, the Panzer I was lightly armored and armed only with a machine gun. However, it was used in frontline divisions in the invasion of Poland and the Battle of France due to the shortage of better tanks. By the end of 1941, it had been phased out of service, although the command model remained in service longer. Its chassis continued to be used in other roles, such as carrying ammunition, or as a self-propelled anti-tank gun."
+ tech_panzer_i_desc:0 "In 1933 the German military issued a requirement for a light armored vehicle that could be used for training. Krupp's design won, and it was designated as a \"industrial tractor\" to conceal its true purpose. Production began in 1934. Originally intended to serve as a training vehicle, the Panzer I was lightly armored and armed only with a machine gun. However, it was used in frontline divisions in the invasion of Poland and the Battle of France due to the shortage of better tanks. By the end of 1941, it had been phased out of service, although the command model remained in service longer. Its chassis continued to be used in other roles, such as carrying ammunition, or as a self-propelled anti-tank gun."
  tech_panzer_iii_a:0 "PzKpfw.III Ausf. a"
  tech_panzer_iii_a_desc:0 ""
  tech_panzer_iii_b:0 "PzKpfw.III Ausf. b/c"
@@ -762,7 +765,7 @@
  tech_panzer_iii_m:0 "PzKpfw.III Ausf. M"
  tech_panzer_iii_m_desc:0 ""
  ss_panzer_I_tech:0 "SS Panzer I"
- ss_panzer_I_tech_desc:0 "In 1933 the German military issued a requirement for a light armored vehicle that could be used for training. Krupp's design won, and it was designated as a "industrial tractor" to conceal its true purpose. Production began in 1934. Originally intended to serve as a training vehicle, the Panzer I was lightly armored and armed only with a machine gun. However, it was used in frontline divisions in the invasion of Poland and the Battle of France due to the shortage of better tanks. By the end of 1941, it had been phased out of service, although the command model remained in service longer. Its chassis continued to be used in other roles, such as carrying ammunition, or as a self-propelled anti-tank gun."
+ ss_panzer_I_tech_desc:0 "In 1933 the German military issued a requirement for a light armored vehicle that could be used for training. Krupp's design won, and it was designated as a \"industrial tractor\" to conceal its true purpose. Production began in 1934. Originally intended to serve as a training vehicle, the Panzer I was lightly armored and armed only with a machine gun. However, it was used in frontline divisions in the invasion of Poland and the Battle of France due to the shortage of better tanks. By the end of 1941, it had been phased out of service, although the command model remained in service longer. Its chassis continued to be used in other roles, such as carrying ammunition, or as a self-propelled anti-tank gun."
  ss_panzer_II_tech:0 "PzKpfw.II Ausf. a/b"
  ss_panzer_II_tech_desc:0 ""
  FOREIGN_ARMOR_DESC:0 "As the stockpile of enemy armored vehicles goes up our Army Command requests them to be sent to the Front. Our Engineers will convert Foreign Tanks automatically, but completely Reverse - Engineering Foreign Armor is costly, thus replacing losses can be an issue if we cant capture more.\n\n\n\n"
@@ -831,7 +834,7 @@
  tech_cav_tanks3:0 "Mid War Cavalry Tanks"
  tech_cav_tanks3_desc:0 ""
  RESEARCH_PROGRESS_DONE:0 "§TResearched time: $WEEKS|H$§!"
- RESEARCH_PROGRESS_COMPACT:0 "§T$DAYS|H$ day(s)§!"
+ RESEARCH_PROGRESS_COMPACT:0 ""
  RESEARCH_PROGRESS_COMPACT_WITH_XP:0 "§T$DAYS|H$ day(s) ($XP_TEXT$)§!"
  RESEARCH_PROGRESS_DAYS: "$NUM|H$"
  RESEARCH_PROGRESS_DAYS_GOOD: "$NUM|G$ £increase_reversed_texticon "
@@ -906,8 +909,8 @@
  ETA_DAYS_WEEKS:0 "§T$DAYS|H$ day(s) and $WEEKS|H$ week(s) out of $COST|H$ day(s) remaining.§!"
  ETA_WEEKS:0 "§T$WEEKS|H$ weeks out of $COST|H$ day(s) remaining.§!"
  ETA_DAYS:0 "§T$DAYS|H$ day(s) out of $COST|H$ day(s) remaining.§!"
- RESEARCH_PROGRESS:0 "§T$PROGRESS|%1H$ finished.§!"
- RESEARCH_IS_BEING_RESEARCHED:0 "Is being researched: "
+ RESEARCH_PROGRESS:0 ""
+ RESEARCH_IS_BEING_RESEARCHED:0 ""
  RESEARCH_HAS_STARTED_RESEARCH:0 "Has been researched before: "
  DAYS_SAVED:0 "§T$DAYS|H$ day(s) out of $MAX|H$ day(s) saved.§!"
  DAYS_SAVED_DESC:0 "§TYou can save a maximum of $MAX|H$ research days per research slot. Assign a technology to use saved research days.§!"
@@ -923,36 +926,36 @@
  MUTUALLY_EXCLUSIVE_TREE:0 "§TThe branches are mutually exclusive. Research can only progress in one of the branches.§!"
  convoy_defense_tree:0 "Convoy Defense Doctrine"
  trade_interdiction_tree:0 "Trade Interdiction Doctrines"
- suicide_craft:0 "Yokosuka MXY7 Ohka"
+ suicide_craft:0 "Suicide Aircraft"
  suicide_craft_desc:0 "Rocket powered kamikaze craft"
  fleet_in_being_tree:0 "Fleet in Being Doctrines"
  raw_materials_folder:0 "Resource Manufacturing"
  raw_materials_folder_desc:0 "Technologies related to Resources."
  RAW_MATERIALS_TITLE:0 "Organics and Minerals"
- 
+
  ## TRM
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
  jet_engine_tt:0 "§CJet Engine§!\n"
  jet_engine_research:2 "£tech_mod Jet Engine Research Speed"
- 
+
  TITLE_ELECTRONIC_SUBTITLE:0 "Electronic Engineering"
  TITLE_EXP_ROCKETS_SUBTITLE:0 "Rockets & Missiles"
  TITLE_ATOMIC_RESEARCH_SUBTITLE:0 "Atomic Research"
@@ -1740,7 +1743,7 @@
  ENABLE_SS_AA_HVY:0 "Enables §YSS Schwer Flak Kompanie§!"
  ENABLE_SS_ART:0 "Enables §YSS Korps Art.-Abt, SS Mot. Korps Art.-Abt§!\nEnables §YSS Art.-Btl., SS Mot Art.-Btl., SS Geb-Art.-Btl.,  SS Mot. Geb-Art.-Btl.§!"
  ENABLE_SS_ART_HVY:0 "Enables §YSS Armee Art.-Abt§!"
- ENABLE_SS_AT:0 "Enables §YSS Anti-Tank Support Batterie§!\nEnables §YSS Anti-Tank(mot.) Support Batterie§!\nEnables §YSS Anti-Tank-Btl."
+ ENABLE_SS_AT:0 "Enables §YSS Anti-Tank Support Batterie§!\nEnables §YSS Anti-Tank(mot.) Support Batterie§!\nEnables §YSS Anti-Tank-Btl.§!"
  ENABLE_SS_AT_HVY:0 "Enables §YSS Schwer Anti-Tank Batterie§!"
  ENABLE_SS_RCT_ART:0 "Enables §YSS Nebelwerfer.-Abt§!"
  ENABLE_SS_MOT_RCT_ART:0 "Enables §YSS Mot. Nebelwerfer-Abt§!"
@@ -1763,7 +1766,7 @@
 
  ## German tanks ##
  tech_panzer_i_equipment_1:0 "Panzer I"
- tech_panzer_i_equipment_1_desc:0 "In 1933 the German military issued a requirement for a light armored vehicle that could be used for training. Krupp's design won, and it was designated as a "industrial tractor" to conceal its true purpose. Production began in 1934. Originally intended to serve as a training vehicle, the Panzer I was lightly armored and armed only with a machine gun. However, it was used in frontline divisions in the invasion of Poland and the Battle of France due to the shortage of better tanks. By the end of 1941, it had been phased out of service, although the command model remained in service longer. Its chassis continued to be used in other roles, such as carrying ammunition, or as a self-propelled anti-tank gun."
+ tech_panzer_i_equipment_1_desc:0 "In 1933 the German military issued a requirement for a light armored vehicle that could be used for training. Krupp's design won, and it was designated as a \"industrial tractor\" to conceal its true purpose. Production began in 1934. Originally intended to serve as a training vehicle, the Panzer I was lightly armored and armed only with a machine gun. However, it was used in frontline divisions in the invasion of Poland and the Battle of France due to the shortage of better tanks. By the end of 1941, it had been phased out of service, although the command model remained in service longer. Its chassis continued to be used in other roles, such as carrying ammunition, or as a self-propelled anti-tank gun."
  tech_panzer_ii_equipment_1:0 "Panzer II A/B"
  tech_panzer_ii_equipment_1_desc:0 "In order to bridge the gap before the arrival of the Panzer III and IV, German military leadership ordered a stopgap vehicle in 1934. After trials the MAN model succeeded and would be known as the Panzer II. Lightly armored and armed only with machine guns and a 20mm autocannon, it was more suited for training and reconnaissance duties than frontline combat. However, it formed the backbone of the German armored divisions in the Battle of France, with about 1,000 in frontline service. The Panzer II would continue to serve in North Africa and the Soviet Union until enough better tanks were available.\nThe Panzer II Ausf A was the first production model, delivered in 1935. Early tests showed that its engine was underpowered, and the Ausf B variant received a more powerful one and thicker frontal armor."
  tech_panzer_ii_equipment_2:0 "Panzer II C"
@@ -1789,7 +1792,7 @@
  tech_panzer_iii_equipment_6:0 "PzKpfw.III Ausf. N"
  tech_panzer_iii_equipment_6_desc:0 ""
  tech_panzer_iv_equipment_1:0 "PzKpfw.IV Ausf. A"
- tech_panzer_iv_equipment_1_desc:0 "The German general and armored warfare theorist Heinz Guderian envisioned that each tank battalion should have three companies of relatively light medium tanks and one company of better armed and armored medium tanks. The latter would eventually become the Panzer IV. Its job was to fight anti-tank gun positions and fortifications, and for this it would be equipped with a low velocity gun designed mainly to fire HE shells. Krupp took over total responsibility of the vehicle and production started in 1936. The Ausf A variant was soon replaced by the Ausf B, which had a more powerful engine, better transmission, a commander's cupola, and more armor. The Ausf C variant introduced more armor.\nThe Panzer IV had the distinction of remaining in production throughout the entire war, and was well known as the "workhorse" of German armored divisions."
+ tech_panzer_iv_equipment_1_desc:0 "The German general and armored warfare theorist Heinz Guderian envisioned that each tank battalion should have three companies of relatively light medium tanks and one company of better armed and armored medium tanks. The latter would eventually become the Panzer IV. Its job was to fight anti-tank gun positions and fortifications, and for this it would be equipped with a low velocity gun designed mainly to fire HE shells. Krupp took over total responsibility of the vehicle and production started in 1936. The Ausf A variant was soon replaced by the Ausf B, which had a more powerful engine, better transmission, a commander's cupola, and more armor. The Ausf C variant introduced more armor.\nThe Panzer IV had the distinction of remaining in production throughout the entire war, and was well known as the \"workhorse\" of German armored divisions."
  tech_panzer_iv_equipment_2:0 "PzKpfw.IV Ausf. D"
  tech_panzer_iv_equipment_2_desc:0 "The Ausf D variant of the Panzer IV was introduced in 1939 and received increased armor on its sides and turret. After the Invasion of Poland, it was decided to increase production of the Panzer IV. A plan to equip some with 50mm anti-tank guns was tested but dropped. Production of the Ausf E version, with even more armor and an improved commander's cupola, began in 1940."
  tech_panzer_iv_equipment_3:0 "PzKpfw.IV Ausf. E"
@@ -1927,7 +1930,7 @@
  tech_ger_ostketten_desc:0 "Panzer winter/low traction tracks enable different tactics to be employed in inclement weather."
  tactic_winterketten:0 "Ostketten"
  tactic_winterketten_desc:0 "Requires a general with winter tactics knowledge. Ostketten is a tactic designed to aid panzers in mud/snow/low traction conditions only."
-  
+
  ## JAPAN ##
  tech_japanese_gw_tank:0 "Imperial Japanese Army Armor"
  tech_japanese_gw_tank_desc:0 ""
@@ -2703,21 +2706,7 @@
  ship_quality_upgrade_desc:0 "While adding cost, better build quality, internal bulkheads and materials used in construction can increase the survivability of our ships"
  amphibious_tank:0 "Amphibious Tank"
  amphibious_tank_desc:0 "Amphibious Tanks are designed to give Marines armored fire support during a beach assault."
- #category_all_subs:0 "All Submarines"
- #category_all_ships:0 "All Ships"
- #category_all_surface_ship:0 "All Surface Ships"
 
- #category_patrol_submarine:0 "All Patrol Submarines"
- #category_long_range_submarine:0 "All Long Range Submarines"
- #category_coastal_submarine:0 "All Coastal Submarines"
-
- #category_all_carrier:0 "All Carriers"
-
- #category_all_destroyer:0 "All Destroyers"
-
- #category_all_cruiser:0 "All Cruisers"
-
- #category_all_battleship:0 "All Battleships"
  #### General
  molotov_cocktails_tech:0 "Molotov Cocktails"
  czech_protectorate_tech:0 "Czech Armor Design Access"
@@ -2775,30 +2764,33 @@
  new_equipment_tt_3:0 "§!"
 
  radio_new_equipment_tt:0 "\nGives the possibility to introduce §YRadio Equipment§! via the §YProduction Tab§! to the following battalions:"
- inf_gun_new_equipment_tt:0 "\nGives the possibility to introduce §YInfantry Guns§!  via the §YProduction Tab§! to the following battalions:"
- HMG_new_equipment_tt:0 "\nGives the possibility to introduce §YHeavy Machine Guns§!  via the §YProduction Tab§! to the following battalions:"
- mech_HMG_new_equipment_tt:0 "\nGives the possibility to introduce §YMechanized Machine Guns§!  via the §YProduction Tab§! to the following battalions:"
- mech_mortar_new_equipment_tt:0 "\nGives the possibility to introduce §YMechanized Mortars§!  via the §YProduction Tab§! to the following battalions:"
- mech_AT_new_equipment_tt:0 "\nGives the possibility to introduce §YMechanized Anti Tank§!  via the §YProduction Tab§! to the following battalions:"
- mech_AA_new_equipment_tt:0 "\nGives the possibility to introduce §YMechanized Anti Air§!  via the §YProduction Tab§! to the following battalions:"
- mortar_new_equipment_tt:0 "\nGives the possibility to introduce §YMortar Equipment§!  via the §YProduction Tab§! to the following battalions:"
- inf_at_new_equipment_tt:0 "\nGives the possibility to introduce §YHandheld Antitank Equipment§!  via the §YProduction Tab§! to the following battalions:"
- plane_spotter_new_equipment_tt:0 "\nGives the possibility to introduce §YArtillery Spotter Planes§!  via the §YProduction Tab§! to the following battalions:"
+ inf_gun_new_equipment_tt:0 "\nGives the possibility to introduce §YInfantry Guns§! via the §YProduction Tab§! to the following battalions:"
+ HMG_new_equipment_tt:0 "\nGives the possibility to introduce §YHeavy Machine Guns§! via the §YProduction Tab§! to the following battalions:"
+ mech_HMG_new_equipment_tt:0 "\nGives the possibility to introduce §YMechanized Machine Guns§! via the §YProduction Tab§! to the following battalions:"
+ mech_mortar_new_equipment_tt:0 "\nGives the possibility to introduce §YMechanized Mortars§! via the §YProduction Tab§! to the following battalions:"
+ mech_AT_new_equipment_tt:0 "\nGives the possibility to introduce §YMechanized Anti Tank§! via the §YProduction Tab§! to the following battalions:"
+ mech_AA_new_equipment_tt:0 "\nGives the possibility to introduce §YMechanized Anti Air§! via the §YProduction Tab§! to the following battalions:"
+ mortar_new_equipment_tt:0 "\nGives the possibility to introduce §YMortar Equipment§! via the §YProduction Tab§! to the following battalions:"
+ inf_at_new_equipment_tt:0 "\nGives the possibility to introduce §YHandheld Antitank Equipment§! via the §YProduction Tab§! to the following battalions:"
+ inf_at_new_equipment_tt2:0 "\nIncreases the amount of §YHandheld Antitank Equipment§! to the following battalions:"
+ plane_spotter_new_equipment_tt:0 "\nGives the possibility to introduce §YArtillery Spotter Planes§! via the §YProduction Tab§! to the following battalions:"
  heavy_aa_new_equipment_tt:0 "\nIncreases the amount of §YHeavy Anti-Air§! in the following battalions:"
  inf_eqp_remove_equipment_tt:0 "\nReduces the amount of §YInfantry Equipment§! in the following battalions:"
  inf_smg_new_equipment_tt:0 "\nIncreases the amount of §YAssault Equipment§! in the following battalions:"
-
+ paratrooper_hmg_tt: "\nIncreases the amount of §Y$HMG_equipment$§! in the following battalions:\n"
+ paratrooper_mortar_tt: "\nIncreases the amount of §Y$mortar_equipment$§! in the following battalions:\n"
+ paratrooper_at_tt: "\nIncreases the amount of §Y$handheld_at_equipment$§! in the following battalions:\n"
  armor_command_tank_tt:0 "\nIntroduces §YCommand Tank§! to the following battalions:"
  support_equipment_new_equipment_tt:0 "\nIntroduces §YSupport Equipment§! to the following battalions:"
 
- 
+
  add_equipment_inf_gun:0 "\nAdds a §YProduction Line§! for Infantry Guns"
  add_equipment_HMG:0 "\nAdds a §YProduction Line§! for Heavy Machine Guns"
  add_equipment_mortar:0 "\nAdds a §YProduction Line§! for Mortar Equipment"
  add_equipment_inf_at:0 "\nAdds a §YProduction Line§! for Handheld Antitank Equipment"
  add_equipment_radio:0 "\nAdds a §YProduction Line§! for Radio Equipment"
- 
- 
+
+
  production_line:0 "§! Production Line"
 
  terrain_plains_TT:0   "   §YPlains:§!\n"
@@ -2811,7 +2803,7 @@
  terrain_river_TT:0    "   §YRiver:§!\n"
  terrain_urban_TT:0    "   §YUrban:§!\n"
  terrain_forts_TT:0    "   §YFortifications:§!\n"
- 
+
  terrain_attack_TT:0   "      Attack: [?attack|1+%=]\n"
  terrain_defence_TT:0  "      Defence: [?defence|1+%=]\n"
  terrain_movement_TT:0 "      Movement: [?movement|1+%=]\n"
@@ -2854,18 +2846,18 @@
  combat_engineer_tt:0 "§YCombat Engineer§!§! \n"
  recon_tt:0 "£unit_armored_car_icon_small Non-Tank Recon: §Y+[?temp]§! (Total Need: [?total_recon|Y0])  \n"
  logistics_unit_tt:0 "§YLogistics Company§!§! \n"
- 
+
  light_spart_div_tt:0 "£unit_light_sp_artillery_brigade_icon_small Light SP-ART: §Y+[?temp]§!  (Total Need: [?total_light_spart|Y0]) \n"
  medium_spart_div_tt:0 "£unit_medium_sp_artillery_brigade_icon_small Medium SP-ART: §Y+[?temp]§!  (Total Need: [?total_medium_spart|Y0]) \n"
- 
+
  heavy_antiair_tt:0 "£unit_anti_air_heavy_icon_small Heavy Anti-Air: §Y+[?temp]§!  (Total Need: [?total_heavy_aa|Y0]) \n"
 
  tanks_tt:0 "£unit_medium_armor_icon_small Tanks: §Y+[?temp]§! (Total Need: [?total_tanks|Y0])  \n"
- 
+
  light_tanks_div_tt:0 "£unit_light_armor_icon_small Light-Tanks: §Y+[?temp]§!  (Total Need: [?total_light_tanks|Y0]) \n"
  med_tanks_div_tt:0 "£unit_medium_armor_icon_small Med-Tanks: §Y+[?temp]§!  (Total Need: [?total_med_tanks|Y0]) \n"
  hvy_tanks_div_tt:0 "£unit_heavy_armor_icon_small Hvy-Tanks: §Y+[?temp]§!  (Total Need: [?total_hvy_tanks|Y0]) \n"
- 
+
  light_panzer_div_tt:0 "£unit_light_armor_icon_small Pz. I + II: §Y+[?temp]§!  (Total Need: [?total_light_panzers|Y0]) \n"
  cze_light_panzer_div_tt:0 "£unit_light_armor_icon_small Pz.35(T) + Pz.38(T): §Y+[?temp]§!  (Total Need: [?total_cze_light_panzers|Y0]) \n"
  panzer_spaa_div_tt:0 "£unit_light_sp_anti_air_brigade_icon_small Light SP-AA: §Y+[?temp]§!  (Total Need: [?total_panzer_spaa|Y0]) \n"
@@ -2874,12 +2866,12 @@
  captured_light_armor_div_tt:0 "£unit_captured_armor_icon_small Capt. Light-Pz.: §Y+[?temp]§!  (Total Need: [?total_captured_light_armor|Y0]) \n"
  med_panzer_div_tt:0 "£unit_medium_armor_icon_small Pz. III - IV - V: §Y+[?temp]§!  (Total Need: [?total_med_panzers|Y0]) \n"
  hvy_panzer_div_tt:0 "£unit_heavy_armor_icon_small Pz. VI - VII: §Y+[?temp]§!  (Total Need: [?total_hvy_panzers|Y0]) \n"
- 
+
  WAFFEN_SS_BUILDER_TITLE:0 "£waffen_ss_icon_small     Waffen SS Divisions     £waffen_ss_icon_small"
  ss_light_panzer_div_tt:0 "£unit_ss_panzer_i_icon_small SS-Pz. I + II: §Y+[?temp]§!  (Total Need: [?total_ss_light_panzers|Y0]) \n"
  ss_med_panzer_div_tt:0 "£unit_ss_panzer_iii_icon_small SS-Pz. III - IV - V: §Y+[?temp]§!  (Total Need: [?total_ss_med_panzers|Y0]) \n"
  ss_hvy_panzer_div_tt:0 "£unit_ss_panzer_vi_icon_small SS Hvy-Panzers: §Y+[?temp]§!  (Total Need: [?total_ss_hvy_panzers|Y0]) \n"
- 
+
 
  ### BICE ###
  GER_infantry_folder:0 "Heer Infantry"
@@ -3620,7 +3612,7 @@
  quality_control:0 "Quality Control"
  quality_control_desc:0 "A focus on quality control will lead to gains in efficiency in the long run"
  fluorescent_lighting:0 "Fluorescent Lighting"
- fluorescent_lighting_desc:0 "This advancement to the humble light bulb means factories can work longer hours for less engery costs"
+ fluorescent_lighting_desc:0 "Fluorescent lamps are tubes filled with an inert Noble gas and a bit of Mercury; the Mercury emits photons when excited by an electrical arc, which are converted into visible light by the tube's phosphor coating.\n\nFirst made feasible for industrial use by General Electric in the mid-1930s, fluorescent lamps are up to four times more efficient than traditional incandescent bulbs and can last more than ten times longer while radiating far less heat. The increased efficiency and reliability enables production to continue long into the night; your workers will surely thank you."
  improved_medical_research:0 "Medical Research"
  improved_medical_research_desc:0 "Improvements in Medical technologies will mean less time for our commanders to be out of action"
  improved_blood_transfusions:0 "Improved Blood Transfusions"
@@ -3803,7 +3795,7 @@
  hfdf_tech2_lar_desc:0 "The Adcock antenna is an arrangement of four monopole masts that act as two virtual loop antennas arranged at right angles. By comparing the signals received on the two virtual loops, the direction to the signal can be determined using existing RDF techniques. Researchers had set up the antenna in 1919 but had been neglecting it in favour of smaller designs. These were found to have very poor performance due to the electrical characteristics of the Slough area, which made it difficult to determine if a signal was being received on a straight line or down from the sky. Smith-Rose and Barfield turned their attention back to the Adcock antenna, which had no horizontal component and thus filtered out the \"skywaves\". In a series of follow-up experiments they were able to accurately determine the location of transmitters around the country."
  hfdf_tech3_lar:0 "High-Frequency Direction Finding"
  hfdf_tech3_lar_desc:0 "HF/DF (Huffduff) used a set of antennas to receive the same signal in slightly different locations or angles, and then used those slight differences in the signal to display the bearing to the transmitter on an oscilloscope display. Earlier systems used a mechanically rotated antenna (or solenoid) and an operator listening for peaks or nulls in the signal, which took considerable time to determine, often on the order of a minute or more. HF/DF's display made the same measurement essentially instantaneously, which allowed it to catch fleeting signals, such as those from the U-boat fleet. "
- 
+
  commercial_refrigeration:0 "Freon Refrigeration"
  commercial_refrigeration_desc:0 "Freon's provided a safer, low-toxicity alternative to previously used refrigerants"
  electric_hoist:0 "Electric Motor Hoist"
@@ -3834,19 +3826,19 @@
  oil_plant_processing_desc:0 ""
  oil_plant_processing2:0 "Improved Refinery Output II"
  oil_plant_processing2_desc:0 ""
- trm_hun_restriction_toldi_tt:0 "\n§Y[HUN.GetName]§! cannot research this technology until they have completed the focus §CProject Toldi§!\n" 
- trm_eng_restriction_raj_tt:0 "\n§Y[RAJ.GetName]§! cannot research this technology until they have completed the focus §CIndian Armor§!\n" 
- trm_eng_restriction_saf_cruiser_tt:0 "\n§Y[SAF.GetName]§! cannot research this technology until they have completed the focus §CCruiser Tanks§!\n" 
- trm_eng_restriction_ast_cruiser_tt:0 "\n§Y[AST.GetName]§! cannot research this technology until they have completed the focus §CBritish Cruiser Tanks§!\n" 
- trm_eng_restriction_ast_infantry_tt:0 "\n§Y[AST.GetName]§! cannot research this technology until they have completed the focus §CBritish Infantry Tanks§!\n" 
- trm_eng_restriction_ast_sentinel_tt:0 "\n§Y[AST.GetName]§! cannot research this technology until they have completed the focus §CSentinel Tank Project§!\n" 
- trm_eng_restriction_can_cruiser_tt:0 "\n§Y[CAN.GetName]§! cannot research this technology until they have completed the focus §CThe Cruiser Tanks§!\n" 
- trm_eng_restriction_can_cruiser_heavy_tt:0 "\n§Y[CAN.GetName]§! cannot research this technology until they have completed the focus §CHeavy Cruiser Tanks§!\n" 
- trm_eng_restriction_can_valentine_tt:0 "\n§Y[CAN.GetName]§! cannot research this technology until they have completed the focus §CThe Valentine Tank§!\n" 
- trm_eng_restriction_can_ram_tt:0 "\n§Y[CAN.GetName]§! cannot research this technology until;\n-§CM3 Chassis§! has been researched by §Y[USA.GetName]§!\n-§Y[CAN.GetName]§! has completed the focus §CThe American Mediums§!\n" 
- trm_eng_restriction_can_grizzly_tt:0 "\n§Y[CAN.GetName]§! cannot research this technology until;\n-§CM4 Chassis§! has been researched by §Y[USA.GetName]§!\n-§Y[CAN.GetName]§! has completed the focus §CThe American Mediums§!\n" 
- trm_eng_restriction_can_75m2_tt:0 "\n§Y[CAN.GetName]§! cannot research this technology until;\n-§C75mm/31 M2§! has been researched by §Y[USA.GetName]§!\n-§Y[CAN.GetName]§! has completed the focus §CThe American Mediums§!\n" 
- trm_eng_restriction_can_75m3_tt:0 "\n§Y[CAN.GetName]§! cannot research this technology until;\n-§C75mm/40 M3§! has been researched by §Y[USA.GetName]§!\n-§Y[CAN.GetName]§! has completed the focus §CThe American Mediums§!\n" 
+ trm_hun_restriction_toldi_tt:0 "\n§Y[HUN.GetName]§! cannot research this technology until they have completed the focus §CProject Toldi§!\n"
+ trm_eng_restriction_raj_tt:0 "\n§Y[RAJ.GetName]§! cannot research this technology until they have completed the focus §CIndian Armor§!\n"
+ trm_eng_restriction_saf_cruiser_tt:0 "\n§Y[SAF.GetName]§! cannot research this technology until they have completed the focus §CCruiser Tanks§!\n"
+ trm_eng_restriction_ast_cruiser_tt:0 "\n§Y[AST.GetName]§! cannot research this technology until they have completed the focus §CBritish Cruiser Tanks§!\n"
+ trm_eng_restriction_ast_infantry_tt:0 "\n§Y[AST.GetName]§! cannot research this technology until they have completed the focus §CBritish Infantry Tanks§!\n"
+ trm_eng_restriction_ast_sentinel_tt:0 "\n§Y[AST.GetName]§! cannot research this technology until they have completed the focus §CSentinel Tank Project§!\n"
+ trm_eng_restriction_can_cruiser_tt:0 "\n§Y[CAN.GetName]§! cannot research this technology until they have completed the focus §CThe Cruiser Tanks§!\n"
+ trm_eng_restriction_can_cruiser_heavy_tt:0 "\n§Y[CAN.GetName]§! cannot research this technology until they have completed the focus §CHeavy Cruiser Tanks§!\n"
+ trm_eng_restriction_can_valentine_tt:0 "\n§Y[CAN.GetName]§! cannot research this technology until they have completed the focus §CThe Valentine Tank§!\n"
+ trm_eng_restriction_can_ram_tt:0 "\n§Y[CAN.GetName]§! cannot research this technology until;\n-§CM3 Chassis§! has been researched by §Y[USA.GetName]§!\n-§Y[CAN.GetName]§! has completed the focus §CThe American Mediums§!\n"
+ trm_eng_restriction_can_grizzly_tt:0 "\n§Y[CAN.GetName]§! cannot research this technology until;\n-§CM4 Chassis§! has been researched by §Y[USA.GetName]§!\n-§Y[CAN.GetName]§! has completed the focus §CThe American Mediums§!\n"
+ trm_eng_restriction_can_75m2_tt:0 "\n§Y[CAN.GetName]§! cannot research this technology until;\n-§C75mm/31 M2§! has been researched by §Y[USA.GetName]§!\n-§Y[CAN.GetName]§! has completed the focus §CThe American Mediums§!\n"
+ trm_eng_restriction_can_75m3_tt:0 "\n§Y[CAN.GetName]§! cannot research this technology until;\n-§C75mm/40 M3§! has been researched by §Y[USA.GetName]§!\n-§Y[CAN.GetName]§! has completed the focus §CThe American Mediums§!\n"
  tech_naval_gun_restriction_tt:0 "\n§RResearch of this technology is restricted due to the London Naval Treaty§!\n"
  tech_man_air_research_limit_tt:0 "\n§Y[MAN.GetName]§! cannot research this technology until either;\n-It has been researched by §Y[JAP.GetName]§!\n-§Y[JAP.GetName]§! has completed the focus §CMansyu Aircraft Development Program§!\n"
  tech_man_air_research_limit_heavy_tt:0 "\n§Y[MAN.GetName]§! cannot research this technology until either;\n-It has been researched by §Y[JAP.GetName]§!\n-§Y[JAP.GetName]§! has completed the focus §CMansyu Heavy Aircraft Development§!\n"
@@ -3859,7 +3851,7 @@
  tech_fra_eng_air_research_limit_tt:0 "\n§Y[FRA.GetName]§! cannot research this technology until;\n-It has been researched by §Y[ENG.GetName]§!\n-§Y[FRA.GetName]§! is part of the same faction with them.\n"
  tech_category_tt:0 "\n§HTech Categories:§!\n"
  infantry_tech_tt:0 "§CInfantry technology§!\n"
- 
+
  battlefield_support_tree_research_tt:0 "§CBattlefield Support Doctrine§!\n"
  unlock_research_carrier_tt:0 "\nAllows research of §YCarrier Technology§!\n"
  research_require_carrier_tt:0 "\n§RResearch of this technology requires atleast §!§Y1 Carrier§!§R deployed§!\n"
@@ -3879,7 +3871,7 @@
  OPERATIONAL_SUPPORT_DOCTRINE_DESC:0 "The Three B's; Beans Bandages and Bullets. Give the troops what they need, and they'll do the rest."
  ATTRITIONAL_CONTAINMENT_DOCTRINE_DESC:0 "Constantly harass the enemy to keep them from launching their own offensives."
  ELASTIC_DEFENCE_DOCTRINE_DESC:0 "It's impossible to stop the enemy from gaining some ground. Be ready with a knockout counterattack while they're spread thin."
- PREPARED_DEFENSE_DOCTRINE_DESC:0 "Extensive fortifications  will make the enemy think twice before comitting to an attack. Even if they do, we'll be ready."
+ PREPARED_DEFENSE_DOCTRINE_DESC:0 "Extensive fortifications will make the enemy think twice before comitting to an attack. Even if they do, we'll be ready."
  DEFENCE_IN_DEPTH_DOCTRINE_DESC:0 "By trading ground for time, the enemy will bleed to death on our defenses. Strike back once the assault is blunted."
  beachhead_consolidation_desc:0 "Once the beach is taken, it must be held."
  operational_landings_desc:0 "An amphibious landing is a significant undertaking. The troops must be supported to the best of our ability."
@@ -3932,16 +3924,16 @@
  medicine_doctrine_desc:0 "By integrating dedicated combat medics at the company level, we will ensure immediate medical assistance on the battlefield, reducing casualty rates and improving unit cohesion. By providing first aid and stabilizing wounded personnel before evacuation, our combat medics will enhance battlefield survivability and sustain operational effectiveness under fire.\n'A rifleman fights for the man beside him, but a medic fights for them all. Without them, a company is just one bad engagement away from falling apart.'"
  combat_medicine_desc:0 "Advancements in battlefield medicine will significantly increase survival rates for wounded soldiers. The introduction of sulfa drugs, Calcium Hypochlorite (Calox Powder) for wound sterilization, and improved field dressings reduced the risk of infection, the leading cause of combat fatalities. The widespread use of morphine syrettes provided rapid pain relief, while enhanced triage protocols and the expansion of dedicated forward aid stations allowed for faster treatment and evacuation. These innovations ensured that more soldiers returned to the fight—or home—alive.\n'A soldier’s courage can win battles, but only a medic’s skill can bring them back to fight another day.' "
  medical_evacuation_desc:0 "By increasing our levels of motorization, we will revolutionize battlefield casualty care, drastically reducing the time between injury and treatment. Dedicated ambulance companies, equipped with field-modified trucks and purpose-built medical vehicles, will replace reliance on horse-drawn transport, ensuring faster and more efficient evacuation from the front lines. The establishment of casualty collection points and triage stations along road networks will streamline patient flow, while improved coordination between medics and transport crews will ensure the wounded reach field hospitals in time for life-saving intervention. This mechanization of medical evacuation will play a crucial role in reducing wartime mortality rates.\n'A wounded soldier’s best chance isn’t just a good medic—it’s getting to one in time.' "
- 
+
  interservice_hq_tt:0 "\nEvery Unit Leader:\n    Replaces §Y$basic_hq$§! with §Y$interservice_hq$§!, effective change:\n    $MODIFIER_ARMY_LEADER_MAX_ARMY_GROUP_SIZE$: §G+1§!\n"
  brigade_hq_tt:0 "\nEvery Unit Leader:\n    Replaces §Y$interservice_hq$§! with §Y$brigade_hq$§!, effective change:\n    $MODIFIER_ARMY_LEADER_MAX_ARMY_GROUP_SIZE$: §G+1§!\n"
  corps_hq_tt:0 "\nEvery Unit Leader:\n    Replaces §Y$brigade_hq$§! with §Y$corps_hq$§!, effective change:\n    $MODIFIER_ARMY_LEADER_MAX_ARMY_GROUP_SIZE$: §G+1§!\n"
  army_hq_tt:0 "\nEvery Unit Leader:\n    Replaces §Y$corps_hq$§! with §Y$army_hq$§!, effective change:\n    $MODIFIER_ARMY_LEADER_MAX_ARMY_GROUP_SIZE$: §G+1§!\n"
  army_group_hq_tt:0 "\nEvery Unit Leader:\n    Replaces §Y$army_hq$§! with §Y$army_group_hq$§!, effective change:\n    $MODIFIER_ARMY_GROUP_LEADER_MAX_ARMY_GROUP_SIZE$: §G+1§!\n"
- 
+
  hq_upgrade_tt: "\n\n§YThis trait can be improved via the Command Doctrines in the Land Doctrines.§!"
  basic_hq:0 "Basic Interservice HQ"
- basic_hq_desc:0 "§LBasic Coordination done between infantry, tanks and air force requires coordinated command.§!$hq_upgrade_tt$" 
+ basic_hq_desc:0 "§LBasic Coordination done between infantry, tanks and air force requires coordinated command.§!$hq_upgrade_tt$"
  interservice_hq:0 "Improved Interservice HQ"
  interservice_hq_desc:0 "§LCoordination between the infantry, tanks, and air force will take a complex and capable command and control structure.§!$hq_upgrade_tt$"
  brigade_hq:0 "Improved Brigade HQ"
@@ -4011,7 +4003,7 @@
  amphibious_operations:0 "Amphibious Operations"
  beachhead_consolidation:0 "Beachhead Consolidation"
  operational_landings:0 "Operational Landings"
- 
+
 
 
  the_waves_tech:0 "The Waves Bonus"
@@ -4052,13 +4044,13 @@
  air_doctrine_overlay_folder_desc:0 "$RESEARCH_CENTRE_INVALID_RIGHTS$"
  electronics_overlay_folder_desc:0 "$RESEARCH_CENTRE_INVALID_RIGHTS$"
  new_HQ_tt:0 "Will replace the 5 §YHorse Equipment§! needed for HQ's with 5 §YLight Vehicles§!\n"
- 
+
  SURRENDER_REDUCTION_TOOLTIP:0 "Collaboration in $COUNTRY|H$ will reduce their surrender level by $VALUE|+%.0$"
  COLLABORATION_EFFECTS_TOOLTIP:0 "You have $COLLABORATION|+%.0$ collaboration in $COUNTRY|H$. This will reduce their surrender level by $SURRENDER|+%.0$ and will give $COMPLIANCE|+%.0$ compliance when the enemy capitulates which will be used for unlocking additional compliance modifiers."
  COLLABORATION_EFFECTS_OTHER_SIDE_TOOLTIP:0 "$OTHER_COUNTRY|H$ have $COLLABORATION|+%.0$ collaboration in $COUNTRY|H$. This will reduce $COUNTRY|H$'s surrender level by $SURRENDER|+%.0$ and will give $COMPLIANCE|+%.0$ compliance when the enemy capitulates which will be used for unlocking additional compliance modifiers."
  GER_winter_logistics:0 "Winter Logistics"
  GER_winter_logistics_tt:0 "§YAll Logistic Companies:§!\n    Supply Consumption factor: §G-2%§!\n    Equipment Need: §R+10%§!"
- 
+
  improved_glass_optics:0 "Glass Optics"
  improved_glass_optics_desc: "By refining precision glass-making techniques, we will improve optical quality for telescopes, microscopes, and military rangefinders. This will enhance long-range targeting accuracy, scientific research, and industrial inspection capabilities."
  modern_microscopes:0 "Modern Microscopes"
@@ -4159,11 +4151,11 @@ improved_power_grid_ii:0 "Advanced Power Grid"
 improved_power_grid_ii_desc: "By standardizing higher-voltage transmission lines and upgrading electrical substations, we will further reduce power loss and extend reliable electricity access to new industrial hubs and military installations."
 improved_power_grid_iii_efficient:0 "Advanced Electrical Grid"
 improved_power_grid_iii_efficient_desc: "By reinforcing the national power grid with high-capacity transmission lines, improved switching stations, and redundant fail-safes, we will ensure uninterrupted power supply for critical industries, research facilities, and military installations."
-improved_power_grid_iv_efficient:0 "High Voltage Grid" 
+improved_power_grid_iv_efficient:0 "High Voltage Grid"
 improved_power_grid_iv_efficient_desc: "By constructing a national high-voltage transmission network, we will vastly improve electricity distribution over long distances. This will reduce power loss, ensure stable energy flow to remote industrial centers, and allow for the expansion of power-intensive manufacturing sectors."
 improved_power_grid_iii_output:0 "Rural Grid Expansion"
 improved_power_grid_iii_output_desc: "By extending electrical infrastructure into rural regions, we will improve agricultural efficiency, provide power to new industries, and support overall economic growth. Electrified farms and villages will contribute to food production and workforce mobilization."
-improved_power_grid_iv_output:0 "Industrial Grid Expansion" 
+improved_power_grid_iv_output:0 "Industrial Grid Expansion"
 improved_power_grid_iv_output_desc: "By prioritizing electricity supply to industrial sectors, we will enable high-power manufacturing facilities to operate at peak efficiency. Increased energy availability will accelerate arms production, fuel heavy industry, and support technological research efforts."
 
 
@@ -4176,10 +4168,13 @@ sp_multi_product_supply_ships: "Multi-Product Supply Ship"
 sp_multi_product_supply_ships_desc: "With the use of the newly produced supply ships, we can ensure smoother transfer of the fuel, ammunition and supplies."
 sp_standard_tenshioned_replenishment_alongside_method: "Standardized Tenshioned Replenishment Alongside Method"
 sp_standard_tenshioned_replenishment_alongside_method_desc: "Standardized Tensioned Replenishment Alongside Method or STREAM is a further evolution of ensuring a steady resupply of our long range naval operations"
- 
+
 
 
  LAND_DOCTRINE_WW1_REQIREMENT: "£trigger_no Requires §YWW1 Doctrines§! researched ([?modifier@ww1_doctrine_level]/67)"
+ YEAR_1890:0 "\n\n\n\n\n\n\n1890"
+ YEAR_1900:0 "\n\n\n\n\n\n\n1900"
+ YEAR_1905:0 "\n\n\n\n\n\n\n1905"
  YEAR_1910:0 "\n\n\n\n\n\n\n1910"
  YEAR_1915:0 "\n\n\n\n\n\n\n1915"
  YEAR_1917:0 "\n\n\n\n\n\n\n1917"
@@ -4213,7 +4208,195 @@ sp_standard_tenshioned_replenishment_alongside_method_desc: "Standardized Tensio
  YEAR_1952:0 "\n\n\n\n\n\n\n1952"
  YEAR_1953:0 "\n\n\n\n\n\n\n1953"
  YEAR_1954:0 "\n\n\n\n\n\n\n1954"
- YEAR_1959:0 "\n\n\n\n\n\n\n1959" 
+ YEAR_1959:0 "\n\n\n\n\n\n\n1959"
  UNLOCK_RESEARCH_OF: "Unlocks Research of §Y$TECH$§!"
- #EOF
 
+
+
+ advanced_infantry_weapons: "$infantry_equipment_3$"
+ advanced_ship_hull_carrier_escort: "$nrm_ship_hull_carrier_escort_3$"
+ advanced_ship_hull_heavy: "$nrm_ship_hull_capital_4$"
+ amphibious_equipment: "$amph_equipment_1$"
+ amphibious_equipment2: "$amph_equipment_2$"
+ artillery6: "$artillery_equipment_4$"
+ artillery_spotter_planes: "$spotter_planes_equipment_0$"
+ basic_ship_hull_cruiser: "$nrm_ship_hull_cruiser_2$"
+ basic_ship_hull_destroyer_escort: "$nrm_ship_hull_destroyer_escort_2$"
+ CAS1: "$CAS_equipment_1936$"
+ CAS2: "$CAS_equipment_1940$"
+ CAS3: "$CAS_equipment_1944$"
+ cv_CAS1: "$cv_CAS_equipment_1936$"
+ cv_CAS2: "$cv_CAS_equipment_1940$"
+ cv_CAS3: "$cv_CAS_equipment_1944$"
+ cv_fighter1: "$cv_fighter_equipment_1936$"
+ cv_fighter2: "$cv_fighter_equipment_1940$"
+ cv_fighter3: "$cv_fighter_equipment_1944$"
+ cv_naval_bomber1: "$cv_nav_bomber_equipment_1936$"
+ cv_naval_bomber2: "$cv_nav_bomber_equipment_1940$"
+ cv_naval_bomber3: "$cv_nav_bomber_equipment_1944$"
+ desert_equipment: "$desert_equip_0$"
+ early_bomber: "$tac_bomber_equipment_1933$"
+ early_CAS: "$CAS_equipment_1933$"
+ early_fighter: "$fighter_equipment_1933$"
+ early_ship_hull_cruiser: "$nrm_ship_hull_cruiser_1$"
+ fighter1: "$fighter_equipment_1936$"
+ fighter2: "$fighter_equipment_1940$"
+ fighter3: "$fighter_equipment_1944$"
+ heavy_fighter2: "$heavy_fighter_equipment_1940$"
+ heavy_fighter3: "$heavy_fighter_equipment_1944$"
+ Hvartillery6: "$Hvartillery_equipment_4$"
+ improved_ship_hull_carrier_escort: "$nrm_ship_hull_carrier_escort_2$"
+ improved_ship_hull_cruiser: "$nrm_ship_hull_cruiser_3$"
+ improved_ship_hull_destroyer_escort: "$nrm_ship_hull_destroyer_escort_3$"
+ improved_ship_hull_heavy: "$nrm_ship_hull_capital_3$"
+ infantry_guns: "$infantrygun_equipment_0$"
+ infantry_guns1: "$infantrygun_equipment_1$"
+ infantry_weapons1: "$infantry_equipment_1$"
+ interceptor1: "$interceptor_equipment_1936$"
+ interceptor2: "$interceptor_equipment_1940$"
+ interceptor3: "$interceptor_equipment_1944$"
+ interwar_antiair: "$anti_air_equipment_1$"
+ jet_fighter1: "$jet_fighter_equipment_1946$"
+ large_cruiser_hull_advanced: "$nrm_ship_hull_large_cruiser_4$"
+ light_bomber1: "$lt_bomber_equipment_1936$"
+ light_bomber2: "$lt_bomber_equipment_1940$"
+ light_bomber3: "$lt_bomber_equipment_1944$"
+ mechanised_infantry: "$mechanized_equipment_1$"
+ mechanised_infantry2: "$mechanized_equipment_2$"
+ mechanised_infantry3: "$mechanized_equipment_3$"
+ mechanized_aa_tech: "$mechanized_aa_0$"
+ mechanized_at_tech: "$mechanized_at_0$"
+ mechanized_hmg_tech: "$mechanized_hmg_0$"
+ mechanized_mortar_tech: "$mechanized_mortar_0$"
+ medartillery6: "$medartillery_equipment_4$"
+ mountain_equipment: "$mount_equipment_1$"
+ multi_role1: "$mr_fighter_equipment_1936$"
+ multi_role2: "$mr_fighter_equipment_1940$"
+ multi_role3: "$mr_fighter_equipment_1944$"
+ naval_bomber1: "$nav_bomber_equipment_1936$"
+ naval_bomber2: "$nav_bomber_equipment_1940$"
+ naval_bomber3: "$nav_bomber_equipment_1944$"
+ old_cruiser: "$nrm_ship_hull_cruiser_0$"
+ paratroop_equipment: "$para_equipment_1$"
+ pre_dreadnoughts: "$nrm_ship_hull_capital_0$"
+ sp_improved_repair_ship: "$repair_ship_2$"
+ sp_improved_support_ship: "$support_ship_2$"
+ sp_repair_ship: "$repair_ship_1$"
+ sp_support_ship: "$support_ship_1$"
+ ss_infantry_uniforms_tech: "$ss_infantry_uniforms_1$"
+ ss_infantry_uniforms_tech1: "$ss_infantry_uniforms_2$"
+ ss_infantry_uniforms_tech2: "$ss_infantry_uniforms_3$"
+ strategic_bomber2: "$strat_bomber_equipment_1940$"
+ strategic_bomber3: "$strat_bomber_equipment_1944$"
+ tactical_bomber1: "$tac_bomber_equipment_1936$"
+ tactical_bomber2: "$tac_bomber_equipment_1940$"
+ tactical_bomber3: "$tac_bomber_equipment_1944$"
+ tech_amph_american_lv_equipment_1: "$amph_american_lv_equipment_1$"
+ tech_amph_american_lv_equipment_2: "$amph_american_lv_equipment_2$"
+ tech_amph_american_lv_equipment_4: "$amph_american_lv_equipment_4$"
+ tech_amph_american_lv_equipment_5: "$amph_american_lv_equipment_5$"
+ tech_ar_234_equipment_1: "$ar_234_equipment_1$"
+ tech_ar_234_equipment_2: "$ar_234_equipment_2$"
+ tech_ar_76_equipment_1: "$ar_76_equipment_1$"
+ tech_armored_train: "$train_equipment_3$"
+ tech_armstrong_scimitar_equipment_1: "$armstrong_scimitar_equipment_1$"
+ tech_basic_train: "$train_equipment_1$"
+ tech_bell_p39_equipment_1: "$bell_p39_equipment_1$"
+ tech_bell_p39_equipment_2: "$bell_p39_equipment_2$"
+ tech_bell_p63_equipment_1: "$bell_p63_equipment_1$"
+ tech_bloch_157_fighter_equipment_1: "$bloch_157_fighter_equipment_1$"
+ tech_brewster_f2a_equipment_1: "$brewster_f2a_equipment_1$"
+ tech_brewster_sb2a_equipment_1: "$brewster_sb2a_equipment_1$"
+ tech_btd_destroyer_equipment_1: "$btd_destroyer_equipment_1$"
+ tech_consolidated_p30_equipment_1: "$consolidated_p30_equipment_1$"
+ tech_consolidated_pb2y_equipment_1: "$consolidated_pb2y_equipment_1$"
+ tech_consolidated_pby_equipment_1: "$consolidated_pby_equipment_1$"
+ tech_consolidated_pby_equipment_2: "$consolidated_pby_equipment_2$"
+ tech_cr_42_daimler_fighter_equipment_1: "$cr_42_daimler_fighter_equipment_1$"
+ tech_curtiss_a25_equipment_1: "$curtiss_a25_equipment_1$"
+ tech_curtiss_p36_equipment_1: "$curtiss_p36_equipment_1$"
+ tech_curtiss_p40_equipment_1: "$curtiss_p40_equipment_1$"
+ tech_curtiss_p40_equipment_2: "$curtiss_p40_equipment_2$"
+ tech_curtiss_p40f_equipment_1: "$curtiss_p40f_equipment_1$"
+ tech_curtiss_sb2c_equipment_1: "$curtiss_sb2c_equipment_1$"
+ tech_curtiss_sb2c_equipment_2: "$curtiss_sb2c_equipment_2$"
+ tech_curtiss_sbc_equipment_1: "$curtiss_sbc_equipment_1$"
+ tech_do_215_bomber_equipment_1: "$do_215_bomber_equipment_1$"
+ tech_do_23_bomber_equipment_1: "$do_23_bomber_equipment_1$"
+ tech_do_wal_equipment_1: "$do_wal_equipment_1$"
+ tech_douglas_a24_equipment_1: "$douglas_a24_equipment_1$"
+ tech_douglas_ad1_equipment_1: "$douglas_ad1_equipment_1$"
+ tech_douglas_dauntless_equipment_1: "$douglas_dauntless_equipment_1$"
+ tech_fi_167_bomber_equipment_1: "$fi_167_bomber_equipment_1$"
+ tech_finnish_buffalo: "$brewster_b239_equipment_1$"
+ tech_grumman_f2f_equipment_1: "$grumman_f2f_equipment_1$"
+ tech_grumman_f3f_equipment_1: "$grumman_f3f_equipment_1$"
+ tech_grumman_f4f_equipment_1: "$grumman_f4f_equipment_1$"
+ tech_grumman_f4f_equipment_2: "$grumman_f4f_equipment_2$"
+ tech_grumman_f6f_equipment_1: "$grumman_f6f_equipment_1$"
+ tech_grumman_f6f_equipment_2: "$grumman_f6f_equipment_2$"
+ tech_grumman_f8f_equipment_1: "$grumman_f8f_equipment_1$"
+ tech_grumman_goblin: "$grumman_ff_equipment_1$"
+ tech_hawker_sea_hurricane_equipment_1: "$hawker_sea_hurricane_equipment_1$"
+ tech_hawker_seafury_equipment_1: "$hawker_seafury_equipment_1$"
+ tech_he_111_h16_bomber_equipment_1: "$he_111_h16_bomber_equipment_1$"
+ tech_he_111_h6_bomber_equipment_1: "$he_111_h6_bomber_equipment_1$"
+ tech_he_111_h_bomber_equipment_1: "$he_111_h_bomber_equipment_1$"
+ tech_he_162_fighter_equipment_1: "$he_162_fighter_equipment_1$"
+ tech_he_59_bomber_equipment_1: "$he_59_bomber_equipment_1$"
+ tech_he_66_equipment_1: "$he_66_equipment_1$"
+ tech_he_70_bomber_equipment_1: "$he_70_bomber_equipment_1$"
+ tech_hornet_equipment_1: "$hornet_equipment_1$"
+ tech_infantry_uniforms: "$infantry_uniforms_1$"
+ tech_infantry_uniforms1: "$infantry_uniforms_2$"
+ tech_infantry_uniforms2: "$infantry_uniforms_3$"
+ tech_lagg_3_equipment_2: "$lagg_3_equipment_2$"
+ tech_liaison_cars: "$motorized_lia_equipment_01$"
+ tech_liaison_cars_2: "$motorized_lia_equipment_02$"
+ tech_liaison_cars_3: "$motorized_lia_equipment_03$"
+ tech_lockheed_p38g_equipment_1: "$lockheed_p38g_equipment_1$"
+ tech_lockheed_p38j_equipment_1: "$lockheed_p38j_equipment_1$"
+ tech_lockheed_p38l_equipment_1: "$lockheed_p38l_equipment_1$"
+ tech_martin_pbm_equipment_1: "$martin_pbm_equipment_1$"
+ tech_mc99_flying_boat_equipment_1: "$mc99_flying_boat_equipment_1$"
+ tech_me_109_late_fighter_equipment_4: "$me_109_late_fighter_equipment_4$"
+ tech_me_109_late_fighter_equipment_5: "$me_109_late_fighter_equipment_5$"
+ tech_nc_600_fighter_equipment_1: "$nc_600_fighter_equipment_1$"
+ tech_northamerican_mustang_equipment_1: "$northamerican_mustang_equipment_1$"
+ tech_northamerican_p51b_equipment_1: "$northamerican_p51b_equipment_1$"
+ tech_northamerican_p51d_equipment_1: "$northamerican_p51d_equipment_1$"
+ tech_northamerican_p51h_equipment_1: "$northamerican_p51h_equipment_1$"
+ tech_northrop_a17_equipment_1: "$northrop_a17_equipment_1$"
+ tech_northrop_bt_equipment_1: "$northrop_bt_equipment_1$"
+ tech_recovery_tanks: "$recovery_tank_equipment_0$"
+ tech_republic_p43_equipment_1: "$republic_p43_equipment_1$"
+ tech_republic_p47_equipment_1: "$republic_p47_equipment_1$"
+ tech_republic_p47d_equipment_1: "$republic_p47d_equipment_1$"
+ tech_republic_p47m_equipment_1: "$republic_p47m_equipment_1$"
+ tech_republic_p47n_equipment_1: "$republic_p47n_equipment_1$"
+ tech_sea_gladiator_equipment_1: "$sea_gladiator_equipment_1$"
+ tech_seversky_a8v1_equipment_1: "$seversky_a8v1_equipment_1$"
+ tech_seversky_p35_equipment_1: "$seversky_p35_equipment_1$"
+ tech_SOV_ai_air: "$r_5_bomber_equipment_1$, $i_5_equipment_1$"
+ tech_su_2_equipment_2: "$su_2_equipment_2$"
+ tech_support: "$support_equipment_1$"
+ tech_tb_3_bomber_equipment_3: "$tb_3_bomber_equipment_5$"
+ tech_transport_he_111_h20r2_equipment_1: "$transport_he_111_h20_equipment_1$"
+ tech_trm_amph_tank_chassis_eng_vickers_l1e2_1: "$trm_amph_tank_chassis_eng_vickers_l1e2_1$"
+ tech_trm_amph_tank_chassis_eng_vickers_l1e3_1: "$trm_amph_tank_chassis_eng_vickers_l1e3_1$"
+ tech_usa_boeing_p26_equipment_1: "$usa_boeing_p26_equipment_1$"
+ tech_usa_boeing_p26_equipment_2: "$usa_boeing_p26_equipment_2$"
+ tech_vought_corsair_cv_equipment_1: "$vought_corsair_cv_equipment_1$"
+ tech_vought_corsair_cv_equipment_2: "$vought_corsair_cv_equipment_2$"
+ tech_vought_corsair_cv_equipment_3: "$vought_corsair_cv_equipment_3$"
+ tech_vought_corsair_equipment_1: "$vought_corsair_equipment_1$"
+ tech_vought_corsair_equipment_2: "$vought_corsair_equipment_2$"
+ tech_vought_sbu_equipment_1: "$vought_sbu_equipment_1$"
+ tech_vought_supercorsair_equipment_1: "$vought_supercorsair_equipment_1$"
+ tech_vought_vindicator_equipment_1: "$vought_vindicator_equipment_1$"
+ tech_wartime_train: "$train_equipment_2$"
+ transport_plane1: "$transport_plane_equipment_1$"
+ twin_CAS2: "$twin_cas_equipment_1940$"
+ twin_CAS3: "$twin_cas_equipment_1944$"
+
+ ### EOF ###

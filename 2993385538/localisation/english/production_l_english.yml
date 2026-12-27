@@ -59,7 +59,7 @@
  PRODUCTION_MATERIALS_TANK_PRODUCTION:0 "Tank Production Capacity"
  PRODUCTION_MATERIALS_ARTILLERY_PRODUCTION:0 "Artillery Production Capacity"
  PRODUCTION_MATERIALS_ENGINE_PRODUCTION:0 "Engine Production Capacity"
- 
+
  oil: "Oil"
  rubber: "Rubber"
  tungsten: "Tungsten"
@@ -85,7 +85,7 @@
  air_production_desc:0 "Air Production Capacity represents the facilities to manufacture and assemble aircraft."
  artillery_production_desc:0 "Artillery Production Capacity represents the facilities to manufacture and assemble large calibre Cannons, Guns and Howizers."
  engine_production_desc:0 "Engine Production Capacity represents the facilities to manufacture and assemble engines for land Vehicles and Aircraft."
- 
+
  RUBBER_ICON: "£resources_strip|3"
  ALUMINIUM_ICON: "£resources_strip|2"
  TUNGSTEN_ICON: "£resources_strip|4"
@@ -95,7 +95,7 @@
  COAL_ICON: "£resources_strip|8"
  IRON_ICON: "£resources_strip|9"
  FOOD_ICON: "£resources_strip|10"
- 
+
  PRODUCTION_MATERIAL_VAL:0 "$VALUE|0H$"
  PRODUCTION_VEHICLES_BUTTON:0 "Build Armored Vehicles"
  PRODUCTION_VEHICLES_BUTTON_DISABLED:0 "Armored Vehicles have §Rnot been developed§!!"
@@ -252,6 +252,15 @@
  PRODUCTION_ENTRY_OUTDATED:1 "(outdated)"
  PRODUCTION_LINE_CHANGE:0 "§GClick to §Hchange§! the produced equipment.\nYou will retain some of the Efficiency if you switch to a newer version of the same equipment.\n§!§RYou will lose all progress for this line.§!"
  PRODUCTION_LINE_CHANGE_NAVAL:0 "§GClick to §Hchange§! the produced equipment.\n§!§RYou will lose all progress for this line.§!"
+ PRODUCTION_SWAP_SNAPSHOT_TITLE: "§HEquipment recently changed§!\nThis Production Line produced $EQUIPMENT|Y$ before the swap."
+ PRODUCTION_SWAP_SNAPSHOT_EFFICIENCY: "£prod_eff  Production Efficiency: $CURRENT|R2%$ (was $RESTORED|G2%$)"
+ PRODUCTION_SWAP_SNAPSHOT_HINT: "Revert the changes again while the game is §Hpaused§! to restore the lost Efficiency and progress in full.\n§ROnce time passes, the change becomes permanent.§!"
+ PRODUCTION_SWAP_SNAPSHOT_CHANGES_HEADER: "§HChanges:§!"
+ PRODUCTION_SWAP_SNAPSHOT_EQUIPMENT_CHANGE: "Equipment was $RESTORED|G$"
+ PRODUCTION_SWAP_SNAPSHOT_DESIGN_TEAM_CHANGE: "Design Team was $RESTORED|G$"
+ PRODUCTION_SWAP_SNAPSHOT_MODULE_CHANGE: "$SLOT$ was $RESTORED|G$"
+ PRODUCTION_SWAP_SNAPSHOT_UPGRADE_CHANGE: "$UPGRADE$ was $RESTORED|G$"
+ PRODUCTION_SWAP_SNAPSHOT_NONE: "None"
  PRODUCTION_EQUIPMENT_FILTER:0 "Infantry & Artillery Equipment"
  PRODUCTION_ARMOR_FILTER:0 "Armored Vehicles"
  PRODUCTION_AIR_FILTER:0 "Aircraft"
@@ -271,8 +280,8 @@
  PRODUCTION_FILTER_RIGHTCLICK:0 "\n§GRight Click§! to toggle collapsing all of this category."
  PRODUCTION_FILTER_ARMS_FACTORIES:0 "Military Factories used"
  PRODUCTION_FILTER_DOCKYARDS:0 "Naval Dockyards used"
- 
- 
+
+
  INTEL_CIVILIAN_FACTORIES_USED_ON_TRADE:0 "Estimated Civilian Factories used on trade"
  INTEL_ARMS_FACTORIES_USED_ON_EQUIPMENT:0 "Estimated Military Factories used on military equipments"
  INTEL_ARMS_FACTORIES_USED_ON_ARMOR:0 "Estimated Military Factories used on armored vehicles"
@@ -280,8 +289,8 @@
  INTEL_DOCKYARDS_USED_ON_CAPITAL:0 "Estimated Naval Dockyards used capital ships"
  INTEL_DOCKYARDS_USED_ON_SCREEN:0 "Estimated Naval Dockyards used screen ships"
  INTEL_DOCKYARDS_USED_ON_OTHER:0 "Estimated Naval Dockyards used other ships"
- 
- 
+
+
  PRODUCTION_DRAG_N_DROP:0 "§GDrag and drop§! to change the §Ypriority§!."
  PRODUCTION_COLLAPSE:2 "§GClick§! to collapse.\n§GCtrl + Click§! to collapse all of this category.\n§GShift + Click§! to collapse all Production Lines."
  PRODUCTION_EXPAND:2 "§GClick§! to expand.\n§GCtrl + Click§! to expand all of this category.\n§GShift + Click§! to expand all Production Lines."

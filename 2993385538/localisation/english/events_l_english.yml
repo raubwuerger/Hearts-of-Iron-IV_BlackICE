@@ -6,6 +6,13 @@
  germany.4.t:0 "Anschluss"
  germany.4.d:0 "Repeated uprisings in Austria clearly show that the people there long to be united with our Reich. It is now time to take action and allow the will of the people to be made manifest."
  germany.4.a:0 "How can anyone say that Austria is not German?!"
+ germany.4.generals.tt:0 "Some Austrian Generals join the German Army:\n"
+ germany.4.general.tt:0 "\n$ARMY_LEADER_STATS_SHORT$\n"
+ germany.4901.t:0 "The Old Field Marshal"
+ germany.4901.d:0 "In Troppau, now part of the Reich, Field Marshal Eduard von Böhm-Ermolli lives in retirement. For nearly four years he commanded the Austro-Hungarian Second Army on the Eastern Front. Two decades have passed since he laid down his command.\n\nThe Army High Command has drafted a letter honoring the old field marshal's service. One question remains before it is sent. Should we invite him to take up his baton once more?"
+ germany.4901.a:0 "Offer him a field command."
+ germany.4901.a.tt:0 "§Y$GER_eduard_von_boehm_ermolli$§! joins the German Army as a Field Marshal.\n£experience_neutral_texticon §G2§!  £trait_attack §G1§!  £trait_defense §G2§!  £trait_planning §G2§!  £trait_logistics §G1§!\nTraits: §Y$old_guard$§!, §Y$war_hero$§!"
+ germany.4901.b:0 "Give him only the title of honorary marshal."
  germany.3.t:0 "Further improvements to the Autobahn"
  germany.3.d:0 "Since its inception in 1933, the autobahn project has been a glorious success. The construction efforts have reduced unemployment, and the wide roads stand as a monument to Germany's economic recovery. Much work remains to be done, however."
  germany.3.a:0 "Excellent"
@@ -19,14 +26,18 @@
  germany.6.b:0 "Refuse"
  germany.11.t:0 "The Molotov-Ribbentrop Pact"
  germany.11.d:0 "The German Foreign Ministry have proposed a non-aggression pact between our two nations. This treaty will greatly increase our mutual trade, and an additional secret protocol suggests the division of Eastern Europe into German and Soviet spheres.\n\nWhile the fascists in Berlin may not be trustworthy, this pact will allow us to deal with Finland, the Baltic States and Romania without fear of outside interference. The eastern territories of Poland will also befall us in the event of a Polish collapse."
+ germany.11.d2:0 "The Soviet Foreign Ministry have proposed a non-aggression pact between our two nations. This treaty will greatly increase our mutual trade, and an additional secret protocol suggests the division of Eastern Europe into German and Soviet spheres.\n\nWhile the communists in Moscow may not be trustworthy, this pact will allow us to deal with the Allies without fear of outside interference."
  germany.11.a:0 "Sign the treaty."
- germany.11.a.tt:0 "§RWhile the pact is in effect, the Closed Economy trade policy will be unavailable.\nThe War With Germany focus will be unavailable for two years.§!\n"
+ germany.11.a.tt:0 "§RWhile the pact is in effect, the Closed Economy trade policy will be unavailable.§!\n"
  germany.11.b:0 "No deals with the fascists!"
- germany.12.t:0 "Moscow Signs the Pact"
+ germany.11.c:0 "No deals with the communists!"
+ germany.12.t:0 "[From.GetName] Signs the Pact"
  germany.12.d:0 "The Soviet Union has wisely agreed to sign our non-aggression pact. This means that we are free to act without risk of Soviet intervention.\n\nUnfortunately, some of our friends now question Germany's commitment towards the ultimate destruction of communism. When matters with Poland and France have been settled, we may need to revisit this treaty, but that is a discussion for another time..."
+ germany.12.d2:0 "The German Reich has wisely agreed to sign our non-aggression pact. This means that we are free to act without risk of German intervention."
  germany.12.a:0 "Excellent."
  germany.13.t:0 "Moscow Rejects the Pact"
  germany.13.d:0 "The Soviet Union has refused to sign our non-aggression pact! This complicates matters, since we cannot deal decisively with Poland or France without the risk of the Bolsheviks getting themselves involved."
+ germany.13.d2:0 "The German Reich has refused to sign our non-aggression pact! This complicates matters, since we cannot deal decisively with the Baltics and Finland without the risk of the German getting themselves involved."
  germany.13.a:0 "Curse them!"
  germany.14.t:0 "The Partitioning of Poland"
  germany.14.d:0 "Poland is ours, but the eastern parts fall under the Soviet sphere of influence according to the stipulations of the Molotov-Ribbentrop Pact. Should we withdraw our forces and let the Soviets occupy this territory? Failure to do so would render our treaty void."
@@ -86,8 +97,8 @@
  german_leaders_tt: "Every General will gain a random trait chosen from: §Y\n$urban_assault_specialist$ \n$ranger$ \n$motorized_leader$ \n$panzer_leader$ \n$trickster_CC$ \n$skilled_staffer$§!"
  germany.32.b: "Focus on logistics and supply"
  germany.32.c: "Continue to develop new doctrines"
- 
- 
+
+
  germany.40.t:0 "The Munich Conference"
  germany.40.d:0 "German demands for the Sudetenland region of Czechoslovakia, where a significant number of ethnic Germans live, have come to a head. Hitler has positioned forces along the Czechoslovakian border in preparation for an attack. Talks are being held in Munich between Britain, France, Italy and Germany in the hopes of negotiating a peaceful end to the Sudeten Crisis. What will the British position be?"
  germany.40.d_2:0 "German demands for the Sudetenland region of Czechoslovakia, where a significant number of ethnic Germans live, have come to a head. Hitler has positioned forces along the Czechoslovakian border in preparation for an attack. As we have already proven that we won't accept German expansionism, this means we now have another ally in the war against Germany."
@@ -132,11 +143,11 @@
  germany.54.t:0 "The Czechs Resist"
  germany.54.d:0 "The Czechs have somehow mustered the courage to fight our occupation of their country. Their best defenses were in the Sudetenland, which is now under our control, so this should be a swift campaign."
  germany.54.a:0 "Prague will soon be ours."
- 
+
  germany.55.d:0 "The end of Czechoslovakia is at hand, and our forces are marching into Prague at this very moment. With the surrender of the Czechoslovakian military, we have liberated vast quantities of armaments. Their tanks, in particular, should serve our forces well.\n\nBöhmen will be annexed into Germany as a protectorate, but what should become of Slovakia? They are in both ours and the Hungarian sphere of interest now."
- 
- 
- 
+
+
+
  germany.55.a:0 "Set up Slovakia as a puppet state."
  germany.55.c:0 "Partition Czechoslovakia with Hungary."
  germany.55.b:0 "We are not interested"
@@ -434,7 +445,6 @@
  spain.7.d:0 "[SPA.GetLeader] has arrived at Hendaye with what can only be described as an imperial wishlist. The Spanish delegation demands full control of French Morocco, expanded rights in Algeria, sweeping guarantees of post-war Axis support, and heavy military and economic aid in the short term.\nThe Führer is visibly furious. “Spain asks for the spoils of war, yet fights no war,” he fumes to Ribbentrop. Yet some within the Foreign Ministry argue that rejecting Spain entirely could push them further toward Anglo-American dependency—the same nations currently propping them up with food and fuel.\nTo give in is to risk Vichy’s collapse. To refuse may render Spain permanently aloof.\nThere is no ideal choice."
  spain.7.a:0 "Reject this madness—[SPA.GetLeader] must learn his place"
  spain.7.b: "Accept the demands—Spain joins us on its terms"
- GER_aid_to_SPA_TT: "Gains §Y$GER_aid_to_SPA$§!\n   $civilian_factory_use$ = §R[?GER_facto_use_TT]§!\n   $food_sent$ = §R[?GER_food_to_spain_TT]§!"
  spain.8.t:0 "Madrid Reclaimed"
  spain.8.d:0 "The war is won. Madrid is ours again and we have an opportunity to make the age old city the center of Spain once again. It has seen much battle and will require rebuilding. What better way to do this than making it our capital?"
  spain.8.a:0 "Move capital to Madrid"
@@ -1081,9 +1091,9 @@
  soviet.62.t:0 "Soviets violate the pact"
  soviet.62.desc:0 "Despite repeated assurances, the Soviets have so far not pulled back their troops, nor have they made any move to turn over the territories and return to the borders we have agreed on. It appears that they have no intention of following the treaty."
  soviet.62.a:0 "It was not even worth the ink!"
- soviet.63.t:0 "Soviets violate the pact"
- soviet.63.desc:0 "Despite repeated assurances, the Soviets have so far not attacked Poland in any way, nor have they made any move to redraw the borders of Eastern Europe like we have agreed on. It appears that they have no intention of following the treaty."
- soviet.63.a:0 "When Poland is done we will get to you..."
+ soviet.63.t:0 "We have violated the pact"
+ soviet.63.desc:0 "Despite repeated assurances, we have failed to meet our obligations by attacking Poland. While still following their own commitments, the German Reich has seriously called the Treaty into question."
+ soviet.63.a:0 "Damn"
  brazil.1.t:0 "[From.GetNameDefCap] Requests Membership in the [ROOT.GetFactionName]"
  brazil.1.d:0 "[From.GetNameDefCap] has approached us about joining [ROOT.GetFactionName]."
  brazil.1.a:0 "We welcome them"
@@ -1135,12 +1145,16 @@
  finland.7.b:0 "We must keep fighting!"
  finland.8.t:0 "[From.GetNameDefCap] Offers Concessions"
  finland.8.d:0 "The war with [From.GetNameDef] has been a costly affair, but as we have been able to push back the [From.GetAdjective] army, they have presented us with a compelling offer. We are given control of strategically important areas, but need to withdraw our troops and cease further hostilities.\nThis will end our offensive on [From.GetNameDef] without full control over the region, but will in turn allow us to focus on extending our sphere of influece in other parts of the world."
- finland.8.a:0 "Our soldier are needed elsewhere"
+ finland.8.a:0 "Our soldiers are needed elsewhere"
  finland.8.b:0 "We need all of [From.GetNameDef]"
+ finland.8.c:0 "Our soldiers are needed elsewhere"
  finland.9.t:0 "[From.GetNameDefCap] Refuses"
  finland.9.d:0 "The negotiations initiated with [From.GetNameDef] has broken down. It was obviously a ruse to waste our time while the [From.GetAdjective] army positioned for yet another assault on [ROOT.GetAdjective] territory.\n\n[ROOT.GetNameDef] will stand tall and fight till the bitter end."
  finland.9.a:0 "They shall bleed for every step!"
  FIN_agree_peace:0 "Finland agrees to Soviet demands and cedes §YKarjala, Salla and Petsamo§!."
+ finland.10.t: "Soviet Union accepts our surrender"
+ finland.10.d: "The Soviet Union has accepted our conditions and ceased hostilities."
+ finland.mod.a: "Its time to rebuild"
  finland.11.t:0 "Soviets demand complete Submission"
  finland.11.d:0 "Encouraged by our complete lack of resistance the Soviet diplomats have pressed further claims, demanding more territories, that the country disarm, that vital industries come under soviet control and that our Navy be available for joint soviet operations"
  finland.11.a:0 "We have left ourselves no Choice"
@@ -1149,7 +1163,7 @@
  finland.16.a:0 "Hyvästi"
  japan.1.d:0 "Chinese authorities claim that the 'breaking point' has been reached in regards to our 'unwarranted aggressions' towards China! Our demands for reparations have been refused, and there are reports of Japanese nationals coming under attack in Shanghai. If we needed an excuse to deal decisively with the Chinese, this is it!"
  japan.1.a:0 "They will pay for this!"
- JAP_warlords_will_join:0 "Chinese warlords with above §Y30% £fascism  fascism§! support will seek to join our war against [CHI.GetName]."
+ JAP_warlords_will_join:0 "Chinese warlords with above §Y30% £fascism  Fascism§! support will seek to join our war against [CHI.GetName]. If [CHI.GetName] has completed the §Y$KMT_fortify_land$§! focus [PGR.GetName] requires §Y40% £fascism  Fascism§!"
  japan.2.d:0 "Surprisingly, the Chinese have chosen to back down following the skirmish at the Marco Polo Bridge. They understand that angering us carries a steep price, and have agreed to extensive territorial concessions that include Beijing and its surrounding regions. Little by little, China is becoming ours."
  japan.2.a:0 "The war will have to wait."
  japan.3.t:0 "[JAP.GetName] Cedes Land"
@@ -1338,18 +1352,21 @@
  usa.79.a:0 "Who knows how long the opportunity will last?"
  usa.88.t:0 "UK Prime Minister Addresses Congress"
  usa.88.d:0 "Eager to signal cooperation between the United States and United Kingdom, the Prime Minister of the British Empire arrived in the District of Columbia to address the Congress in a series of speeches. He called for intimate military cooperation and demonized the 'dictator states' arrayed against both their nations."
- usa.88.a:0 "Together We Stand!" 
- usa.89.t:0 "Remington Rand Strike"
- usa.89.d:0 "The Remington Rand strike of 193637 was a strike by a federal union affiliated with the American Federation of Labor (AFL) against the Remington Rand company.  The strike began in May 1936 and ended in April 1937", although the strike settlement would not be fully implemented until mid-1940.\n\nThe strike is notorious for spawning the Mohawk Valley formula, a corporate plan for strikebreaking to discredit union leaders, frighten the public with the threat of violence, use local police and vigilantes to intimidate strikers," form puppet associations of "loyal employees" to influence public debate", fortify workplaces, employ large numbers of replacement workers, and threaten to close the plant if work is not resumed.\n\nThe Mohawk Valley formula was described in an article by company President James Rand, Jr., and published in the National Association of Manufacturers Labor Relations Bulletin in the fourth month of the strike.  The article was widely disseminated in pamphlet form by the National Association of Manufacturers (NAM) later that year.  In a landmark decision," the National Labor Relations Board called the Mohawk Valley formula 'a battle plan for industrial war."
- usa.89.a:0 "This economy must be brought under control"
- usa.90t:0 "Rubber Workers' Strike"
- usa.90.d:0 "Factory workers including those who worked for all three major rubber makers in Akron", Ohio faced poor working conditions, low wages, and benefits close to none.  These conditions resulted in workers establishing the United Rubber Workers in 1935, who organized the first major strike in the Akron Rubber Industry.  The workers resorted to using long picket lines and sit-down strike.  This prevented the companies from hiring scab workers which would interfere with getting their demands met.  Factory management was reluctant to use physical force because of the possibility of damage to plant property.  The then Akron mayor, Lee D. Schroy, attempted to use police force to put and end to the strike," but officers refused to do so when they confronted the thousands of organized workers.  The strike was successful in getting Goodyear Rubber to negotiate better contracts for the workers of the United Rubber Workers"
- usa.90.a:0 "People need cars, though!" 
- usa.91.t:0 "Seattle Post-Intelligencer Newspaper Strike"
- usa.91.d:0 "From August 19 to November 29",1936, 35 newspaper writers employed by the Seattle Post-Intelligencer went on strike.  The newspaper had about 70 employees on the news staff, including reporters, library employees, and employees in the home economics department.  The strikers were members of the fledgling American Newspaper Guild led by the nationally famous journalist Heywood Broun.\n\nThe strike protested arbitrary dismissals and assignment changes and other efficiency moves by the newspaper.  It got the support and solidarity of other unions, including the Teamsters led by Dave Beck (1894-1993)," and was one of the first significant and successful strikes by white collar workers in the United States."
- usa.91.a:0 "Nerds on typewriters caused this?"
+ usa.88.a:0 "Together We Stand!"
+ usa.89.t:0 "The United States requests embargo on the Axis"
+ usa.89.desc:0 "In their efforts to cull Axis influence American President [USA.GetLeader] has called on all democratic nations to impose a trade embargo on members of the Axis."
+ usa.89.a:0 "We stand with democracy"
+ usa.89.a.tt: "Embargo §YEvery [GER.GetFactionName] Member§!"
+ usa.90.a.tt: "Embargo §YEvery [JAP.GetFactionName] Member§!"
+ usa.89.b:0 "Unacceptable"
+ usa.90.t:0 "The United States requests embargo on Japan"
+ usa.90.desc:0 "In their efforts to cull Japanese influence American President [USA.GetLeader] has called on all democratic nations to impose a trade embargo on members of the [JAP.GetFactionName]."
+ usa.90.a:0 "People need cars, though!"
+ usa.91.t:0 "US Lend Lease"
+ usa.91.desc:0 "The US Government under [USA.GetLeader] has successfully passed the Lend Lease Act, allowing them to supply [ENG.GetNameDef], the [SOV.GetName] as well as [CHI.GetNameDef] with massive amounts of equipment and economic aid in their struggle against the fascist threat."
+ usa.91.a:0 "Great"
  usa.92.t:0 "Little Steel Strike"
- usa.92.d:0 "On Memorial Day, hundreds of sympathizers gathered at Sam's Place, headquarters of SWOC.  As the crowd marched across the prairie towards the Republic Steel mill, a line of Chicago policemen blocked their path.  When the foremost protestors argued their right to continue, a tree branch was tossed at the police lines and the police fired on the crowd.  As the crowd fled," police bullets killed ten people and injured 30.  Nine people were permanently disabled and another 28 had serious head injuries from police clubbing"
+ usa.92.d:0 "On Memorial Day, hundreds of sympathizers gathered at Sam's Place, headquarters of SWOC.  As the crowd marched across the prairie towards the Republic Steel mill, a line of Chicago policemen blocked their path.  When the foremost protestors argued their right to continue, a tree branch was tossed at the police lines and the police fired on the crowd.  As the crowd fled,\" police bullets killed ten people and injured 30.  Nine people were permanently disabled and another 28 had serious head injuries from police clubbing"
  usa.92.a:0 "It just doesn't stop..."
  japan.27.t:0 "Operation AI Successful"
  japan.27.d:0 "The carrier forces of our Navy have conducted a suprise attack on the US Fleet located at Pearl Harbor.\n\n\"One hour and forty minutes after leaving the carriers I knew that we should be nearing our goal. Small openings in the thick cloud cover afforded occasional glimpses of the ocean, as I strained my eyes for the first sight of land. Suddenly a long white line of breaking surf appeared directly beneath my plane. It was the northern shore of Oahu.\nVeering right toward the west coast of the island, we could see that the sky over Pearl Harbor was clear. Presently the harbor itself became visible across the central Oahu plain, a film of morning mist hovering over it. I peered intently through my binoculars at the ships riding peacefully at anchor. One by one I counted them. Yes, the battleships were there all right, eight of them!\nIt was 0749 when I ordered my radioman to send the command, 'Attack!' He immediately began tapping out the pre-arranged code signal: 'TO, TO, TO...'\nLeading the whole group, Lieutenant Commander Murata's torpedo bombers headed downward to launch their torpedoes, while Lieutenant Commander Itayay's fighters raced forward to sweep enemy fighters from the air. Takahashi's dive-bomber group had climbed for altitude and was out of sight. My bombers, meanwhile, made a circuit toward Barbers Point to keep pace with the attack schedule. No enemy fighters were in the air, nor were there any gun flashes from the ground.\nAs the bombers completed their runs they headed north to return to the carriers. Pearl Harbor and the air bases had been pretty well wrecked by the fierce strafings and bombings. The imposing naval array of an hour before was gone. Anti Aircraft fire had become greatly intensified, but in my continued observations I saw no enemy fighter planes. Our command of the air was unchallenged.\""
@@ -1528,18 +1545,18 @@
  usa.75.a:0 "Ai"
  usa.75.d:0 "Ai"
  usa.75.t:0 "Ai"
- 
+
  usa.99.t:0 "Axis Invasion!" #event for ENG
  usa.99.desc:0 "For the first time since over 140 years hostile troops have crossed the Channel and established a beachhead on our shore. Our Generals are still assessing the situation to figure out the seriousness, but either way are determined to repel the invasion. Can we defend against Axis forces on our own if this turns out to be more than a simple probing attack?"
- 
- usa.100.t:0 "Axis Invasion of British Isles!" #event for USA 
+
+ usa.100.t:0 "Axis Invasion of British Isles!" #event for USA
  usa.100.desc:0 "In the morning hours of [?global.date.GetDateStringNoHour], for the first time after over 140 years, hostile troops have crossed the Channel and established a beachhead on the British Islands. The British Prime Minister, [ENG.GetLeader], has called on the United States to aid them in their struggle for survival against this Axis of Evil and requested military assistance."
- 
+
  usa.101.t:0 "United States joins the War!" #news event if US accepts
  usa.101.desc:0 "After Axis troops have set foot on the British Isles, the Prime Minister, [ENG.GetLeader], has called on the United States to assist Britain in their defense against the Axis.\n After an emergency session of congress President [USA.GetLeader] has publicly announced that the US will aid Britain in their struggle and join their defensive war to stop the Axis for good."
  usa.102.t: "Reinstatement of [FRA.GetNameDef]"
  usa.102.desc: "With Paris and much of the countryside liberated it is time to formally reinstate [FRA.GetNameDef] under the leadership of [FRA.GetLeader]. [ENG.GetNameDefCap], [SOV.GetNameDef] and [USA.GetNameDef] have formally recognized the French Provisional Government as the official Government of France and are expecting them today in Paris to hand over the liberated country."
- 
+
  news.1.t:0 "Marco Polo Bridge Incident"
  news.1.d:0 "Japanese and Chinese forces have skirmished inconclusively over the strategic Marco Polo Bridge located just southwest of Beijing. \n\n[CHI.GetNameDef] has rejected [JAP.GetNameDef]'s demands for an apology and territorial concessions, claiming instead that the 'breaking point' of Japanese aggression has been reached. \n\nDiplomats fear that the volatile situation could result in war at any time."
  news.1.a:1 "Interesting times indeed."
@@ -2610,6 +2627,13 @@
  news.288.a:0 "An alliance of desperation."
  news.288.b:0 "This changes nothing!"
  news.288.c:0 "An unstable alliance."
+
+ news.409.t: "Yellow River Blown"
+ news.409.desc: "In a last ditch attempt to halt the oncoming might of the [JAP.GetAdjective] forces, the network of dikes and flood defenses along the Yellow River were destroyed by the [FROM.GetAdjective] army.\n\nThe ensuing flash floods have displaced huge numbers of the rural population, who were given only a brief window to prepare.\n\nIt remains to be seen if this act can buy the [FROM.GetAdjective] military enough time to regroup and face further combat."
+ news.409.a: "Understood."
+ news.409.b: "This cannot stop the inevitable."
+ news.409.c: "A humanitarian tragedy."
+
  ace_promoted.1.t:0 "Ace Pilot Promoted"
  ace_promoted.2.t:0 "A Wild Ace Appears"
  ace_promoted.1.d:0 "Few take as many risks as the brave pilots of the [ROOT.GetAdjective] air force. [From.GetName] [From.GetSurname], a skilled pilot known under the callsign [From.GetCallsign], has distinguished [From.GetHerselfHimself] in not only returning alive from the recent mission over [From.GetMissionRegion], but living through significant victories in many critical encounters.\n\nHeld up as a shining example of [ROOT.GetAdjective] courage, [From.GetName]'s recent promotion has been highly publicized. Although the people may view war as more hell than glory, many are glad to see that there are still heroes to rally behind."
@@ -2851,10 +2875,10 @@
  britain.21.t:0 "Tizard triumphant"
  britain.21.d:0 "The US government has not only agreed to our initial proposal but even offered a more long-term cooperation between researchers in our nations."
  britain.21.a:0 "Outstanding!"
- 
+
  britain.30.t:0 "Anglo - Polish Alliance?"
  britain.30.desc:0 "We believed we could stop German lust for expansion by appeasement, with threats, with dire consequences this world has never seen before. It was all for naught. Nowadays the Czechoslovak state has been disbanded, usurped by the German State, with it showing no sign of stopping its unlawful aggression against peaceful neighbors. During their session today, the British Parliament has made it very clear they demand our government to put a stop to German Expansion once and for all, and have advocated for the signing of an Anglo - Polish alliance, to protect the integrity of the Polish State."
- 
+
  soviet.18.t:0 "Mexico Refuses to hand over Trotsky"
  soviet.18.d:0 "Mexico has refused to hand over the Traitor"
  soviet.18.a:0 "We shall have to go get him on our own then!"
@@ -3207,7 +3231,7 @@ nuke_dropped.1.t:0 "Atomic Bombing of [From.From.GetName]"
  nuke_dropped.1.a:0 "The Atomic Era has truly begun."
  nuke_dropped.1.b:0 "We will do whatever is necessary to protect the [ROOT.GetAdjective] people."
  nuke_dropped.2.t:0 "Atomic Bombing of Hiroshima"
- nuke_dropped.2.d:0 ""The streets were like a scene from hell."\n - Kuniyoshi Aikawa\n\nToday, a nuclear bomb was detonated over the city of Hiroshima at an altitude of 580 meters, launched by [?global.nukecountry.GetNameDef]. More than two thirds of the city were instantly destroyed. Despite the city being built to withstand earthquakes, only a few sturdy structures survived the blast.\n\nWhile the power of the atomic bomb has been played up in the public mind, the human cost of the weapon has been played down. Neither side wants to contemplate the horror of the event, but its legacy will be one of lives lost in the blink of an eye and lasting fallout."
+ nuke_dropped.2.d:0 "\"The streets were like a scene from hell.\"\n - Kuniyoshi Aikawa\n\nToday, a nuclear bomb was detonated over the city of Hiroshima at an altitude of 580 meters, launched by [?global.nukecountry.GetNameDef]. More than two thirds of the city were instantly destroyed. Despite the city being built to withstand earthquakes, only a few sturdy structures survived the blast.\n\nWhile the power of the atomic bomb has been played up in the public mind, the human cost of the weapon has been played down. Neither side wants to contemplate the horror of the event, but its legacy will be one of lives lost in the blink of an eye and lasting fallout."
  nuke_dropped.2.a:0 "How many more will fall before this war ends?"
  nuke_dropped.2.b:0 "We must act quickly to aid the victims."
  nuke_dropped.3.t:0 "Atomic Bombing of Nagasaki"
@@ -3255,7 +3279,7 @@ nuke_dropped.1.t:0 "Atomic Bombing of [From.From.GetName]"
  nuke_dropped.13.d:0 "The beautiful city of Stockholm, proud Venice of the North, was struck by a nuclear bomb launched by [?global.nukecountry.GetNameDef] today. Despite their best efforts to stay neutral in the past, the Swedes have now paid the ultimate price for international conflict. The epicenter of the blast was in the middle of south central Stockholm, an area intended for future development and grand construction projects, now irreversibly destroyed.\n\nMuch of the city is beyond recognition, but the old structures at Slussen seem to have survived the blast better than expected. It has been decided that it should stand untouched forever as a monument to the city's resilience."
  nuke_dropped.13.a:0 "With this, Swedish neutrality will be but a memory."
  nuke_dropped.13.b:0 "The Swedish tiger will not lose its stripes!"
-  soviet.30.t:0 "Germany Rejects"
+ soviet.30.t:0 "Germany Rejects"
  soviet.30.d:0 ""
  soviet.30.a:0 ""
  soviet.30.b:0 "No, we'll pay the iron price!"
@@ -3327,7 +3351,7 @@ nuke_dropped.1.t:0 "Atomic Bombing of [From.From.GetName]"
  usa.20.a:0 "In our hearts we will always be [ROOT.GetAdjective]"
  usa.20.a_tt:0 "[ROOT.GetNameWithFlag] gains: §YUS Influence§!"
  usa.22.t:0 "The Battle of Brisbane"
- usa.22.d:0 "All civilian police reserves in the city of Brisbane were deployed as two days of intense brawling finally ended between American and Australian servicemen. The skirmish started as American military police and a small group of Australian soldiers came to blows outside a post exchange. The situation escalated and was followed by brutal fighting between the two allies which left hundreds injured and one Australian soldier dead. The affair is a result of increasingly dangerous tensions between American and Commonwealth servicemen over pay, women, and access to rationed goods. The events will surely have an effect on relations between the two pacific allies as they continue in their fight against Japanese tyranny. "They're overpaid, oversexed, and over here" can be heard from many Australian and British servicemen around the world."
+ usa.22.d:0 "All civilian police reserves in the city of Brisbane were deployed as two days of intense brawling finally ended between American and Australian servicemen. The skirmish started as American military police and a small group of Australian soldiers came to blows outside a post exchange. The situation escalated and was followed by brutal fighting between the two allies which left hundreds injured and one Australian soldier dead. The affair is a result of increasingly dangerous tensions between American and Commonwealth servicemen over pay, women, and access to rationed goods. The events will surely have an effect on relations between the two pacific allies as they continue in their fight against Japanese tyranny. \"They're overpaid, oversexed, and over here\" can be heard from many Australian and British servicemen around the world."
  usa.22.a:0 "Chocolate soldiers"
  usa.22.b:0 "They're overpaid, oversexed, and over here"
  usa.23.t:0 "US Protection"
@@ -3409,7 +3433,7 @@ nuke_dropped.1.t:0 "Atomic Bombing of [From.From.GetName]"
  britain.33.a: "Call up our officials in Dublin to crack down on these madmen!"
  britain.34.t: "Mass Hysteria in the North – The Halifax Slasher Strikes Fear and Confusion!"
  britain.34.d: "The town of Halifax, West Yorkshire, has erupted into panic over reports of a mysterious assailant known only as the “Halifax Slasher.” Over the past several nights, individuals—mostly young women—have claimed to be attacked by a figure wielding a razor or blade, leading to widespread alarm, vigilante patrols, and even mass arrests.\nBut as Scotland Yard investigators descended on the town, a chilling realization has begun to emerge: most of the reports are false. Many of the injuries were self-inflicted or imagined, amplified by a wave of hysteria, media sensationalism, and local gossip. The public, starved for information and already anxious amidst continental tensions, latched onto the figure of the “Slasher” as both villain and explanation.\nWhile the “attacks” have ceased, the damage is done. Public trust in police, press, and government competence has been shaken, and the entire affair stands as a grim reminder of how fear—unfounded or not—can sweep through even the calmest of towns like wildfire."
- britain.34.a: "Glad that's over"
+ britain.34.a: "Glad that’s over"
  britain.35.t: "A German Conservative Warns of Hitler’s Path"
  britain.35.d: "Carl Friedrich Goerdeler, former mayor of Leipzig and a known opponent of Hitler's more radical policies, has discreetly reached out to British diplomats through unofficial backchannels. Though still residing in Germany, Goerdeler has made clear his distaste for Nazi totalitarianism, rearmament, and expansionism, warning that war is inevitable if the West continues to appease Berlin.\nHe has offered internal insights into the Reich's cabinet tensions, military dissent, and the undercurrent of civilian opposition. While many in Whitehall remain skeptical, others—particularly in the Foreign Office—view his outreach as a valuable intelligence opportunity and a sign that not all of Germany stands behind Hitler’s path.\nThe question remains: Do we engage with men like Goerdeler as potential allies of conscience—or is this another ploy by Berlin’s rival factions?"
  britain.35.a: "Hitler's ambitions grow increasingly dangerous to stability"
@@ -3490,7 +3514,7 @@ nuke_dropped.1.t:0 "Atomic Bombing of [From.From.GetName]"
  britain.58.t: "Britain loses Territory - [?lost_colony_state.GetName]"
  britain.58.d: "We have lost the state of [?lost_colony_state.GetName] against formations of [From.GetNameDef], leading to our remaining colonies doubting our ability to protect them against hostile forces."
  britain.58.b: "Move camera to [?lost_colony_state.GetName]"
- 
+
  britain.137.t:0 "The Commonwealth is Diminished"
  britain.137.d:0 "A Nation has increased its independence from us"
  britain.137.a:0 "Keep Calm and Carry On"
@@ -3519,9 +3543,6 @@ nuke_dropped.1.t:0 "Atomic Bombing of [From.From.GetName]"
  poland.6.d:0 "Britain and Poland signed a naval agreement at the Foreign Office. This agreement closely aligned with the principles and provisions of the London Naval Treaty, a significant international treaty that aimed to regulate naval armaments and promote naval disarmament.\nThe naval agreement between Britain and Poland reflects their shared commitment to maintaining regional stability and promoting peace through arms control. By signing this agreement, both countries expressed their willingness to adhere to the restrictions and limitations outlined in the London Naval Treaty.\nThe signing of this naval agreement signifies the mutual understanding and cooperation between Britain and Poland in matters of naval armament. It emphasizes their joint efforts to prevent an arms race at sea and to foster an environment of trust and cooperation among nations.\nUnder the terms of the agreement, Britain and Poland will work together to implement the provisions of the London Naval Treaty and ensure compliance with the agreed-upon limitations on naval forces. This collaboration will involve regular communication, exchange of information, and joint efforts to promote transparency and build confidence in naval matters."
  poland.6.a:0 "We have no wish to Challenge the Royal Navy"
  poland.6.b:0 "Further agreements maintain our grip on the seas"
- poland.7.t:0 "Poland Refuses Protection"
- poland.7.d:0 "Despite making the most generous offer we possibly could, attempting an agreement where Poland would cede its eastern territory for a promise of a future share of Germany, [From.GetLeader] has rejected our diplomatic efforts. Poland has chosen the hard path, for us, but even more so for themselves."
- poland.7.a:0 "What cannot be bought must be seized."
  poland.8.t:0 "Poland Granted Eastern Germany"
  poland.8.d:0 "As previously agreed upon, after the annexation of eastern Germany territories by the Soviet Union, some of these will become under Polish control as recompense for the past transfer of eastern Poland to the Soviet Union."
  poland.8.a:0 "A shift to the west was the best we could hope for, under the circumstances."
@@ -3536,12 +3557,12 @@ nuke_dropped.1.t:0 "Atomic Bombing of [From.From.GetName]"
  poland.12.d:0 "Private Wojtek has proven himself a uniquely valuable member of our supply lines. Even during the heat of combat, small arms fire brushing the hair on his head, arms and legs, he did not drop a single crate of munitions. This brave soldier ensured our artillery could keep firing, and was thereby instrumental in defeating the enemy. As a result of this it has been decided that Wojtek should be promoted."
  poland.12.a:0 "May we all take inspiration from his bravery"
  poland.12.b:0 "We don't want any bears!"
- 
+
  poland.17.t:0 "[ENG.GetNameDefCap] offers protection"
  poland.17.desc:0 "After the events that happened in Czechoslovakia, the German Reich has lost all credibility and its erratic behavior threaten peace in Europe once more. [ENG.GetNameDef] is determined to stop further German aggression in the region, and Prime Minister [ENG.GetLeader] has proposed the creation of an Anglo-Polish alliance to deter further aggressors."
  poland.17.a:0 "Poland is save!"
  poland.17.b:0 "We dont need their help"
- 
+
  poland.16.t:0 "Nepal joins the Allies"
  poland.16.d:0 "Following the German invasion of Poland, the Kingdom of Nepal declared war on Germany on September 4, 1939"
  poland.16.a:0 "Any and all aid is welcomed"
@@ -3589,15 +3610,15 @@ nuke_dropped.1.t:0 "Atomic Bombing of [From.From.GetName]"
  generic.101.desc:0 "The leader of [From.GetNameDef], [From.GetLeader], has stated that his country will accept our demands."
  generic.102.t:0 "[From.GetNameDef] has accepted our offer"
  generic.102.desc:0 "The leader of [From.GetNameDef], [From.GetLeader], has stated that his country will accept our offer."
- 
+
  generic.105.t:0 "[From.GetNameDef] has declined our request"
  generic.105.desc:0 "The leader of [From.GetNameDef], [From.GetLeader], has stated that his country will not accept our offer."
  generic.106.t:0 "[From.GetNameDef] has declined our demands"
  generic.106.desc:0 "The leader of [From.GetNameDef], [From.GetLeader], has stated that his country will not accept our demands."
  generic.107.t:0 "[From.GetNameDef] has declined our offer"
  generic.107.desc:0 "The leader of [From.GetNameDef], [From.GetLeader], has stated that his country will not accept our offer."
- 
- 
+
+
  country_capitulated.0.t:0 "[ROOT.GetName] has capitulated"
  country_capitulated.0.d_positive_both_no_faction:1 "\n[From.From.GetLeader] has announced that the cowardly [ROOT.GetAdjective] nation could no longer withstand the pressure from the overwhelming presence of [From.From.GetAdjective] forces throughout the country. The [ROOT.GetAdjective] government chose to flee the country and has gone into exile. Their main forces have capitulated, and [From.From.GetNameDef] is now in control of their home area.\nThough the war continues elsewhere, this is a great victory for [From.From.GetNameDef]."
  country_capitulated.0.d_positive_prev_no_faction:1 "\n[From.From.GetLeader] has announced that the cowardly [ROOT.GetAdjective] nation could no longer withstand the pressure from the overwhelming presence of [From.From.GetAdjective] forces throughout the country. The [ROOT.GetAdjective] government chose to flee the country and has gone into exile. Their main forces have capitulated, and [From.From.GetNameDef] is now in control of their home area.\nThough the war against what remains of the [ROOT.GetFactionName] continues elsewhere this is a great victory for [From.From.GetNameDef]."
@@ -3621,29 +3642,29 @@ nuke_dropped.1.t:0 "Atomic Bombing of [From.From.GetName]"
  germany.999.desc:0 "Following the stunning victory of German forces, the time has come to destroy the last vestiges of bolshevist rule in Europe. Even now, the names of Stalin and Lenin disgrace two major cities in the new German Lebensraum, mocking the soldiers who gave their lives to take them. \n\nThe \"Assosciation of Veterans of the Weltkrieg\" have presented the government with a suggestion to rectify this horrible state of affairs."
  germany.999.a:0 "Let us honor the heroes of the last war!"
  germany.999.b:0 "What a preposterous suggestion!"
- 
- 
+
+
  germany.810.t:0 "Yugoslavia defeated"
  germany.810.desc:0 "Today it is official, [YUG.GetNameDef] is no more. Our forces successfully toppled the hostile government and seized control of the country. [ITA.GetNameDef] has suggested to let them take control over territories they deem important."
 
  germany.811.t:0 "The Question of Vojvodina"
  germany.811.desc:0 "Land formerly belonging to the Kingdom of Hungary, but stripped away by the crushed Yugoslavian State is now under our control. [HUN.GetNameDef] has requested we hand over control of these territories to them."
-	
+
  germany.812.t:0 "The Question of Macedonia"
  germany.812.desc:0 "There is an opportunity to correct yet another wrong doing of the failed Great War treaties. The territory of Macedonia, formerly part of [BUL.GetNameDef], is under the control of our forces. It is time to restore Bulgaria to greater glory and integrate them into our vision of Europe."
- 
+
  germany.813.t:0 "The Question of Central Macedonia"
  germany.813.desc:0 "In their efforts to pursue their vision of a Greater Bulgaria, [BUL.GetLeader] has requested we let them take control of newly conquered territories of Thrace and Central Macedonia."
- 
+
  germany.814.t:0 "The Occupation of Greece"
  germany.814.desc:0 "The mainland of Greece is under control of Axis forces and the government has fled. [ITA.GetNameDef] views Greece as their historical claims and demanded full control over it."
- 
+
  germany.815.t:0 "The Question of Croatia"
  germany.815.desc:0 "Before its destruction, [YUG.GetNameDef] has been trying to suppress the Ustaše movement with no effect. They call themselves the Croatian Revolutionary Movement, advocating for the creation of a Greater Croatia. They are willing to form a government, closely aligned to us and [ITA.GetName]."
- 
+
  germany.816.t:0 "[ITA.GetLeader] supports a Croatian State"
  germany.816.desc:0 "[ITA.GetLeader] has stated he is in support of establishing an italian-backed Croatian State, with local volunteers of the fascist Ustase movement forming a government."
- 
+
  GAME_OVER_TT:0 "§RThe game will end for you.§!"
  CAN_ANGERED_WORKERS:0 "This will upset the population"
  generic.2.t:0 "[From.GetName] seeks to join the [ROOT.GetFactionName]"
@@ -3916,8 +3937,8 @@ nuke_dropped.1.t:0 "Atomic Bombing of [From.From.GetName]"
  news_ss_14.desc:0 "The 3rd SS Division Totenkopf was formed in October 1939 first as a Infantry Division. In 1942 it was refitted to the SS-Panzergrenadier-Division 'Totenkopf'.And in December 1943 it was refitted and renamed SS-Panzer-Division 'Totenkopf'. The 3rd SS Panzer Division Totenkopf (Skull and Crossbones), also known during its existence as the 3rd SS Panzergrenadier Division Totenkopf or the 3rd SS Division Totenkopf, was one of 38 divisions of the Waffen-SS – the armed wing of the National Socialist German Workers' Party that served alongside the Wehrmacht army during World War II without being formally part of it. Prior to achieving division status, the formation was known as Kampfgruppe (battlegroup) \"Eicke\". Most of the division's initial enlisted men were SS-Totenkopfverbände (concentration camp guards), and others were members of German militias that had committed war crimes in Poland. Due to its insignia, it was sometimes referred to as the \"Death's Head Division\".\n\nIn Recruit & Deploy you can choose §BForm the SS Inf.-Div.(mot.) 'TOTENKOPF'§!."
  news_ss_15.t:0 "Form SS Pzgren.-Div. 'TOTENKOPF'."
  news_ss_15.desc:0 "In April 1942, the division broke out of the pocket. At Demyansk, about 80% of its men were killed, wounded or missing in action. The division was sent to France to be refitted in late October 1942. While there, the Division took part in Case Anton, the takeover of Vichy France in November 1942. For this operation, the division was supplied with a tank battalion and redesignated 3rd SS Panzergrenadier Division Totenkopf. The division remained in France until February 1943, when its previous commander, Theodor Eicke, resumed control..\n\nIn Recruit & Deploy you can choose §BForm the SS Pzgren.-Div. 'TOTENKOPF'§!."
- 
- 
+
+
  excellent:0 "Excellent."
  unfortunate:0 "Unfortunate."
  stability.21.t:0 "Draft Dodging"
@@ -4078,25 +4099,25 @@ nuke_dropped.1.t:0 "Atomic Bombing of [From.From.GetName]"
 #SOUTH AMERICANS COUNTRIES
  generic.56.t:0 "South America joins the war "
  generic.56.desc:0 "it's time for south americans to chose if they want to fight this war, and the side they want to join"
- generic.56.a:0 "Join Allies" 
- generic.56.b:0 "Join Axis Power" 
+ generic.56.a:0 "Join Allies"
+ generic.56.b:0 "Join Axis Power"
  generic.56.c:0 "Stay neutral"
- 
+
  generic.57.t:0 "Allies membership"
  generic.57.desc:0 "England accepted us as a new Allies membership"
- generic.57.a:0 "Let's fight" 
- 
+ generic.57.a:0 "Let's fight"
+
  generic.58.t:0 "Allies refuse"
  generic.58.desc:0 "England refused us as a new Allies power"
- generic.58.a:0 "What a shame" 
+ generic.58.a:0 "What a shame"
 
  generic.59.t:0 "Axis membership"
  generic.59.desc:0 "Germany accepted us as a new Allies membership"
- generic.59.a:0 "Let's fight" 
+ generic.59.a:0 "Let's fight"
 
  generic.60.t:0 "Axis refuse"
  generic.60.desc:0 "Germany refused us as a new Axis power"
- generic.60.a:0 "What a shame" 
+ generic.60.a:0 "What a shame"
  sia.1.t: "[SIA.GetNameDefCap] Seeks to redefine our treaty"
  sia.1.d: "Diplomats of [SIA.GetNameDef] have approached us regarding the Treaty of Friendship, Commerce and Navigation between our countries, in effect for a decade now. Its usefullness has been confirmed by both sides, but they now wish to negotiate a new treaty with a more equal balance of power."
  sia.1.a: "[SIA.GetNameDefCap] Is a independent country like any other and we shall treat them as such"

@@ -48,7 +48,7 @@
  forest_custom_tooltip: "£enemy_air_superiority_texticon  Enemy Air Superiority Bonus in Combat: §G-25.00%§!\n£cas_texticon  Ground attack factor: §R-25.00%§!"
  jungle_custom_tooltip: "£enemy_air_superiority_texticon  Enemy Air Superiority Bonus in Combat: §G-40.00%§!\n£cas_texticon  Ground attack factor: §R-40.00%§!"
  marsh_custom_tooltip: "£enemy_air_superiority_texticon  Enemy Air Superiority Bonus in Combat: §G-15.00%§!\n£cas_texticon  Ground attack factor: §R-15.00%§!"
- 
+
  hills_mod: "$hills$"
  mountain_mod: "$mountain$"
  urban_mod: "$urban$"
@@ -57,4 +57,3 @@
  forest_mod: "$forest$"
  jungle_mod: "$jungle$"
  marsh_mod: "$marsh$"
- 

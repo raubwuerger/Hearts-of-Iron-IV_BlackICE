@@ -68,7 +68,7 @@
  SOV_artillery_equipment_4:0 "85mm Divisional Gun D-44"
  SOV_artillery_equipment_4_short:0 "85mm D-44"
  SOV_artillery_equipment_4_desc:0 "Light-weight artillery capable of being broken down for transport, making it possible to bring artillery support to areas previously difficult to teach."
- 
+
  SOV_medartillery_equipment_0:0 "122mm Howitzer M1910/30"
  SOV_medartillery_equipment_0_short:0 "122mm M1910/30"
  SOV_medartillery_equipment_0_desc:0 "New howitzer designs, taking advantage of new hydraulic recoil devices and longer barrels."
@@ -84,7 +84,7 @@
  SOV_medartillery_equipment_4:0 "152mm Howitzer M1943 (D-1)"
  SOV_medartillery_equipment_4_short:0 "152mm M1943 (D-1)"
  SOV_medartillery_equipment_4_desc:0 "New howitzer designs, taking advantage of new hydraulic recoil devices and longer barrels."
- 
+
  SOV_Hvartillery_equipment_0:0 "152mm Gun M1910/30"
  SOV_Hvartillery_equipment_0_short:0 "152mm M1910/30"
  SOV_Hvartillery_equipment_0_desc:0 "Heavy Artillery refers to Heavy-caliber weapons, such as cannons and howitzers that are operated by crews, which can project munitions far beyond the effective range of personal weapons."
@@ -103,10 +103,10 @@
 
  SOV_infantrygun_equipment_0:0 "76mm M1927 Infantry Gun"
  SOV_infantrygun_equipment_0_short:0 "76mm M1927"
- 
+
  SOV_infantrygun_equipment_1:0 "76mm M1943 (OB-25) Infantry Gun"
  SOV_infantrygun_equipment_1_short:0 "76mm M1943 (OB-25)"
- 
+
 
  SOV_infantry_radio_equipment_0:0 "Radio Set A-7-A"
  SOV_infantry_radio_equipment_0_desc:0 "Portable Two-way Radio Communication for Infantry units"
@@ -258,8 +258,6 @@
  SOV_superartillery_equipment_0:0 "Coastal Artillery Battery"
  SOV_superartillery_equipment_0_short:0 "130mm/50 B13"
  SOV_superartillery_equipment_0_desc:0 ""
- SOV_railartillery_equipment_0_short:0 "TMK-3-12 Rail-Art"
- SOV_railartillery_equipment_0_desc:0 ""
  ## Infantry weapons##
  SOV_handheld_at_equipment_1:0 "PTRS-41 Handheld Anti-Tank"
  SOV_handheld_at_equipment_1_short:0 "PTRS-41 AT + mines"
@@ -533,7 +531,7 @@
  heavy_flame_soviet_tank_equipment_2:0 "Heavy Flame Tank"
  heavy_flame_soviet_tank_equipment_2_short:0 "KV-8S"
  heavy_flame_soviet_tank_equipment_2_desc:0 "Unit type: Heavy Flame Tank. \nCan convert from: KV-1S"
- 
+
  ## Archetypes ##
  amph_soviet_tank_equipment:0 "Amphibious Tanks"
  amph_soviet_tank_equipment_desc:0 "Amphibious Tanks are armored vehicles capable of amphibious landings."
@@ -691,7 +689,7 @@
  i_185_equipment_1_desc:0 "The Polikarpov I-185 is an monoplane fighter developed from the I-180."
  tech_i_185_equipment_1:0 "Polikarpov I-185"
  tech_i_185_equipment_1_desc:0 "The Polikarpov I-185 is an monoplane fighter developed from the I-180."
- 
+
  yak_1_equipment:0 "Yak-1"
  yak_1_equipment_desc:0 "The Yakovlev 1 is a light fighter aircraft. It is the production version of the I-26 prototypes."
  yak_1_equipment_1:0 "Yakovlev 1"
@@ -1426,7 +1424,7 @@
  soviet_cvnav_equipment_2_desc:0 "Russia did not develop any carrier aircraft during World War 2."
  SOV_transport_plane_equipment_1:0 "Lisunov Li-2 Transport"
  SOV_transport_plane_equipment_1_short:0 "Li-2 Transport"
- 
+
  tech_tb_1_transport_equipment_1:0 "Tupolev ANT-4"
  tb_1_transport_equipment_1:0 "Tupolev ANT-4"
  tb_1_transport_equipment_1_short:0 "ANT-4 Transport"
@@ -1451,7 +1449,7 @@
  il_12_transport_equipment_1:0 "Ilyushin Il-12"
  il_12_transport_equipment_1_short:0 "Il-12 Transport"
  il_12_transport_equipment_1_desc:0 "Transport Planes used for paradrops and supply drops. Represents several aircraft."
- 
+
  tech_r_6_scout_equipment_1:0 "Polikarpov R-6"
  r_6_scout_equipment_1:0 "Tupolev R-6 (Recon)"
  r_6_scout_equipment_1_short:0 "R-6 Recon"
@@ -1480,7 +1478,7 @@
  tu_2_scout_equipment_2:0 "Tupolev Tu-2R"
  tu_2_scout_equipment_2_short:0 "Tu-2R Recon"
  tu_2_scout_equipment_2_desc:0 "A plane developed specifically for photo reconnaissance. Relies primarily on speed and stealth to survive and will generally lose in any stand-up fight."
- 
+
  ### SOVIET NAVY ###
 
  ### SUBS ###
@@ -1638,4 +1636,4 @@
  SOV_light_carrier_1:0 "Project 71A CVL"
  SOV_light_carrier_1_desc:0 "Project 71A CVL"
 
- ## EOF ##
+ ### EOF ###

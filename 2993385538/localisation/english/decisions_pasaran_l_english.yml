@@ -81,7 +81,7 @@
  FRA_escadrile:0 "The Escadrile España"
  FRA_escadrile_desc:0 "French novelist André Malraux is a strong supporter of the republican cause; he wants to organise a volunteer air force to fight along side the republicans"
  GER_franco_help:0 "Franco Stuck"
- GER_franco_help_desc:0 "General Francisco Franco is stuck in Morocco with the republican fleet blockading him and his men from joining the fight in Spain, without him the nationalists effort may falter \n §Y Use the Operation Feuerzauber to save Franco"
+ GER_franco_help_desc:0 "General Francisco Franco is stuck in Morocco with the Republican fleet blockading him and his men from joining the fight in Spain, without him the nationalists effort may falter \n §Y Use the Operation Feuerzauber to save Franco§!"
  franco_saved:0 "Air Transports sent for Franco"
  transport_bonus:0 "Transport Planes"
  GER_franco:0 "Operation Feuerzauber"
@@ -93,5 +93,3 @@
  SPA_bombed:0 "Bombed"
  SPA_training:0 "Learn German Tactics"
  SPA_training_desc:0 "With the help of our German friends we shall use new tactics to get the most from our troops"
- 
- 

@@ -1,7 +1,23 @@
 ﻿l_english:
+ BI_PACTS_BUTTON:0 "£pact_texticon Pacts"
  DIPLO_POSITIVE:0 "Positive: $VAL|G$"
  DIPLO_NEGATIVE:0 "Negative: $VAL|R$"
  GOOD_BAD_RATIO:0 "We need at least $THRESHOLD|Y$ more §Gpositive§! than §Rnegative§! reasons for an acceptance. We currently have $RATIO|Y$."
+ DIPLOMACY_ACTIONS_HEADER: "Actions"
+ DIPLOMACY_ACTIONS_RESPONSE_HEADER: "Auto Responses"
+ DIPLOMACY_EDIT_ACTIONS_RESPONSE_HEADER: "Edit Auto Responses"
+ DIPLOMACY_CLICK_TO_EDIT: "§GClick§! to go to our country's diplomacy screen and edit §YAutomatic Responses§! to foreign diplomacy actions."
+ DIPLOMACY_CLICK_TO_EDIT_SELF: "§GClick§! to edit §YAutomatic Responses§! to foreign diplomacy actions."
+ DIPLOMACY_CLICK_TO_STOP_EDITING: "§GClick§! to stop editing."
+ DIPLOMACY_CLICK_TO_AUTO_ACCEPT: "§GClick§! to always §Gaccept§! foreign $NAME|Y$ requests."
+ DIPLOMACY_CLICK_TO_AUTO_DECLINE: "§GClick§! to always §Rdecline§! foreign $NAME|Y$ requests."
+ DIPLOMACY_CLICK_TO_DISABLE_AUTO: "§GClick§! to §Ydisable§! this automatic response."
+ DIPLOMACY_CLICK_TO_AUTO_ACCEPT_ALL: "§GClick§! to always §Gaccept§! §YALL§! foreign requests."
+ DIPLOMACY_CLICK_TO_AUTO_DECLINE_ALL: "§GClick§! to always §Rdecline§! §YALL§! foreign requests."
+ DIPLOMACY_CLICK_TO_DISABLE_AUTO_ALL: "§GClick§! to §Ydisable§! §YALL§! automatic responses."
+ DIPLOMACY_AUTO_ACCEPT: "We will always §Gaccept§! foreign $NAME|Y$ requests."
+ DIPLOMACY_AUTO_DECLINE: "We will always §Rdecline§! foreign $NAME|Y$ requests."
+ DIPLOMACY_ALL_REQUESTS: "§YAll Requests§!"
  DIPLOMACY_STAGE_COUP_ALREADY_IDEOLOGY:0 "They are already $IDE$, so it is not needed to coup them."
  BPPR_INFO:0 "$WHO$ Diplomats: $VAL$"
  DIPLOMACY_JOIN_FACTION_NOT_LEADER_OF_FACTION:0 "$COUNTRY|U$ is not the leader of $FACTION$."
@@ -259,34 +275,34 @@
  FAVOUR_AI_ACCEPT:0 "§YThey will accept§!\n"
  FAVOUR_AI_DECLINE:0 "§YThey will NOT accept§!\n"
  cancelled_favour: "Pact cancelled"
- 
- diplo_trade_bonus: "Trade Agreement"
+
+ diplo_trade_bonus: "£pact_texticon Trade Agreement"
  diplo_trade_bonus_tt: "We will receive a §G30%§! cost reduction to £resources_texticon §YResource Trading§! with each other."
- diplo_command_bonus: "Military Exchange"
+ diplo_command_bonus: "£pact_texticon Military Exchange"
  diplo_command_bonus_tt: "We will receive §G25%§! of each others £command_power_texticon §YCommand Power Gain§!."
  diplo_command_bonus_active: "\n[Root.GetFlag]§YWe currently receive the following bonus:§!\n£command_power_texticon Command Power Gain: [?ROOT.diplo_command_bonus|+=]\n[This.GetFlag]§YThey currently receive the following bonus:§!\n£command_power_texticon Command Power Gain: [?diplo_command_bonus|+=]"
- diplo_law_bonus: "Political Union"
+ diplo_law_bonus: "£pact_texticon Political Union"
  diplo_law_bonus_tt: "We will receive a §G40%§! cost reduction to select a £pol_power §YNational Policy§! the other side has already active."
- diplo_production_bonus: "Industrial Knowledge"
+ diplo_production_bonus: "£pact_texticon Industrial Knowledge"
  diplo_production_bonus_tt: "We will receive a £mil_factory_output  §YFactory Output§! bonus of up to §G10%§!, depending on the difference between our output."
  diplo_production_bonus_active: "\n[Root.GetFlag]§YWe currently receive the following bonus:§!\n£mil_factory_output  Factory Output: [?ROOT.diplo_production_bonus|+=%]\n[This.GetFlag]§YThey currently receive the following bonus:§!\n£mil_factory_output  Factory Output: [?diplo_production_bonus|+=%]"
- diplo_resource_bonus: "Resource Pact"
+ diplo_resource_bonus: "£pact_texticon Resource Pact"
  diplo_resource_bonus_tt: "We will receive §G20%§! of each others £resources_texticon §YMineral Resources Extraction factor§!."
  diplo_resource_bonus_active: "\n[Root.GetFlag]§YWe currently receive the following bonus:§!\n£resources_texticon Mineral Resources Extraction factor: [?ROOT.diplo_resource_bonus|+=%]\n[This.GetFlag]§YThey currently receive the following bonus:§!\n£resources_texticon Mineral Resources Extraction factor: [?diplo_resource_bonus|+=%]"
- diplo_experience_bonus: "Share Military Lessons"
+ diplo_experience_bonus: "£pact_texticon Share Military Lessons"
  diplo_experience_bonus_tt: "We will receive §G35%§! of each others £experience_neutral_texticon §YDaily Experience Gain§! from advisors or spirits."
  diplo_experience_bonus_active: "\n[Root.GetFlag]§YWe currently receive the following bonus:§!\n£army_experience Army Experience Gain: [?ROOT.diplo_experience_bonus_army|+=]\n£air_experience Air Experience Gain: [?ROOT.diplo_experience_bonus_air|+=]\n£navy_experience Navy Experience Gain: [?ROOT.diplo_experience_bonus_navy|+=]\n[This.GetFlag]§YThey currently receive the following bonus:§!\n£army_experience Army Experience Gain: [?diplo_experience_bonus_army|+=]\n£air_experience Air Experience Gain: [?diplo_experience_bonus_air|+=]\n£navy_experience Navy Experience Gain: [?diplo_experience_bonus_navy|+=]"
- diplo_license_bonus: "Streamlined Licenses"
+ diplo_license_bonus: "£pact_texticon Streamlined Licenses"
  diplo_license_bonus_tt: "We will receive a §G15%§! £production_licence_texticon §YProduction speed§! bonus on each others licenses."
- diplo_intelligence_bonus: "Unified Intelligence"
+ diplo_intelligence_bonus: "£pact_texticon Unified Intelligence"
  diplo_intelligence_bonus_tt: "We will receive a §G25%§! time reduction for doing £counter_intelligence_texticon §YAgency Upgrades§! the other side has already completed."
- diplo_research_bonus: "Research Pact"
+ diplo_research_bonus: "£pact_texticon Research Pact"
  diplo_research_bonus_tt: "We will receive a £research_speed_texticon §YResearch speed§! bonus of up to §G10%§!, increasing by §Y0.01%§! for every technology the other side has completed."
  diplo_research_bonus_active: "\n[Root.GetFlag]§YWe currently receive the following bonus:§!\n£research_speed_texticon Research speed: [?ROOT.diplo_research_bonus|+=%]\n[This.GetFlag]§YThey currently receive the following bonus:§!\n£research_speed_texticon Research speed: [?diplo_research_bonus|+=%]"
- diplo_naval_bonus: "Naval Cooperation"
+ diplo_naval_bonus: "£pact_texticon Naval Cooperation"
  diplo_naval_bonus_tt: "We will receive a £nic_factory_output  §YDockyard Output§! bonus of up to §G10%§!, depending on the difference between our output."
  diplo_naval_bonus_active: "\n[Root.GetFlag]§YWe currently receive the following bonus:§!\n£nic_factory_output  Dockyard Output: [?ROOT.diplo_naval_bonus|+=%]\n[This.GetFlag]§YThey currently receive the following bonus:§!\n£nic_factory_output  Dockyard Output: [?diplo_naval_bonus|+=%]"
- 
+
  alert_diplo_trade_bonus: "§YTrade Agreement§!"
  alert_diplo_command_bonus: "§YMilitary Exchange§!"
  alert_diplo_law_bonus: "§YPolitical Union§!"
@@ -298,7 +314,7 @@
  alert_diplo_research_bonus: "§YResearch Pact§!"
  alert_diplo_naval_bonus: "§YNaval Cooperation§!"
  alert_favour_request_desc: "§Y[?v.GetTokenLocalizedKey]§! requested from [?alerts_sender^i.GetName]\n§GClick to open\nShift-click to accept\nRight-click to decline§!"
- 
+
  DIPLO_OVERLAY_TOOLTIP: "[!diplo_bg_click]\n\n[!diplo_bg_click_enabled]"
  DIPLO_MODIFIER_TOOLTIP: "[!diplo_modifier_entry_click]"
  justify_war_goal: "Justify War goal"
@@ -455,7 +471,7 @@
  LEND_LEASE_DETAILS_ENTRY:2 "  - $REQ|0$ / $COL|0$ / $PREP|%2$ $EQ|Y$ "
  LEND_LEASE_DETAILS_ENTRY_PERCENTAGE:2 "  - $REQ|%0$/$COL$ - $PREP|%2$ $EQ|Y$ "
  LEND_LEASE_DETAILS_DELIVERY_EFFICIENCY:0 "\n§GDelivery Efficiency:§! $EFF$%."
- LEND_LEASE_DETAILS_DELIVERED_NONE:0 "§RNone§!" 
+ LEND_LEASE_DETAILS_DELIVERED_NONE:0 "§RNone§!"
  LEND_LEASE_DETAILS_NEXT_DELIVERY_DATE:0 "\nNext delivery expected in $DAY|Y$ days."
  LEND_LEASE_DETAILS_NEXT_DELIVERY_ASAP:0 "\nNext delivery expected at §Yany time§!."
  LEND_LEASE_DETAILS_EQUIPMENT_SUNK:0 "\nEquipment sunk since $DATE|Y$:"
@@ -512,8 +528,9 @@
  licence_production_access_active:0 "has access to production of"
  DIPLOMACY_CANCEL_ACCESS_TO_LICENCE_PRODUCTION_TITLE:0 "Cancel License Access"
  CANCEL_ACCESS_TO_LICENCE_PRODUCTION_DESC:0 "Do you want to cancel $TARGET|H$'s access to your production? They will no longer be able to ask for production license requests."
+ VOLUNTEER_COOLDOWN_DESC: "Recently transported volunteers with this nation. Cooldown until: $ENDDATE$"
  INCOMING_LEND_LEASE_PROMPT:0 ""
- DIPLOMACY_INCOMING_LEND_LEASE_DEAL_DESC:0 "We request:\n$TYPE$"
+ DIPLOMACY_INCOMING_LEND_LEASE_DEAL_DESC: "We request:\n$TYPE$\n$ACCEPTANCE$"
  DIPLOMACY_NO_POLITICAL_POWER:0 "We don't have any Political Power"
  DIPLOMACY_LOW_STABILITY:0 "To stage a coup stability of a receiving nation should be below $MIN|0H%$ (currently $CURRENT|0H%$)"
  DIPLOMACY_RELATIONS_TAB:0 "Diplomacy"
@@ -602,10 +619,10 @@
  communists_in_government:0 "Communists in Government"
  refused_help:0 "Refused to Help"
  took_stand_for_us:0 "Stood up for us"
- same_government:0 "Same Ideology" 
- similar_government:0 "Similar Ideology" 
- different_government:0 "Different Ideology" 
- same_ruling_party:0 "Base" #lmao 
+ same_government:0 "Same Ideology"
+ similar_government:0 "Similar Ideology"
+ different_government:0 "Different Ideology"
+ same_ruling_party:0 "Base" #lmao
  similar_ruling_party:0 "Base"
  different_party_types:0 "Base"
  allow_elections:0 "We don't trust those democrats."
@@ -619,7 +636,7 @@
  CHANGE_SPY_MISSION_ON_STANDBY_DESC:0 "Are you sure $SPY|H$ should not be $MISSION|H$?"
  CANCEL_SPY_MISSION_TITLE:0 "Cancel Spy Mission"
  CANCEL_SPY_MISSION_DESC:0 "Are you sure $SPY|H$ should cancel $MISSION|H$?"
- FACTIONLEADER_WARLIST:1 "$COUNTRY|UH$ is currently at war with:\n$WARLIST|R$"
+ FACTIONLEADER_WARLIST:1 "$COUNTRY|UH$ is currently at war with $WARLIST|R$"
  MAPMODE_ENEMY:1 "§T$COUNTRY|UH$ is at war with us.§!"
  MAPMODE_FACTION:1 "§T$COUNTRY|UH$ are a part of our faction.§!"
  MAPMODE_GOOD_OPINION:1 "§T$COUNTRY|UH$ has a very good opinion of us.§!"
@@ -661,6 +678,9 @@
  DR_MARKET_TRADE_NEG_DESIRE:0 "§Y$US$§! is unwilling to trade with §Y$THEM$§!: "
  DR_YEARS_DIFFERENCE:0 "Tech difference of requested equipment: "
  DR_LEND_LEASE:0 "The help is welcome: "
+ DR_LEND_LEASE_ACCEPTED_AMOUNT: "They will send $AMOUNT|H0$."
+ DR_LEND_LEASE_DECLINED_WE_HAVE_ENOUGH: "§RWe already have enough.§!"
+ DR_LEND_LEASE_DECLINED_THEY_LACK: "§RThey don't have enough to send.§!"
  DR_LEND_LEASE_NO_EQUIPMENT_OR_REQUEST_HAS:1 "$SENDER|UH$ has insufficient equipment or §Ywe§! have too much equipment in stockpile."
  DR_LEND_LEASE_CONVOY_OVERCOMMIT:0 "Convoy capacity overcommitted: "
  DR_VOLUNTEER:0 "The help is welcome: "
@@ -815,6 +835,7 @@
  BORDER_WAR_HINT:0 "Move more divisions into the Border Conflict states in order to increase your Military Strength Ratio and reduce Border Conflict Attrition."
  DIPLOMACY_SEND_EXP_FORCE_ACTION_DESC:0 "We can send expeditionary forces to help other countries in their war efforts."
  DIPLOMACY_SEND_VOLUNTEERS_ACTION_DESC:0 "We can send volunteers to help other countries in their war efforts as long as they are not our allies."
+ DIPLOMACY_RECALL_VOLUNTEERS_ACTION_DESC: "We can recall volunteers from countries we're currently helping."
  SEND_VOL_TARGET_IS_ALLY:0 "We are allied with @$TAG$$WHO|H$. Sending volunteers to allies is not possible. Join their war and send expeditionary forces instead."
  SEND_VOL_TARGET_AT_WAR:0 "To send them volunteer forces, @$TAG$$WHO|H$ must be at war."
  SEND_VOL_TARGET_CAPITULATED:1 "@$TAG$$WHO|UH$ has capitulated."
@@ -837,6 +858,8 @@
  SEND_VOLUNTEERS_DESCRIPTION_ALL_SENT:0 "§RYou have already sent as many divisions as you're currently allowed to send.§!\nYou have $CURRENT|H$ divisions as volunteer forces and your maximum total limit is $MAX|H$ (limited by $LIMITREASON$)."
  SEND_VOLUNTEERS_EAGER_AI:1 "§Y$THEM|U$§! would gladly accept any help to fight our common enemies: "
  CAN_SEND_VOLUNTEERS:0 "Can send volunteer forces"
+ RECALL_VOLUNTEERS_DESCRIPTION: "Recall $RECALL|H$ divisions.\nDivisions trigger a withdrawal countdown, If any division gets blocked then the entire army gets blocked.\n\nOn withdrawal, the divisions are removed from the map in transit and return to their home country when the transfer is completed.\n\nResending volunteers to the target will be unavailable for $COOLDOWN$ days.\n"
+ RECALL_VOLUNTEERS_DESCRIPTION_ENCIRCLED: "§RDivisions are blocked and the army can not finish recalling§!"
  SEND_VOL_RULES_DONT_ALLOW:0 "Your country is not allowed to send volunteer forces."
  alert_expeditionary_force_instant:0 "§HExpeditionary Forces§!"
  alert_expeditionary_force_delayed:0 "You have expeditionary forces in this theater."
@@ -855,20 +878,20 @@
  SEND_EXP_MUST_BE_IN_SAME_FACTION:0 "We must be at same faction to send expeditionary forces."
  DIPLOMACY_REQUEST_EXP_FORCE_TITLE:0 "Request Forces"
  DIPLOMACY_REQUEST_EXP_FORCE_ACTION_DESC:0 "Request control over a number of divisions from a puppet. Since you have such strong influence over their government, they will always accept."
- 
+
  REQUEST_EXP_NOT_AI:0 "You can only request expeditionaries from AI controlled countries."
  REQUEST_EXP_MUST_BE_IN_SAME_FACTION:0 "They are not in the same faction as you."
  REQUEST_EXP_NOT_SHARING_WAR:0 "Sending expeditionary forces is considered an act of war and can't be done by a country that isn't in the war."
  REQUEST_EXP_WE_ARE_NOT_AT_WAR:0 "You must be at war to receive expeditionary forces."
  REQUEST_EXP_NOT_A_MASTER:0 "As a puppet, they can only send expeditionary forces to their master."
  REQUEST_EXP_NOT_LEADER:0 "You are not the faction leader."
- 
+
  REQUEST_EXP_TOO_MANY_EXP_FORCES:1 "This request exceeds their expeditionary force limit"
  REQUEST_EXP_COUDLNT_FIND_UNITS_SUITABLE:1 "They don't think they have enough units suitable for this order"
  REQUEST_EXP_COUDLNT_NO_ORDERS_TO_EVALUATE:0 "There are no orders in this request to evaluate. Draw a Front Line with the currently selected army against another country first. "
  REQUEST_EXP_KILLING_MY_EXPEDITIONARIES:1 "They took a lot of casualties under our orders"
  REQUEST_EXP_WE_NEED_OUR_FORCES:1 "They claim to need their armies elsewhere"
- 
+
  REQUEST_EXPEDITIONARY_FORCES_DESC:0 "Request control over $COUNT|H$ divisions from $TARGET|H$."
  REQUEST_SLIDER:0 "$VAL$"
  DIPLOMACY_WARGOAL_ADDED:1 "$COUNTRY|UH$ has added a new war goal: "
@@ -994,7 +1017,7 @@
  communist_collaborators:0 "Communist collaborators!"
  unholy_alliance:0 "Unholy alliance"
  destroyers_for_bases_opinion:0 "Destroyers for Bases"
- SEND_VOLUNTEERS_INFO:0 "\nSent divisions will be removed from the map while in transit and will return to the map in the target country when the transfer is completed. Divisions cannot be called home, but will return automatically if you end up in war or the target country is at peace."
+ SEND_VOLUNTEERS_INFO: "\nSent divisions will be removed from the map while in transit and will return to the map in the target country when the transfer is completed. Divisions can be called home after $COOLDOWN$ days, but will return automatically if you end up in war or the target country is at peace."
  VOLUNTEER_MESSAGE_ARRIVED:0 "The $COUNT|H$ divisions you sent to $RECEIVER|H$ have arrived in $LOCATION|H$."
  VOLUNTEER_MESSAGE_REINFORCEMENTS_ARRIVED:0 "The $COUNT|H$ divisions $SENDER|H$ promised you have arrived in $LOCATION|H$ to fight on our side!"
  VOLUNTEER_MESSAGE_RETURNED:0 "Volunteer forces that have been fighting in $SENDER|H$ have returned home in $LOCATION|H$."
@@ -1427,7 +1450,7 @@
  FOREIGN_MANPOWER_REASON_ALREADY_ENOUGH:1 "$COUNTRY|UY$ doesn't want to give us more Manpower: "
  FOREIGN_MANPOWER_REASON_COOLDOWN:0 "$COUNTRY|UY$ gave us Manpower recently. They will not accept a new request before $DATE|H$: "
  DIPLOMACY_NUMBER_FOREIGN_MANPOWER_SENT:0 "Send $MANPOWER|H$ Manpower to $COUNTRY|H$."
- 
+
  DIPLOMACY_HEAD_OF_COUNTERINTEL_TITLE: "Take over Head Of Counter Intelligence"
  DIPLOMACY_HEAD_OF_COUNTERINTEL_ACTION_DESC: "They are the current §HHead of Counter Intelligence§! for our faction.\nAsk them to become the new §HHead of Counter Intelligence§!."
  DIPLOMACY_HEAD_OF_COUNTERINTEL_REQUEST_DESC: "$COUNTRY|UY$ want to become our §HHead of Counter Intelligence§!."
@@ -1555,22 +1578,22 @@
  BFTB_balkan_pact_enemy:0 "The Balkan Pact"
  bolshevik_threat:0 "Untrusted Bolsheviks"
  past_sale:0 "Arms Supplier"
- 
+
  ### BICE
  chinese_relations:0 "Chinese Relations"
  the_london_naval_treaty:0 "Adherent of the London Naval Treaty"
  world_fair:0 "World Fair"
  olympic_attendee:0 "Olympic Glory"
- 
+
  GER_returned_our_land:0 "Returned our land"
- 
+
  rejected_our_claims_1:0 "Rejected our Claims"
  rejected_our_claims_2:0 "Rejected our Claims"
  rejected_our_claims_3:0 "Rejected our Claims"
  rejected_our_claims_4:0 "Rejected our Claims"
  rejected_our_claims_5:0 "Rejected our Claims"
- 
- 
+
+
  add_rejected_our_claims_TT:0 "Gains §YRejected our Claims [?target_value]§! (Opinion of [Prev.GetFlag][Prev.GetName]: [?opinion_value|+0]"
  add_cheated_after_supported_war_TT:0 "Gains §YCheated on in Conference [?target_value]§! (Opinion of [Prev.GetFlag][Prev.GetName]: [?opinion_value|+0]"
  neutrality_friend:0 "Non-Interference Support"
@@ -1624,7 +1647,7 @@
  DIPLOMACY_EMBARGO_SENT:0 "$COUNTRY$ Embargoed"
  DIPLOMACY_EMBARGO_SENT_DESC:0 "We have shut down all exports to $COUNTRY|H$, and ensured that no new routes may be created."
  embargoed_us:0 "Embargo"
- DIPLOMACY_EMBARGO_THREAT_THRESHOLD_DESC:0 "They have not generated $THREAT|H0$ World Tension."
+ DIPLOMACY_EMBARGO_THREAT_THRESHOLD_DESC:0 "They have not generated $THREAT|H0$ World Tension. If we are at war this does not apply."
  embargo_receiver_desc:0 "$COUNTRY|H$ is embargoed by other countries"
  embargo_receiver_extended_desc:0 "$COUNTRY2|Y$ is embargoed by $COUNTRY1|Y$"
  embargo_initiator_desc:0 "$COUNTRY|H$ is embargoing other countries"
@@ -1733,10 +1756,10 @@
  DR_CONDITIONAL_SURRENDER_OWN_SURRENDER_LEVEL:0 "Own Surrender Progress: "
  DR_CONDITIONAL_SURRENDER_MINOR_WAR:0 "Minor Nation Conflict: "
  embargo_relation_tt:0 "An embargo will harm relations between two countries."
- 
+
  #Fake country rule
  DIPLO_FORBID_REVOKE_ACCESS: "Set the rule: £GFX_trigger_no  Can revoke $TARGET$ $TYPE$."
- 
+
  DIPLOMACY_REQUEST_EQUIPMENT_PURCHASE_TITLE:0 "Purchase request"
  DIPLOMACY_REQUEST_EQUIPMENT_PURCHASE_DESCRIPTION:0 "$REQUESTER|H$ wants to buy:\n$EQUIPMENT$\n\n$DELIVERIES$\n$FINISHDATEDESC$\n\nWe will get in total: £civ_factory_output£$TOTAL_PAYMENT|0Y$"
  DIPLOMACY_REQUEST_EQUIPMENT_PURCHASE_DESCRIPTION_WE_WILL_GET:0 "We will get £civ_factory_output£$DELIVERY_PAYMENT|0Y$/delivery"
@@ -1775,8 +1798,3 @@
  china_reciever_tt: "Receiver is [CHI.GetNameWithFlag] or [PRC.GetNameWithFlag]"
  stalin_the_jerk_tt: "Due to [SOV.GetLeader]'s paranoia, all pacts with the Soviets must be initiated by Soviet diplomats"
  aid_sent: "Sent us aid"
- 
- 
- 
- 
- 

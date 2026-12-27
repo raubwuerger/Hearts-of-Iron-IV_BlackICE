@@ -240,11 +240,6 @@
  #########ideas
  monarkin_norge:0 "Kongehuset"
  #######EVENTS
- norway.2.t:0 "Unions push for Collective representation"
- norway.2.d:0 "The Unions have been getting massive resources from other Socialists abroad and have launched many campaigns and rallied People for a while. This has now culminated and they are demanding to be represented more extensively in Government. Either we make some Parliamentary Concessions or accept Henry Wilhelm Kristiansen, a Communist Revolutionary as a political advisor. Otherwise they will strike."
- norway.2.a:0 "Make Parliamentary Concessions"
- norway.2.b:0 "Accept Henry Wilhelm Kristiansen"
- norway.2.c:0 "Let them Strike!"
  norway.20.t:0 "Fate of Norway"
  norway.20.d:0 "The Swedes have decided to Intervene in our Affairs, give our political differences they feel it necessary to do so. We must either become a Swedish Puppet or face the consequences of such a denial. This is quite an undertaking, given our declaration of Independence in 1905 the people won't accept such a Status."
  norway.20.a:0 "Become a Swedish Puppet."
@@ -317,7 +312,7 @@
  DEN_triangel:0 "Triangel Truck Production"
  DEN_triangel_desc:0 "The Danish vehicle industry has shown promise, triangel already producing our trucks must be expanded to accommodate the newer motorised artillery and equipment in more reliable ways, this can only ensure a more efficient military and further create jobs."
  DEN_militarize:0 "Militarize Now"
- DEN_militarize_desc:0 "The parties have spoken and the notions to sit idle by, to put our countries survival on the intentions of others is a plan that will be no more. In these times we must either watch passively by or we must prepare, and we must prepare now, if this nation is to stand for another decade." 
+ DEN_militarize_desc:0 "The parties have spoken and the notions to sit idle by, to put our countries survival on the intentions of others is a plan that will be no more. In these times we must either watch passively by or we must prepare, and we must prepare now, if this nation is to stand for another decade."
  DEN_riffelsynd:0 "Expand Riffelsynd"
  DEN_riffelsynd_desc:0 "If we are to produce enough weapons and rearm this nation, then Nye Tøjhus willl no longer satisfy. It is agreed to give Riffelsyndikatet government funds to expand the factory on Østerbro and acquire the buildings surrounding it. as well as to expand Nye Tøjhus"
  DEN_convert:0 "Convert Tøihuset"
@@ -348,7 +343,7 @@
  DEN_invest_maersk:0 "Restart Svendborg Skibsværft"
  DEN_invest_maersk_desc:0 "A.P Møllers skibsværft in Svendborg failed in 1925, but with the new contract with the state, the Shipyard is once against startings its production, this will also lift some weight from Odense Skibsværft."
  DEN_rebuild_fleet:0 "Rebuild the Fleet"
- DEN_rebuild_fleet_desc:0 "Once a respected and feared fleet by all nations, is now a former shadow of itself. "This is the start of a  fleet that Tordenskjold himself would proud to command"
+ DEN_rebuild_fleet_desc:0 "Once a respected and feared fleet by all nations, is now a former shadow of itself. \"This is the start of a  fleet that Tordenskjold himself would be proud to command!\""
  DEN_cruiser_effort:0 "Cruisers"
  DEN_cruiser_effort_desc:0 "If our navy is to be taken seriously, then cruisers are the only answer, our production power is perfect for the Cruiser, allowing us to produce well standing navy that will not crumble under bigger opposition."
  DEN_specialise_fleet:0 "Specialise the Fleet"
@@ -433,22 +428,25 @@
  DEN_iceland_desc:0 ""
  DEN_greenland:0 "Exploit Natural Resources in Greenland"
  DEN_greenland_desc:0 ""
- 
+
  denmark.5.t:0 "The Copenhagen Communiqué"
  denmark.5.d:0 "The Danish head of state Christensen X has asked the heads of state of Sweden, Denmark and Finland to a meeting in Copenhagen to discuss the economic challenges that lie ahead in a more uncertain Europe. The main point of discussion will be a changed geopolitical environment and how the Nordic countries will declare themselves in the troubles to come. This conference will boost trade relations between the Scandinavian countries and perhaps serve as a foundation for future cooperation."
  denmark.5.a:0 "Attend the Conference"
  denmark.5.b:0 "No, this is not in our intrest"
- 
+
  denmark.6.t:0 "Denmark Asks for a Non-Agression Pact"
  denmark.6.d:0 "The Danish head of state Christensen X has asked the heads of state of Sweden, Denmark and Finland to a conference in Gøteburg to discuss the increasing threats that lie ahead in a more uncertain Europe. The main point of discussion will be a changed geopolitical environment and how the Nordic countries will assure each other of eternal friendship and support."
  denmark.6.a:0 "Agree to the Pact"
  denmark.6.b:0 "No, this is not in our intrest"
- 
- denmark.7.t:0 "Denmark Invites us to their Faction"
- denmark.7.d:0 "As the heightened world tension is creating both instability abroad and at home, the Danish Government is seeking an Alliance with us. This is in many ways most welcome, however one should not forget that an Alliance works both ways. The risks in our Geopolitical sphere are substantial and such a decision must be considered very carefully. Should we choose to accept, the future might hold an extensive Cooperation, which can help us to form more effective production lines."
+
+ denmark.7.t:0 "[FROM.getname] Invites us to their Faction"
+ denmark.7.d:0 "As the heightened world tension is creating both instability abroad and at home, the [FROM.GetAdjectiveCap] Government is seeking an Alliance with us. This is in many ways most welcome, however one should not forget that an Alliance works both ways. The risks in our Geopolitical sphere are substantial and such a decision must be considered very carefully. Should we choose to accept, the future might hold an extensive Cooperation, which can help us to form more effective production lines."
  denmark.7.a:0 "Accept Alliance"
  denmark.7.b:0 "Refuse Request"
- 
+
+ denmark.9.t: "[From.GetName] refused"
+ denmark.9.d: "[From.GetNameDefCap] has refused our invitation to our faction."
+
  DEN_support_the_industry:0 "Support the Industry"
  DEN_support_the_industry_desc:0 ""
  DEN_construction_effort_I:0 "FLSmidth & Co."
@@ -461,13 +459,13 @@
  DEN_extra_tech_slot_2:0 "Udvidet Forskning"
  DEN_motstand:0 "Holger Danske"
 
- 
 
- 
+
+
  DEN_claim_schleswig:0 "Claim Schleswig"
 
  DEN_coerce_sweden_den_ger:0 "Influence Sweden"
- 
+
  DEN_greenland_agreement:0 "Greenland Agreement"
 
 

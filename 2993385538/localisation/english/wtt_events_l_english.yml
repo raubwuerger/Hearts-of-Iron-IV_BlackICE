@@ -402,7 +402,7 @@
  wtt_news.24.b:0 "They kept their word to the end."
  wtt_news.24.c:0 "A final act of French defiance."
  wtt_burma_road.1.t:0 "Burma Road closed"
- wtt_burma_road.1.desc:0 "[occupying_country.GetAdjective] forces attacking into [state_occupied.GetName] have reached the Burma road and cut the trail in several places. No further supplies can reach us through this path."
+ wtt_burma_road.1.desc:0 "Japanese forces attacking into Burma and Yungui have reached the Burma road and cut the trail in several places. No further supplies can reach us through this path."
  wtt_burma_road.1.a:0 "This will not make things any easier."
  wtt_burma_road.2.desc:0 "The [From.GetAdjective] Government has decided to no longer allow traffic through the Burma road. All convoys on the road have been halted and ordered to return. No further supplies can reach us through this path."
  wtt_burma_road.2.desc_war_with_from:0 "[From.GetAdjective] forces have advanced rapidly up the Burma road and overrun several vital bridges and crossings. The road is closed to all traffic now and no further supplies can reach us through this route."
@@ -413,7 +413,7 @@
  wtt_burma_road.4.desc:0 "The first supply convoy through the reopened Burma road has reached Yunnan today. While it will take time until traffic flows smoothly again, supplies are once again reaching us."
  wtt_burma_road.4.a:0 "A much needed relief."
  wtt_ledo_road.1.t:0 "Ledo Road closed"
- wtt_ledo_road.1.desc:0 "[occupying_country.GetAdjective] forces attacking into [state_occupied.GetName] have reached the Ledo road and cut the trail in several places. No further supplies can reach us through this path."
+ wtt_ledo_road.1.desc:0 "Japanese forces attacking into Burma and Yungui have reached the Ledo road and cut the trail in several places. No further supplies can reach us through this path."
  wtt_ledo_road.2.desc:0 "The [From.GetAdjective] Government has decided to no longer allow traffic through the Ledo road. All convoys on the road have been halted and ordered to return. No further supplies can reach us through this path."
  wtt_ledo_road.2.desc_war_with_from:0 "[From.GetAdjective] forces have advanced rapidly up the Ledo road and overrun several vital bridges and crossings. The road is closed to all traffic now and no further supplies can reach us through this route."
  wtt_ledo_road.3.t:0 "[From.GetNameDefCap] Reopens Part of the Ledo Road"
@@ -423,7 +423,7 @@
  wtt_ledo_road.4.desc:0 "he first supply convoy through the reopened Ledo road has reached Yunnan today. While it will take time until traffic flows smoothly again, supplies are once again reaching us."
  wtt_ledo_road.4.a:0 "Great news!"
  wtt_the_hump.1.t:0 "Hump Airlift Suspended"
- wtt_the_hump.1.desc:0 "[occupying_country.GetAdjective] forces have overrun several airfields in [state_occupied.GetName], forcing the local air transport wings flying the Himalaya Route to evacuate. With the threat of enemy fighter activity increasing and the longer ranges making it impossible to reach the target on a single load of fuel, the airlift has been suspended. No further supplies can reach us through this route."
+ wtt_the_hump.1.desc:0 "Japanese forces have overrun several airfields in northern Burma and Chamdo, forcing the local air transport wings flying the Himalaya Route to evacuate. With the threat of enemy fighter activity increasing and the longer ranges making it impossible to reach the target on a single load of fuel, the airlift has been suspended. No further supplies can reach us through this route."
  wtt_the_hump.2.desc:0 "The [From.GetAdjective] Government has ordered all flights over the Himalayas to cease, effective immediately. Despite immediate protests, they have not shown any indication that they might reconsider their approach."
  wtt_the_hump.2.desc_war_with_from:0 "[From.GetAdjective] troops have captured the airfields used in the Hump Airlift, making it impossible to supply us by air. No more supplies can be expected from this path."
  wtt_the_hump.3.t:0 "[From.GetNameDefCap] Restarts the Hump Airlift"
@@ -1097,21 +1097,21 @@
  generic.180.t:0 "[Root.GetName] wounded by operative"
  generic.180.d:0 "After being engaged in battles in the [FROM.FROM.Getname] region General [Root.GetName] has been the target of an attempt by the enemy to liquidate him. [Root.GetSheHeCap] has been wounded, and it will likely take some time for the wounds to fully heal, until which time the General will not be performing at [Root.GetHerHis] usual level."
  generic.181.d:0 "While discussing the front line situation in the [GetLiquidateState] region with his colleagues, General [Root.GetName] became victim of a liquidation attempt by the enemy. Fortunately [Root.GetSheHe] was not the main target and has only been lightly wounded, but it will likely still take some time for the wounds to fully heal, until which time the General will not be performing at [Root.GetHerHis] usual level."
- 
+
  generic.19.t:0 "[From.GetName] abusing Substances"
  generic.19.d:0 "It seems after his recent illness, [From.GetName] , maybe from using too many medicines, has found joy in abusing medical substances. It will take some time until [From.GetHerselfHimself] can lead [From.GetHerHis] men again at usual level."
- 
- 
+
+
  generic.20.t:0 "[From.GetName] gained experience"
  generic.20.d:0 "[From.GetName] has recently gained enough experience. The following stats have been increased:"
- 
+
  attack_skill_level_tt:0 "£trait_attack Attack Skill: [?FROM.attack_level|=+0]"
  defense_skill_level_tt:0 "£trait_defense Defense Skill: [?FROM.defense_level|=+0]"
  planning_skill_level_tt:0 "£trait_planning Planning Skill: [?FROM.planning_level|=+0]"
  logistics_skill_level_tt:0 "£trait_logistics Logistics Skill: [?FROM.logistics_level|=+0]"
  maneuver_skill_level_tt:0 "£trait_maneuvering Maneuver Skill: [?FROM.maneuvering_level|=+0]"
  coordination_skill_level_tt:0 "£trait_coordination Coordination Skill: [?FROM.coordination_level|=+0]"
- 
+
  attack_skill_level_up_tt:0 "£trait_attack Attack Skill: [?FROM.attack_skill_gained|=+0]"
  defense_skill_level_up_tt:0 "£trait_defense Defense Skill: [?FROM.defense_skill_gained|=+0]"
  planning_skill_level_up_tt:0 "£trait_planning Planning Skill: [?FROM.planning_skill_gained|=+0]"
@@ -1120,7 +1120,7 @@
  coordination_skill_level_up_tt:0 "£trait_coordination Coordination Skill: [?FROM.coordination_skill_gained|=+0]"
  army_leader_level_up_chance_tt: "\nChance to gain specific stats: \n£trait_attack [?attack_skill_chance|%]  £trait_defense [?defense_skill_chance|%]  £trait_planning [?planning_skill_chance|%]  £trait_logistics [?logistics_skill_chance|%]"
  navy_leader_level_up_chance_tt: "\nChance to gain specific stats: \n£trait_attack [?attack_skill_chance|%]  £trait_defense [?defense_skill_chance|%]  £trait_maneuvering [?maneuver_skill_chance|%]  £trait_coordination [?coordination_skill_chance|%]"
- 
+
  is_army_leader_assigned_title: "Is an §YArmy Leader§!, currently §Gassigned§! to command [?num_units] Divisions, with a Skill of: [?skill]"
  is_army_leader_title: "Is an §YArmy Leader§!, with a Skill of: [?skill]"
  is_navy_leader_assigned_title: "Is a §YNavy Leader§!, currently §Gassigned§!, with a Skill of: [?skill]"
@@ -1131,7 +1131,7 @@
  logistics_skill_display_tt:0 "£trait_logistics Logistics Skill: [?logistics_skill_level|+0]"
  maneuver_skill_display_tt:0 "£trait_maneuvering Maneuver Skill: [?maneuvering_level|+0]"
  coordination_skill_display_tt:0 "£trait_coordination Coordination Skill: [?coordination_level|+0]"
- 
+
  japan_border_conflict.1.t:0 "Japanese Provocation at our border"
  japan_border_conflict.1.desc:0 "As part of maintaining the demarkation line on the border between us and [JAP.GetNameDef], a work party was sent out to check the demarcation markers near Lake Khasan. When approaching the border, the work party was taken under fire by a local Japanese outpost. \n\n We have lodged a formal diplomatic protest, but the Japanese ambassador maintains that the work party was sent to move the markers to allow us to claim more territory.\n\nThe Japanese have assured us that they will respect the border but will not allow any \"tampering\" with the current demarcation and will respond with force should we attempt to do so.\n\n This effectively means that we can no longer move freely about our territory in the area."
  japan_border_conflict.1.a:0 "Unacceptable."
@@ -1178,4 +1178,3 @@
  xinjiang.6.d:0 "Ma Hu-shan has started a rebellion in the Xinjiang region in hopes of regaining control from its current soviet puppet, he has pledged his loyalty to our government and now requests the aid we have promised him"
  xinjiang.6.a:0 "Send the Aid"
  xinjiang.6.b:0 "We have enough on our hands atm"
-

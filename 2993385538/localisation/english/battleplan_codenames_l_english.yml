@@ -1,5 +1,5 @@
 ﻿l_english:
- 
+
  o_operation:0 "Operation"
  o_unternehmen:0 "Unternehmen"
  o_storm:0 "Storm"
@@ -357,7 +357,7 @@
  o_bold:0 "Bold"
  o_striking:0 "Striking"
  o_cobra:0 "Cobra"
- 
+
  #USA historical
  o_musketeer:0 "Operation Musketeer" #Philippines
  o_diplomat:0 "Operation Diplomat"

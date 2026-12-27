@@ -108,7 +108,7 @@
  BUL_reform_in_war:0 "Abolished Reforms"
  BUL_trade_agreement:0 "Trade Agreement"
  BUL_chavdar_organization:0 "Chavdar"
- 
+
  BUL_purchase_equipment_category:0 "Purchase German Equipment"
  BUL_resource_category:0 "Expand Resources"
  BUL_expand_food_productin_1:0 "Expand Food Production in [212.GetName]"
@@ -125,7 +125,7 @@
  BUL_purchase_mech:0 "Purchase Mechanized Equipment"
  BUL_german_sphere:0 "German Economic Sphere"
  BUL_make_contract_with_krupp:0 "Sign a Contract with Krupp"
- 
+
  BUL_remove_word_tension:0 "\n§Y$BUL_broke_treaty_neuilly_sur_seines$§! focus: Remove World Tension Increase"
  BUL_remove_word_tension_on_focus: "§GComplete the $BUL_negotiate_bulgarian_rearmament$ to remove this World Tension increase§!"
  BUL_yug_treaty_remove_pp: "\n§Y$BUL_negotiate_bulgarian_rearmament$§! focus: Lower Political Power cost by 200"
@@ -133,15 +133,15 @@
  BUL_improve_rular_bonus_true: "£trigger_yes Complete the §Y$BUL_improve_rular$§! focus for the following effect:"
  BUL_improve_rular_bonus_false: "£trigger_no Complete the §Y$BUL_improve_rular$§! focus for the following effect:"
  BUL_remove_uprising_on_focus: "§GComplete the $BUL_improve_rular$ to remove this Peasant Protest§!"
- BUL_economy_path_tooltip_1:0 "§Greduces the indepent economy focus times by 150 days§G"
+ BUL_economy_path_tooltip_1:0 "§Greduces the independent economy focus times by 150 days§!"
  BUL_economy_path_tooltip_3:0 "development of farmers living conditions infrastructure and food production "
- BUL_economy_path_tooltip_4:0 "§Greduces the economy reform focus times by 210 days§G"
+ BUL_economy_path_tooltip_4:0 "§Greduces the economy reform focus times by 210 days§!"
  BUL_economy_path_tooltip_5:0 "going to under german economy sphere support war effort industrial cooperation with expand military industry"
- BUL_economy_path_tooltip_6:0 "§Rif not complete improve rular infrastruktura focus will give negative stability and food production§R"
- BUL_economy_path_tooltip_7:0 "§Gcomplete kickstart urbanization can give more factory output§G"
- BUL_economy_path_tooltip_8:0 "§Ggive 3 infrastructure on road building program and not get peasent protest on the economy reform path§G"
+ BUL_economy_path_tooltip_6:0 "§Rif not complete, improve rural infrastructure focus will give negative stability and food production§!"
+ BUL_economy_path_tooltip_7:0 "§Gcomplete kickstart urbanization can give more factory output§!"
+ BUL_economy_path_tooltip_8:0 "§Ggive 3 infrastructure on road building program and not get peasant protest on the economy reform path§!"
  BUL_economy_path_tooltip_9:0 "§RIf $BUL_kickstart_urbanization$ and $BUL_economy_colony_of_germany$ are completed we gain the following:§!"
- BUL_economy_path_tooltip_9_true: "§R$BUL_kickstart_urbanization$ and $BUL_economy_colony_of_germany$ are completed, we gain the following:§!
- BUL_economy_path_tooltip_11:0 "§Rincrease focus time by 300 days in economy reform§R"
+ BUL_economy_path_tooltip_9_true: "§R$BUL_kickstart_urbanization$ and $BUL_economy_colony_of_germany$ are completed, we gain the following:§!"
+ BUL_economy_path_tooltip_11:0 "§Rincrease focus time by 300 days in economy reform§!"
  BUL_economy_path_tooltip_12:0 "§RThis Spirit removes itself when we go to war§!"
- BUL_economy_path_tooltip_13:0 "§Gremove Macedonian Revolutonery idea§G"
+ BUL_economy_path_tooltip_13:0 "§Gremove Macedonian Revolutonery idea§!"

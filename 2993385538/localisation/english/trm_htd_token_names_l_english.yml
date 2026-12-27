@@ -61,7 +61,7 @@
  trm_heavy_tank_assault_gun_chassis_sov_is_1_a:0 "ISU-152"
  trm_heavy_tank_destroyer_chassis_sov_is_1_a:0 "ISU-122"
  trm_heavy_tank_destroyer_chassis_sov_is_2_a:0 "ISU-122S"
- 
+
 ## GER
  trm_light_tank_chassis_ger_panzer1_1_a:0 "PzKpfw I A"
  trm_light_tank_aa_chassis_ger_panzer1_1_a:0 "FlakPz I"
@@ -131,7 +131,7 @@
  trm_cavalry_tank_artillery_chassis_ger_pz38_2_a:0 "Grille H"
  trm_cavalry_tank_aa_chassis_ger_pz38_2_a:0 "FlakPz 38(t)"
  trm_cavalry_tank_destroyer_chassis_ger_pz38_3_a:0 "Jagdpanzer 38(d)"
- 
+
  ## JAP
  trm_tankette_tank_chassis_jap_type92_1_a:0 "Type 92 Tankette (Early)"
  trm_tankette_tank_chassis_jap_type92_1_b:0 "Type 92 Tankette"
@@ -168,7 +168,7 @@
  trm_medium_advanced_tank_destroyer_chassis_jap_type5_1_a:0 "Type 5 Ho-Ri"
  trm_heavy_tank_chassis_jap_type91_1_a:0 "Type 91 Heavy"
  trm_heavy_tank_chassis_jap_type95_1_a:0 "Type 95 Heavy"
- 
+
  ## ITA
  trm_tankette_tank_chassis_ita_cv29_1_a:0 "C.V. 29"
  trm_tankette_tank_chassis_ita_l3_1_a:0 "L3/33 Serie.I"
@@ -268,7 +268,7 @@
  trm_superheavy_tank_chassis_usa_t28_1_a:0 "T28 Super Heavy"
  trm_amph_tank_chassis_usa_lvt_1_a:0 "LVT(A)-1"
  trm_amph_tank_chassis_usa_lvt_1_b:0 "LVT(A)-4"
- 
+
  ## ENG
  trm_tankette_tank_chassis_eng_cardenloyd_1_a:0 "Tankette Mk.VI"
  trm_light_tank_chassis_eng_vickers_light_1_c:0 "Light Mk.I"
@@ -340,7 +340,7 @@
  trm_medium_tank_chassis_usa_m4_1_g:0 "Sherman IC Firefly"
  trm_medium_tank_chassis_usa_m4_2_h:0 "Sherman VC Firely"
  trm_medium_tank_destroyer_chassis_usa_m4_1_b:0 "Achilles"
- 
+
  ##FRA
  trm_tankette_tank_chassis_fra_amr33_1_a:0 "AMR-33"
  trm_tankette_tank_chassis_fra_amr35_1_b:0 "AMR-35"
@@ -374,7 +374,7 @@
  trm_heavy_tank_chassis_fra_b1_2_a:0 "B1 bis"
  trm_heavy_tank_chassis_fra_b1_2_b:0 "B1 ter"
  trm_heavy_tank_chassis_fra_arl44_1_a:0 "ARL 44"
- 
+
  ##CAN
  trm_infantry_tank_chassis_eng_valentine_1_b:0 "Valentine VI"
  trm_infantry_tank_chassis_eng_valentine_1_c:0 "Valentine VIIA"
@@ -390,7 +390,7 @@
  trm_medium_tank_chassis_ast_ac1_1_a:0 "AC1 Sentinel"
  trm_medium_tank_chassis_ast_ac3_1_a:0 "AC3 Thunderbolt"
  trm_medium_tank_chassis_ast_ac4_1_a:0 "AC4 Woomera"
- 
+
  ##CZE
  trm_tankette_tank_chassis_cze_t33_1_a:0 "Tančík vz.33"
  trm_tankette_tank_chassis_cze_ahiv_1_a:0 "AH-IV"
@@ -398,9 +398,9 @@
  trm_cavalry_tank_chassis_cze_lt35_1_a:0 "LT vz.35"
  trm_cavalry_tank_chassis_cze_lt38_1_a:0 "LT vz.38"
  trm_medium_tank_chassis_cze_st39_1_a:0 "ST vz.39"
- 
- 
- 
+
+
+
  tech_trm_amph_tank_chassis_usa_lvt_1: "$trm_amph_tank_chassis_usa_lvt_1$"
  tech_trm_amph_tank_chassis_jap_type2_1: "$trm_amph_tank_chassis_jap_type2_1$"
  tech_trm_amph_tank_chassis_jap_type3_1: "$trm_amph_tank_chassis_jap_type3_1$"

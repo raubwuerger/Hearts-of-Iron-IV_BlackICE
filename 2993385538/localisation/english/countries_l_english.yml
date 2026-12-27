@@ -132,7 +132,7 @@
  USA_neutrality:0 "Confederate States"
  USA_neutrality_DEF:0 "the Confederate States of America"
  USA_communism:0 "Socialist States of America" #Communist States of America
- USA_communism_DEF:0 "the Socialist States of America" #The Communist States of America 
+ USA_communism_DEF:0 "the Socialist States of America" #The Communist States of America
  USA_monarchism:0 "American Empire" #Napoleonian style empire
  USA_monarchism_DEF:0 "the American Empire"
  USA_fascism_ADJ:0 "American"
@@ -153,7 +153,7 @@
  USA_13_neutrality:0 "United States"
  USA_13_neutrality_DEF:0 "the United States of America"
  USA_13_communism:0 "United States" #Communist States of America
- USA_13_communism_DEF:0 "the United States of America" #The Communist States of America 
+ USA_13_communism_DEF:0 "the United States of America" #The Communist States of America
  USA_13_monarchism:0 "United States"
  USA_13_monarchism_DEF:0 "the United States of America"
  USA_48_fascism:0 "United States" #Free American Empire
@@ -167,7 +167,7 @@
  USA_48_neutrality:0 "United States"
  USA_48_neutrality_DEF:0 "the United States of America"
  USA_48_communism:0 "United States" #Communist States of America
- USA_48_communism_DEF:0 "the United States of America" #The Communist States of America 
+ USA_48_communism_DEF:0 "the United States of America" #The Communist States of America
  USA_48_monarchism:0 "United States"
  USA_48_monarchism_DEF:0 "the United States of America"
  USA_49_fascism:0 "United States" #Free American Empire
@@ -181,7 +181,7 @@
  USA_49_neutrality:0 "United States"
  USA_49_neutrality_DEF:0 "the United States of America"
  USA_49_communism:0 "United States" #Communist States of America
- USA_49_communism_DEF:0 "the United States of America" #The Communist States of America 
+ USA_49_communism_DEF:0 "the United States of America" #The Communist States of America
  USA_49_monarchism:0 "United States"
  USA_49_monarchism_DEF:0 "the United States of America"
  USA_50_fascism:0 "United States" #Free American Empire
@@ -195,7 +195,7 @@
  USA_50_neutrality:0 "United States"
  USA_50_neutrality_DEF:0 "the United States of America"
  USA_50_communism:0 "United States" #Communist States of America
- USA_50_communism_DEF:0 "the United States of America" #The Communist States of America 
+ USA_50_communism_DEF:0 "the United States of America" #The Communist States of America
  USA_50_monarchism:0 "United States"
  USA_50_monarchism_DEF:0 "the United States of America"
  USA_51_fascism:0 "United States" #Free American Empire
@@ -209,7 +209,7 @@
  USA_51_neutrality:0 "United States"
  USA_51_neutrality_DEF:0 "the United States of America"
  USA_51_communism:0 "United States" #Communist States of America
- USA_51_communism_DEF:0 "the United States of America" #The Communist States of America 
+ USA_51_communism_DEF:0 "the United States of America" #The Communist States of America
  USA_51_monarchism:0 "United States"
  USA_51_monarchism_DEF:0 "the United States of America"
  USA_52_fascism:0 "United States" #Free American Empire
@@ -223,7 +223,7 @@
  USA_52_neutrality:0 "United States"
  USA_52_neutrality_DEF:0 "the United States of America"
  USA_52_communism:0 "United States" #Communist States of America
- USA_52_communism_DEF:0 "the United States of America" #The Communist States of America 
+ USA_52_communism_DEF:0 "the United States of America" #The Communist States of America
  USA_52_monarchism:0 "United States"
  USA_52_monarchism_DEF:0 "the United States of America"
  USA_53_fascism:0 "United States" #Free American Empire
@@ -237,7 +237,7 @@
  USA_53_neutrality:0 "United States"
  USA_53_neutrality_DEF:0 "the United States of America"
  USA_53_communism:0 "United States" #Communist States of America
- USA_53_communism_DEF:0 "the United States of America" #The Communist States of America 
+ USA_53_communism_DEF:0 "the United States of America" #The Communist States of America
  USA_53_monarchism:0 "United States"
  USA_53_monarchism_DEF:0 "the United States of America"
  USA_54_fascism:0 "United States" #Free American Empire
@@ -251,7 +251,7 @@
  USA_54_neutrality:0 "United States"
  USA_54_neutrality_DEF:0 "the United States of America"
  USA_54_communism:0 "United States" #Communist States of America
- USA_54_communism_DEF:0 "the United States of America" #The Communist States of America 
+ USA_54_communism_DEF:0 "the United States of America" #The Communist States of America
  USA_54_monarchism:0 "United States"
  USA_54_monarchism_DEF:0 "the United States of America"
  USA_55_fascism:0 "United States" #Free American Empire
@@ -265,7 +265,7 @@
  USA_55_neutrality:0 "United States"
  USA_55_neutrality_DEF:0 "the United States of America"
  USA_55_communism:0 "United States" #Communist States of America
- USA_55_communism_DEF:0 "the United States of America" #The Communist States of America 
+ USA_55_communism_DEF:0 "the United States of America" #The Communist States of America
  USA_55_monarchism:0 "United States"
  USA_55_monarchism_DEF:0 "the United States of America"
  USA_56_fascism:0 "United States" #Free American Empire
@@ -279,7 +279,7 @@
  USA_56_neutrality:0 "United States"
  USA_56_neutrality_DEF:0 "the United States of America"
  USA_56_communism:0 "United States" #Communist States of America
- USA_56_communism_DEF:0 "the United States of America" #The Communist States of America 
+ USA_56_communism_DEF:0 "the United States of America" #The Communist States of America
  USA_56_monarchism:0 "United States"
  USA_56_monarchism_DEF:0 "the United States of America"
  SWE_fascism:0 "Swedish Empire" #Swedish State #Svea Rike
@@ -323,7 +323,7 @@
  VIC_conservatism_ADJ:0 "Vichy French"
  VIC_liberalism_ADJ:0 "Vichy French"
  VIC_socialism_ADJ:0 "Vichy French"
- VIC_monarchism_ADJ:0 "Vichy French" 
+ VIC_monarchism_ADJ:0 "Vichy French"
  VIX_fascism:0 "Colonies of Vichy France"
  VIX_fascism_DEF:0 "Colonies of Vichy France"
  VIX_neutrality:0 "Colonies of Vichy France"
@@ -348,7 +348,7 @@
  FRA_conservatism_ADJ:0 "French"
  FRA_liberalism_ADJ:0 "French"
  FRA_socialism_ADJ:0 "French"
- FRA_monarchism_ADJ:0 "French" 
+ FRA_monarchism_ADJ:0 "French"
  LUX_fascism:0 "Grand Duchy of Luxembourg" #Luxembourg
  LUX_fascism_DEF:0 "the Grand Duchy of Luxembourg" #Luxembourg
  LUX_socialism:0 "Grand Duchy of Luxembourg" #Luxembourg
@@ -363,7 +363,7 @@
  LUX_communism_DEF:0 "the People's Republic of Luxembourg" #Rosa Luxembourg
  LUX_monarchism:0 "Grand Duchy of Luxembourg"
  LUX_monarchism_DEF:0 "the Grand Duchy of Luxembourg"
- LUX_monarchism_ADJ:0 "Luxembourger" 
+ LUX_monarchism_ADJ:0 "Luxembourger"
  LUX_fascism_ADJ:0 "Luxembourger"
  LUX_neutrality_ADJ:0 "Luxembourger"
  LUX_communism_ADJ:0 "Luxembourger"
@@ -865,7 +865,7 @@
  SWI_liberalism_ADJ:0 "Swiss"
  SWI_socialism_ADJ:0 "Swiss"
  SWI_communism_ADJ:0 "Swiss"
- SWI_monarchism_ADJ:0 "Swiss" 
+ SWI_monarchism_ADJ:0 "Swiss"
  TUR_fascism:0 "Turan Empire"
  TUR_fascism_DEF:0 "the Turan Empire"
  TUR_conservatism:0 "Republic of Turkey"
@@ -942,7 +942,7 @@
  ALB_communism_ADJ:0 "Albanian"
  ALB_monarchism:0 "Kingdom of Albania"
  ALB_monarchism_DEF:0 "the Kingdom of Albania"
- ALB_monarchism_ADJ:0 "Albanian"  
+ ALB_monarchism_ADJ:0 "Albanian"
  NOR_fascism:0 "Norgesveldet"
  NOR_fascism_DEF:0 "Norgesveldet"
  NOR_conservatism:0 "Norway"
@@ -1494,7 +1494,7 @@
  PER_communism_DEF:0 "the Democratic Republic of Iran" #The Iranian Communist Authority
  PER_monarchism:0 "Imperial State of Iran"
  PER_monarchism_DEF:0 "the Imperial State of Iran"
- PER_monarchism_ADJ:0 "Iranian" 
+ PER_monarchism_ADJ:0 "Iranian"
  PER_fascism_ADJ:0 "Iranian"
  PER_conservatism_ADJ:0 "Iranian"
  PER_socialism_ADJ:0 "Iranian"
@@ -2231,7 +2231,7 @@
  ISR_fascism_DEF:0 "the Israeli Totalitariat"
  ISR_neutrality:0 "Free State of Jerusalem"
  ISR_neutrality_DEF:0 "the Free State of Jerusalem"
- 
+
  ISR_communism_ADJ:0 "Israeli"
  ISR_fascism_ADJ:0 "Israeli"
  ISR_socialism_ADJ:0 "Israeli"
@@ -2598,7 +2598,7 @@
  MAN_liberalism_ADJ:0 "Manchu"
  MAN_neutrality_ADJ:0 "Manchu"
  MAN_communism_ADJ:0 "Manchu"
- 
+
  BAH_fascism:1 "Bahamas Unitary State"
  BAH_fascism_DEF:1 "The Bahamas Unitary State"
  BAH_conservatism:1 "Commonwealth of The Bahamas"
@@ -4088,8 +4088,8 @@
  NIR_neutrality_ADJ:1 "Ulster"
  NIR_monarchism_ADJ:1 "Ulster"
  NIR_communism_ADJ:1 "North Irish"
- 
- 
+
+
  benelux_faction:0 "Benelux"
  BUR_fascism:0 "Imperial Burma"
  BUR_fascism_DEF:0 "the Burmese Empire"
@@ -4109,7 +4109,7 @@
  BUR_liberalism_ADJ:0 "Burmese"
  BUR_neutrality_ADJ:0 "Burmese"
  BUR_communism_ADJ:0 "Burmese"
- 
+
  QUE:0 "Québec"
  QUE_ADJ:0 "Québecois"
  QUE_DEF:0 "Québec"
@@ -4132,7 +4132,7 @@
  QUE_communism:0 "People's Republic of Québec"
  QUE_communism_ADJ:0 "Communist Québecois"
  QUE_communism_DEF:0 "Communist Québec"
- 
+
  # Newfoundland
  NEW:0 "Newfoundland"
  NEW_ADJ:0 "Newfoundlander"
@@ -4158,7 +4158,7 @@
  NEW_communism:0 "Protective Newfoundland"
  NEW_communism_ADJ:0 "Newfoundlander"
  NEW_communism_DEF:0 "Socialist Newfoundland"
- 
+
 #Monarchist_Country Names By Duel_Obliteration
 
  LIT_monarchism:0 "Kingdom of Lithuania"
@@ -4184,7 +4184,7 @@
  GRE_monarchism:0 "Kingdom of Greece"
  GRE_monarchism_DEF:0 "Kingdom of Greece"
  GRE_monarchism_ADJ:0 "Greek"
- 
+
  NOR_monarchism:0 "Kingdom of Norway"
  NOR_monarchism_DEF:0 "the Kingdom of Norway"
  NOR_monarchism_ADJ:0 "Norwegian"
@@ -4200,7 +4200,7 @@
  IRE_monarchism:0 "Kingdom of Ireland"
  IRE_monarchism_DEF:0 "the Kingdom of Ireland"
  IRE_monarchism_ADJ:0 "Irish"
- 
+
  HUN_monarchism:0 "Kingdom of Hungary"
  HUN_monarchism_DEF:0 "the Kingdom of Hungary"
  HUN_monarchism_ADJ:0 "Hungarian"
@@ -4208,7 +4208,7 @@
  ARG_monarchism:0 "Kingdom of Argentina"
  ARG_monarchism_DEF:0 "the Kingdom of Argentina"
  ARG_monarchism_ADJ:0 "Argentinean"
- 
+
  BOL_monarchism:0 "Kingdom of Bolivia"
  BOL_monarchism_DEF:0 "the Kingdom of Bolivia"
  BOL_monarchism_ADJ:0 "Bolivian"
@@ -4236,16 +4236,16 @@
  COL_monarchism:0 "Kingdom of Colombia"
  COL_monarchism_DEF:0 "the Kingdom of Colombia"
  COL_monarchism_ADJ:0 "Colombian"
- 
+
  COS_monarchism:0 "Kingdom of Costa Rica"
  COS_monarchism_DEF:0 "the Kingdom of Costa Rica"
  COS_monarchism_ADJ:0 "Costa Rican"
- 
+
 
  ECU_monarchism:0 "Kingdom of Ecuador"
  ECU_monarchism_DEF:0 "the Kingdom of Ecuador"
  ECU_monarchism_ADJ:0 "Ecuadorian"
- 
+
 
  ELS_monarchism:0 "Kingdom of El Salvador"
  ELS_monarchism_DEF:0 "the Kingdom of El Salvador"
@@ -4286,15 +4286,15 @@
  PAR_monarchism:0 "Kingdom of Paraguay"
  PAR_monarchism_DEF:0 "the Kingdom of Paraguay"
  PAR_monarchism_ADJ:0 "Paraguayan"
- 
+
  PHI_monarchism:0 "Kingdom of the Philippines"
  PHI_monarchism_DEF:0 "the Kingdom of the Philippines"
  PHI_monarchism_ADJ:0 "Philippines"
- 
+
  PRU_monarchism:0 "Kingdom of Peru"
  PRU_monarchism_DEF:0 "the Kingdom of Peru"
  PRU_monarchism_ADJ:0 "Peruvian"
- 
+
  SAF_monarchism:0 "Kingdom of South Africa"
  SAF_monarchism_DEF:0 "the Kingdom of South Africa"
  SAF_monarchism_ADJ:0 "South African"
@@ -4335,7 +4335,7 @@
  URG_monarchism:0 "Kingdom of Uruguay"
  URG_monarchism_DEF:0 "the Kingdom of Uruguay"
  URG_monarchism_ADJ:0 "Uruguayan"
- 
+
  CUB_monarchism:0 "Kingdom of Cuba"
  CUB_monarchism_DEF:0 "the Kingdom of Cuba"
  CUB_monarchism_ADJ:0 "Cuban"
@@ -4368,7 +4368,7 @@
  RAJ_monarchism_DEF:0 "the United Empire of India"
  RAJ_monarchism_ADJ:0 "Indian"
 
- CRO_monarchism:0 "Kingdom of Croatia" 
+ CRO_monarchism:0 "Kingdom of Croatia"
  CRO_monarchism_DEF:0 "the Kingdom of Croatia"
  CRO_monarchism_ADJ:0 "Croatian"
 
@@ -4415,7 +4415,7 @@
  EGY_monarchism:0 "Kingdom of Egypt"
  EGY_monarchism_DEF:0 "the Kingdom of Eygpt"
  EGY_monarchism_ADJ:0 "Egyptian"
- 
+
  LBA_monarchism:0 "Kingdom of Libya"
  LBA_monarchism_DEF:0 "the Kingdom of Libya"
  LBA_monarchism_ADJ:0 "Libyan"
@@ -4427,7 +4427,7 @@
  DDR_monarchism:0 "Kingdom of Brandenburg"
  DDR_monarchism_DEF:0 "the Kingdom of Brandenburg"
  DDR_monarchism_ADJ:0 "East German"
- 
+
  PAL_monarchism:0 "Kingdom of Palestine"
  PAL_monarchism_DEF:0 "the Kingdom of Palestine"
  PAL_monarchism_ADJ:0 "Palestinian"
@@ -4455,7 +4455,7 @@
  LAO_monarchism:0 "Kingdom of Laos"
  LAO_monarchism_DEF:0 "the Kingdom of Laos"
  LAO_monarchism_ADJ:0 "Laotian"
- 
+
  MNT_monarchism:0 "Kingdom of Montenegro"
  MNT_monarchism_DEF:0 "the Kingdom of Montenegro"
  MNT_monarchism_ADJ:0 "Montenegrin"
@@ -4512,7 +4512,7 @@
  BOT_monarchism_DEF:0 "the Kingdom of Botswana"
  BOT_monarchism_ADJ:0 "Botswana"
 
- 
+
 
  BUR_monarchism:0 "Fourth Burmese Empire"
  BUR_monarchism_DEF:0 "the Fourth Burmese Empire"
@@ -4596,7 +4596,7 @@
  MAR_neutrality_ADJ:0 "Moroccan"
  MAR_communism_ADJ:0 "Moroccan"
  MAR_monarchism_ADJ:0 "Moroccan"
- 
+
  MAR_SPR_fascism:0 "Spanish Protectorate in Morocco"
  MAR_SPR_fascism_DEF:0 "the Spanish Protectorate in Morocco"
  MAR_SPR_conservatism:0 "Spanish Protectorate in Morocco"
@@ -4618,7 +4618,7 @@
  MAR_SPR_neutrality_ADJ:0 "Spanish-Moroccan"
  MAR_SPR_communism_ADJ:0 "Spanish-Moroccan"
  MAR_SPR_monarchism_ADJ:0 "Spanish-Moroccan"
- 
+
  MAR_FRA_fascism:0 "French Protectorate in Morocco"
  MAR_FRA_fascism_DEF:0 "the French Protectorate in Morocco"
  MAR_FRA_conservatism:0 "French Protectorate in Morocco"
@@ -4660,7 +4660,7 @@
  TUN_fascism_ADJ:0 "Punic"
 
  TUN_democratic_ADJ:0 "Tunisian"
- 
+
  TUN_neutrality_ADJ:0 "Tunisian"
 
  TUN_communism_ADJ:0 "Tunisian"
@@ -4676,7 +4676,7 @@
  # CWP
  CWP_communism:0 "Chinese Workers and Peasants Red Army"
  CWP_communism_ADJ:0 "Chinese"
- CWP_communism_DEF:0 "the Chinese Workers and Peasants Red Army" 
+ CWP_communism_DEF:0 "the Chinese Workers and Peasants Red Army"
 
  ## Canada Factions ##
  north_american_faction:0 "North American League"
@@ -4732,7 +4732,7 @@
  BEL2_fascism_ADJ:0 "Diets"
  BEL2_communism_ADJ:0 "Belgian"
  BEL2_neutrality_ADJ:0 "Belgian"
- 
+
  BEL3_fascism:0 "Thiois Empire"
  BEL3_fascism_DEF:0 "Thiois Empire"
  BEL3_GER_fascism:0 "State of Burgundy"
@@ -4750,14 +4750,14 @@
  BEL3_fascism_ADJ:0 "Thiois"
  BEL3_communism_ADJ:0 "Belgian"
  BEL3_neutrality_ADJ:0 "Belgian"
- 
+
  BEL4_fascism:0 "Dietsche Rijk"
  BEL4_fascism_DEF:0 "Dietsche Rijk"
  BEL4_communism_DEF:0 "Diets People's Republic"
  BEL4_neutrality_DEF:0 "Kingdom of Lotharingia"
  BEL4_fascism_ADJ:0 "Diets"
  BEL4_communism_ADJ:0 "Belgian"
- BEL4_neutrality_ADJ:0 "Belgian" 
+ BEL4_neutrality_ADJ:0 "Belgian"
 
  BMP_fascism:0 "Rightful Palestinian Mandate"
  BMP_fascism_DEF:0 "the Rightful Palestinian Mandate"
@@ -4770,24 +4770,24 @@
  BMP_neutrality:0 "Mandatory Palestine"
  BMP_neutrality_DEF:0 "the Mandate of Palestine"
  BMP_communism:0 "People's Mandate of Palestine"
- BMP_communism_DEF:0 "the People's Mandate of Palestine" 
+ BMP_communism_DEF:0 "the People's Mandate of Palestine"
  BMP_fascism_ADJ:0 "Mandatory Palestinian"
  BMP_conservatism_ADJ:0 "Mandatory Palestinian"
  BMP_socialism_ADJ:0 "Mandatory Palestinian"
  BMP_liberalism_ADJ:0 "Mandatory Palestinian"
- BMP_neutrality_ADJ:0 "Mandatory Palestinian" 
- BMP_communism_ADJ:0 "Mandatory Palestinian" 
- 
+ BMP_neutrality_ADJ:0 "Mandatory Palestinian"
+ BMP_communism_ADJ:0 "Mandatory Palestinian"
+
  BMP_monarchism:0 "Emirate of Palestine"
  ##### maybe Emirate of Palestine if the monarch is an arab? #######
  BMP_monarchism_DEF:0 "the Kingdom of Palestine"
  BMP_monarchism_ADJ:0 "Mandatory Palestinian"
- 
+
  JOR_monarchism:0 "Emirate of Transjordan"
  JOR_monarchism_DEF:0 "the Emirate of Transjordan"
- JOR_monarchism_ADJ:0 "Jordanian"  
- 
- 
+ JOR_monarchism_ADJ:0 "Jordanian"
+
+
  SAP_fascism:0 "Saarland Protectorate"
  SAP_fascism_DEF:0 "the Saarland Protectorate"
  SAP_conservatism:0 "Saarland Protectorate"
@@ -4809,43 +4809,67 @@
  SAP_neutrality_ADJ:0 "Saarlander"
  SAP_communism_ADJ:0 "Saarlander"
  SAP_monarchism_ADJ:0 "Saarlander"
- 
+
  RKU:0 "Reichskommissariat Ukraine"
  RKU_DEF:0 "the Reichskommissariat Ukraine"
- 
+ RKU_ADJ:0 "Ukrainian"
+ RKU_fascism:0 "Reichskommissariat Ukraine"
+ RKU_fascism_DEF:0 "the Reichskommissariat Ukraine"
+ RKU_fascism_ADJ:0 "Ukrainian"
+
  RKP:0 "Generalgouvernment"
  RKP_DEF:0 "the Generalgouvernment"
- 
+
  RKO:0 "Reichskommissariat Ostland"
  RKO_DEF:0 "the Reichskommissariat Ostland"
- 
+ RKO_ADJ:0 "Baltic"
+ RKO_fascism:0 "Reichskommissariat Ostland"
+ RKO_fascism_DEF:0 "the Reichskommissariat Ostland"
+ RKO_fascism_ADJ:0 "Baltic"
+
  RKN:0 "Reichskommissariat Norwegen"
  RKN_DEF:0 "the Reichskommissariat Norwegen"
- 
+
  RKM:0 "Reichskommissariat Moskowien"
  RKM_DEF:0 "the Reichskommissariat Moskowien"
- 
+ RKM_ADJ:0 "Muscovite"
+ RKM_fascism:0 "Reichskommissariat Moskowien"
+ RKM_fascism_DEF:0 "the Reichskommissariat Moskowien"
+ RKM_fascism_ADJ:0 "Muscovite"
+
  RKK:0 "Reichskommissariat Kaukasus"
  RKK_DEF:0 "the Reichskommissariat Kaukasus"
- 
+ RKK_ADJ:0 "Caucasian"
+ RKK_fascism:0 "Reichskommissariat Kaukasus"
+ RKK_fascism_DEF:0 "the Reichskommissariat Kaukasus"
+ RKK_fascism_ADJ:0 "Caucasian"
+
  RKT:0 "Reichskommissariat Turkmenistan"
  RKT_DEF:0 "the Reichskommissariat Turkmenistan"
- 
+ RKT_ADJ:0 "Turkic"
+ RKT_fascism:0 "Reichskommissariat Turkmenistan"
+ RKT_fascism_DEF:0 "the Reichskommissariat Turkmenistan"
+ RKT_fascism_ADJ:0 "Turkic"
+
  RKL: "Reichskommissariat Ural"
  RKL_DEF: "the Reichskommissariat Ural"
- 
+ RKL_ADJ:0 "Uralic"
+ RKL_fascism:0 "Reichskommissariat Ural"
+ RKL_fascism_DEF:0 "the Reichskommissariat Ural"
+ RKL_fascism_ADJ:0 "Uralic"
+
  RKH_fascism:0 "Reichskommissariat Holland"
  RKH_fascism_DEF:0 "the Reichskommissariat Holland"
- 
+
  RKB_fascism:0 "Reichskommissariat Belgien"
  RKB_fascism_DEF:0 "the Reichskommissariat Belgien"
- 
+
  RKA_fascism:0 "Reichskommissariat Mittelafrika"
  RKA_fascism_DEF:0 "the Reichskommissariat Mittelafrika"
- 
+
  RKI_fascism:0 "Reichskommissariat Italien" #using RSI now
  RKI_fascism_DEF:0 "the Reichskommissariat Italien"
- 
+
  EHA_fascism:0 "East Hopeh Anti-Communism Autonomous Council"
  EHA_fascism_ADJ:0 "Chinese"
  EHA_fascism_DEF:0 "the East Hopeh Anti-Communism Autonomous Council"
@@ -5239,6 +5263,6 @@
  SAP: "Saarland"
  SAP_DEF: "Saarland"
  SAP_ADJ: "Saarlander"
- 
+
  ##############whenever you create new cosmetic tags, you'd wanna add them to common/scripted_effects/00_scripted_effects.txt
- ## EOF ## 
+ ### EOF ###

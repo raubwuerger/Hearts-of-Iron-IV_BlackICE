@@ -30,17 +30,17 @@
  tooltip_for_no_items: "§RNo items§!"
  raid_type_facility_strike: "Facility Strike"
  raid_type_facility_strike_desc: "An Airstrike against an enemy Experimental Facility with the goal of inflicting serious damage to the facility, and any project there."
- 
+
  raid_type_lock_bombing_raid: "Lock Bombing Raid"
  raid_type_lock_bombing_raid_desc: "Aircraft equipped with special bouncing bombs try to destroy the locks, in order to prevent passage through the canal."
  raid_type_lock_bombing_raid_no_bba: "$raid_type_lock_bombing_raid$"
  raid_type_lock_bombing_raid_no_bba_desc: "$raid_type_lock_bombing_raid_desc$"
- 
+
  raid_type_dam_bombing_raid: "Dam Bombing Raid"
  raid_type_dam_bombing_raid_desc: "Aircraft equipped with special bouncing bombs try to destroy the dam, reducing the effectiveness of it, and making it harder for the enemy to move in the area."
  raid_type_dam_bombing_raid_no_bba: "$raid_type_dam_bombing_raid$"
  raid_type_dam_bombing_raid_no_bba_desc: "$raid_type_dam_bombing_raid_desc$"
- 
+
  raid_type_gun_emplacement_raid: "Gun Emplacement Strike"
  raid_type_gun_emplacement_raid_desc: "A flight of bombers equipped with an earthshaker bomb try to destroy an emplacement for a $mega_gun_emplacement$"
  raid_type_gun_emplacement_raid_no_bba: "$raid_type_gun_emplacement_raid$"
@@ -264,8 +264,8 @@
  steel_mines_lightly_damaged_modifier: "$steel_mines_damaged_modifier$"
  pathfinder_infiltration_modifier: "Pathfinder infiltration"
  eben_emael_raided_critical_modifier: "$eben_emael_raided_modifier$"
- eben_emael_raided_success_modifier: "$eben_emael_raided_modifier$" 
- eben_emael_raided_limited_success_modifier: "$eben_emael_raided_modifier$" 
+ eben_emael_raided_success_modifier: "$eben_emael_raided_modifier$"
+ eben_emael_raided_limited_success_modifier: "$eben_emael_raided_modifier$"
  eben_emael_raided_modifier: "Eben Emael Raided"
  kiel_canal_damaged_modifier: "Kiel Canal Damaged"
  kiel_canal_damaged_tt: "Canal blocked due to damage to locks"
@@ -366,18 +366,18 @@
  raid_target_intel_from_army_intel: "- From army intel over country: $AMOUNT|+1$"
  raid_target_intel_from_navy_intel: "- From navy intel over country: $AMOUNT|+1$"
  raid_target_intel_from_airforce_intel: "- From air force intel over country: $AMOUNT|+1$"
- 
+
  raid_target_intel_from_network_strength: "- From network strength: $AMOUNT|+1$"
  raid_target_intel_from_controlled_neighbour_states: "- From controlled neighbour states: $AMOUNT|+1$"
  raid_target_intel_from_air_superiority: "- From air superiority: $AMOUNT|+1$"
  raid_target_intel_from_decryption: "- From having broken enemy ciphers: $AMOUNT|+1$"
  raid_target_intel_from_enemy_counter_intel: "- From enemy counter intel: $AMOUNT|+1$"
 
- # Unlock Tooltip 
+ # Unlock Tooltip
  SP_UNLOCK_RAID: "Unlocks Raid: $RAID_TYPE|Y$"
  SP_UNLOCK_RAID_CATEGORY: "Unlocks: $RAID_CATEGORY|Y$"
 
- 
+
  raid_category_fluff_text_air_raids: "§LAir Force Command§!"
  raid_category_fluff_text_nuclear_raids: "§LStrategic Command§!"
  raid_category_fluff_text_naval_commando_raids: "§LNavy Command§!"
@@ -389,13 +389,13 @@
  ENG_raid_category_fluff_text_naval_commando_raids: "§LSpecial Service Brigade§!"
  ENG_raid_category_fluff_text_paratrooper_raids: "§LSpecial Air Service§!"
  ENG_raid_category_fluff_text_land_infiltration_raids: "§LLRDG§!"
- 
+
  USA_raid_category_fluff_text_air_raids: "§LUSAAF§!"
  USA_raid_category_fluff_text_nuclear_raids: "§LStrategic Air Command§!"
  USA_raid_category_fluff_text_naval_commando_raids: "§LU.S. Army Rangers§!"
  USA_raid_category_fluff_text_paratrooper_raids: "§LOffice of Strategic Services§!"
  USA_raid_category_fluff_text_land_infiltration_raids: "§LOffice of Strategic Services§!"
- 
+
  FRA_raid_category_fluff_text_air_raids: "§LForces Aériennes Françaises§!"
  FRA_raid_category_fluff_text_nuclear_raids: "§LForces Aériennes Françaises§!"
  FRA_raid_category_fluff_text_naval_commando_raids: "§LCommandos Marine§!"
@@ -407,7 +407,7 @@
  ITA_raid_category_fluff_text_naval_commando_raids: "§LDecima Flottiglia MAS§!"
  ITA_raid_category_fluff_text_paratrooper_raids: "§LArditi§!"
  ITA_raid_category_fluff_text_land_infiltration_raids: "§LArditi§!"
- 
+
  GER_raid_category_fluff_text_air_raids: "§LKG 100§!"
  GER_raid_category_fluff_text_nuclear_raids: "§LKG 100§!"
  GER_raid_category_fluff_text_naval_commando_raids: "§LKriegsmarine§!"
@@ -419,7 +419,7 @@
  JAP_raid_category_fluff_text_naval_commando_raids: "§LSNLF§!"
  JAP_raid_category_fluff_text_paratrooper_raids: "§LTeishin Shudan§!"
  JAP_raid_category_fluff_text_land_infiltration_raids: "§LGiretsu Kuteitai§!"
- 
+
  raid_unit_requirements_equipment_header: "- $EQUIPMENT$ x$AMOUNT|H$"
  raid_unit_requirements_module_header: "§HModules:§!"
  raid_unit_requirements_module: "$NAME$"
@@ -442,10 +442,10 @@
  raid_canceled_cannot_reach_source: "$UNIT|H$ was unable to reach $SOURCE$.\n\n$RAID|H$ has been canceled."
  raid_canceled_source_moved_out_of_range: "$SOURCE|H$ was moved out of range of its raid target. \n\n$RAID|H$ has been canceled."
  raid_canceled_no_unit: "The unit assigned to $RAID|H$ does no longer exist."
- 
+
  raid_unit_not_yet_at_source: "$UNIT|H$ is on its way to $SOURCE$."
  raid_tooltip_trigger_title: "$TITLE|H$:"
- 
+
  nuclear_bomb: "Nuclear Bomb"
  thermonuclear_bomb: "Thermonuclear Bomb"
 
@@ -455,35 +455,35 @@
  raid_target_name_eben_emael: "§HEben Emael Fortress§!"
  raid_target_name_pathfinder_raid: "$LOCATION|H$ landings"
  raid_target_name_thermonuclear: "$LOCATION|H$"
- 
+
  raid_target_name_oil_mine: "§HOil Refinery§! in $LOCATION|H$"
  raid_type_oil_mine_raid: "Oil Refinery Raid"
  raid_type_oil_mine_raid_desc: "An Airstrike aimed at knocking out a major oil refinery in order to seriously disrupt enemy fuel production for an extended period of time."
- 
+
  raid_target_name_iron_mine: "§HIron Mine§! in $LOCATION|H$"
  raid_type_iron_mine_raid: "Iron Mine Raid"
  raid_type_iron_mine_raid_desc: "An Airstrike aimed at knocking out a major mining-complex in order to seriously disrupt enemy resource extraction for an extended period of time."
- 
+
  raid_target_name_coal_mine: "§HCoal Mine§! in $LOCATION|H$"
  raid_type_coal_mine_raid: "Coal Mine Raid"
  raid_type_coal_mine_raid_desc: "An Airstrike aimed at knocking out a major mining-complex in order to seriously disrupt enemy resource extraction for an extended period of time."
- 
+
  raid_target_name_bauxite_mine: "§HBauxite Mine§! in $LOCATION|H$"
  raid_type_bauxite_mine_raid: "Bauxite Mine Raid"
  raid_type_bauxite_mine_raid_desc: "An Airstrike aimed at knocking out a major mining-complex in order to seriously disrupt enemy resource extraction for an extended period of time."
- 
+
  raid_target_name_GER_operation_uzice: "Republic of Uzice"
  raid_type_GER_operation_uzice: "Operation Uzice"
  raid_type_GER_operation_uzice_desc: "Partisans in occupied Serbia have liberated large swaths of territory and proclaimed a free Republic of Uzice. It is time to crush this uprising once and for all."
- 
+
  raid_target_name_ENG_operation_biting: "Coastal Radar Station"
  raid_type_ENG_operation_biting: "$bruneval_raid$"
  raid_type_ENG_operation_biting_desc: "$bruneval_raid_desc$"
- 
+
  raid_target_name_ENG_operation_harlings: "Gorgopotamos Viaduct"
  raid_type_ENG_operation_harling: "Operation Harling"
  raid_type_ENG_operation_harling_desc: "Target the heavily guarded Gorgopotamos viaduct in central Greece to stem the flow of supply to occupying forces and embolden Greek Resistance."
- 
+
  iron_mine: "Iron Mines"
  iron_damaged: "Damaged Iron Mines"
  state_resources_iron_factor: "£resources_strip|9 Iron Extraction"
@@ -496,8 +496,8 @@
  oil_refinery: "Oil Refineries"
  operation_oil_refinery: "Oil Refineries"
  oil_damaged: "Damaged Oil Refineries"
- 
- 
+
+
  FACILITY_DAMAGED: "\nThe local §YExperimental Facility§! receives [?damage|R2] levels of damage.\n\nProjects in the facility will be slowed down until repairs are complete.\n\nThe current projects progress got set back by [?project_progress_reduction|%+]"
  RAID_MINE_DAMAGED: "\nThe local §Y[?building.GetTokenLocalizedKey]§! receives [?damage|R2] levels of damage.\n\nThe following modifiers apply to §Y[This.GetName]§! until repairs are complete:\n    [?modifier.GetTokenLocalizedKey]: [?resource_damage|%+]"
  HYDRO_POWER_DAMAGED: "\nThe local §Y$hydro_power$§! receives [?damage|R2] levels of damage.\n\nThe following modifiers apply to §Y[This.GetName]§! until repairs are complete:\n    §YDam blown§!"

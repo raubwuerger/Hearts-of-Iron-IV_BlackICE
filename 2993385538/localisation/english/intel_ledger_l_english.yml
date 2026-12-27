@@ -11,7 +11,7 @@
  TOTAL_INTEL_ARMY:0 "§HTotal Army Intel:§! $AMOUNT|.1+%%$"
  TOTAL_INTEL_NAVY:0 "§HTotal Navy Intel:§! $AMOUNT|.1+%%$"
  TOTAL_INTEL_AIRFORCE:0 "§HTotal Air Intel:§! $AMOUNT|.1%%+$"
- 
+
  INTEL_STATIC_SOURCE_None:0 "Unspecified: $AMOUNT|.1+%%$"
  INTEL_STATIC_SOURCE_OperationTokens:1 "From Intel Assets: $AMOUNT|.1+%%$"
  INTEL_STATIC_SOURCE_BrokenCypher:1 "Decrypted Cipher: $AMOUNT|.1+%%$"
@@ -19,7 +19,7 @@
  INTEL_STATIC_SOURCE_IntelNetwork:1 "From Intel Network: $AMOUNT|.1+%%$"
  INTEL_STATIC_SOURCE_Cheat:0 "Cheat: $AMOUNT|.1+%%$"
  INTEL_STATIC_SOURCE_Count:0 "Invalid: $AMOUNT|.1+%%$"
- 
+
  INTEL_DYNAMIC_SOURCE_None:0 "Unspecified: $AMOUNT|.1+%%$"
  INTEL_DYNAMIC_SOURCE_Event:0 "Events: $AMOUNT|.1+%%$"
  INTEL_DYNAMIC_SOURCE_LandCombat:0 "Land Combats: $AMOUNT|.1+%%$"
@@ -29,21 +29,21 @@
  INTEL_DYNAMIC_SOURCE_CapturedOperative:0 "Captured Operatives: $AMOUNT|.1+%%$"
  INTEL_DYNAMIC_SOURCE_Count:0 "Invalid: $AMOUNT|.1+%%$"
  INTEL_YESTERDAY_INFO:0 "(Today's change: $CHANGE|+.2%%$)"
- 
+
  INTEL_CAP_INFO:0 "(Capped from $AMOUNT|.1H%%$)"
  INTEL_STATIC_INFO:0 "(§HStatic§!)"
- 
+
  TARGET_MODIFIER_INTEL:0 "Target Modifiers: $AMOUNT|.1+%%$"
  TARGET_MODIFIER_INTEL_FACTOR:2 "§HIntel modifiers are factored by $AMOUNT|+%.2$§!"
 
  INTEL_FROM_ALLIES:0 "From Allies: $AMOUNT|.2+%%$"
  INTEL_FROM_DECRYPTION_TECH:0 "From Decryption: $AMOUNT|.2+%%$"
- 
+
  NAVY_INTEL_FLEET_COUNT:0 "Fleet Count: $COUNT$"
  NAVY_INTEL_TASKFORCE_COUNT:0 "Task Force Count: $COUNT$"
- 
+
  AIR_INTEL_WING_COUNT:0 "Total Airplane Count: $COUNT$"
- 
+
  NO_INTEL:1 "Not Enough Intel"
  NAVAL_MISSION_INTEL_RANGE:0 "There are $RANGE|H$ taskforces assigned to $MISSION|H$ mission in this region."
  NAVAL_MISSION_INTEL:0 "There are $COUNT|H$ taskforces assigned to $MISSION|H$ mission in this region and currently $ACTIVE|H$ of them are in the region and actively doing the mission."
@@ -52,15 +52,15 @@
  AIR_MISSION_INTEL_RANGE_MISSILES:0 "There are $RANGE|H$ missiles assigned to $MISSION|H$ mission in this region."
  AIR_MISSION_INTEL_RANGE_GUNS:0 "There are $RANGE|H$ guns assigned to $MISSION|H$ mission in this region."
  NAVAL_BASE_TASKFORCE_COUNT:0 "There are $COUNT|H$ taskforces docked in this naval base."
- 
+
  ARMY_LEDGER_ARMIES:1 "Divisions"
  ARMY_LEDGER_EQUIPMENT:0 "Stockpile"
- 
+
  CIVILIAN_INTEL:0 "Civilian Intel"
  ARMY_INTEL:0 "Army Intel"
  NAVY_INTEL:0 "Navy Intel"
  AIR_INTEL:0 "Air Intel"
- 
+
  CURRENT_INTEL:0 "Current Intel: $AMOUNT|H.0%$"
  MIN_INTEL_REQUIRED_FOR_DOCTRINE_TYPE:0 "Required intel for displaying current doctrine selection: $MIN|H.0%$"
  MIN_INTEL_REQUIRED_FOR_RESEARCHED_DOCTRINES:0 "Required intel for displaying finished doctrine researches: $MIN|H.0%$"
@@ -72,7 +72,7 @@
  MIN_INTEL_REQUIRED_FOR_GRAND_DOCTRINE: "Required intel for displaying Grand Doctrine: $MIN|H.0%$"
  MIN_INTEL_REQUIRED_FOR_SUBDOCTRINES: "Required intel for displaying Subdoctrines: $MIN|H.0%$"
  MIN_INTEL_REQUIRED_FOR_MASTERY: "Required intel for displaying £doctrine_mastery Mastery levels: $MIN|H.0%$"
- 
+
  CURRENT_CIVILIAN_INTEL:0 "Civilian Intel: $AMOUNT|H.0%$"
  INTEL_MIN_MAX_FUZZY_TOOLTIP_TEXT_NO_MIN:1 "$INTEL_TYPE|H$ : $INTEL_RATIO|H.0%$\n  $MIN|H.0%$ - $MAX|H.0%$ : Approximate Information\n  More than $MAX|H.0%$ : Full Information"
  INTEL_MIN_MAX_FUZZY_TOOLTIP_TEXT:1 "$INTEL_TYPE|H$ : $INTEL_RATIO|H.0%$\n  Less than $MIN|H.0%$ : No Information\n  $MIN|H.0%$ - $MAX|H.0%$ : Approximate Information\n  More than $MAX|H.0%$ : Full Information"
@@ -109,7 +109,7 @@
  INTEL_LEDGER_FACTORIES_USED_IN_OTHER_SHIPS:0 "Dockyards used in other ship production: $RANGE|H%.0$"
  MIN_INTEL_REQUIRED_FOR_IDEAS:0 "Required intel for displaying ministers & laws: $MIN|H.0%$"
  NO_CIV_INTEL_WITH_CAP:0 "No Intel (Requires Civilian Intel: $MIN|H.0%$)"
- 
+
  INTEL_LEDGER_ARMY_COUNT:1 "Total Number of Divisions: $RANGE|H$"
  INTEL_LEDGER_SPECIAL_FORCES_COUNT:0 "Total Special Forces: $RANGE|H$"
  INTEL_LEDGER_DEPLOYED_MANPOWER_COUNT:0 "Deployed Army Manpower: $AMOUNT|H$"
@@ -144,7 +144,7 @@
  MIN_INTEL_REQUIRED_FOR_SHIP_TYPES:0 "Required intel for ship types: $MIN|H.0%$"
  MIN_INTEL_REQUIRED_FOR_SHIP_DETAILS:0 "Required intel for ship detail list: $MIN|H.0%$"
  TEMPLATE_DETAILED_SHIP_COUNT_TITLE:0 "Ship counts:"
- 
+
  CURRENT_AIR_INTEL:0 "Air Intel: $AMOUNT|H.0%$"
  LEDGER_TOTAL_PLANE_COUNT:0 "Total Plane Count: $RANGE|H$"
  INTEL_LEDGER_DEPLOYED_AIR_MANPOWER_COUNT:0 "Deployed Airforce Manpower: $AMOUNT|H$"
@@ -154,10 +154,10 @@
  TEMPLATE_DETAILED_PLANE_COUNT_TITLE:0 "Plane Counts:"
  MIN_INTEL_REQUIRED_FOR_AIRWING_TYPES:0 "Required intel for airwing types: $MIN|H.0%$"
  MIN_INTEL_REQUIRED_FOR_AIRWING_DETAILS:0 "Required intel for airwing detail tooltips: $MIN|H.0%$"
- 
+
  INTEL_DIRECT_DATA_TOOLTIP:0 "You have full access to this country's intel"
  INTEL_FACTOR_TOOLTIP:0 "Your intel is modified by $FACTOR|.0+%$"
- 
+
  INTEL_THRESHOLD_HEADER_CIVILIAN:0 "§HCivilian Intel Reports:§!\n\n"
  INTEL_THRESHOLD_UNLOCKED_LIMIT:0 "£trigger_yes£At $LIMIT|.0%H$:\n"
  INTEL_THRESHOLD_LOCKED_LIMIT:0 "£trigger_no£At $LIMIT|.0%H$:\n"
@@ -187,7 +187,7 @@
  CIV_LEDGER_THRESHOLD_RESEARCHED_AND_CURRENT_DOCTRINES:0 "Currently Researching Civilian Doctrines"
  CIV_LEDGER_THRESHOLD_CONVOYS_GRAPH:1 "Convoy Count and History"
  CIV_LEDGER_THRESHOLD_BOMBERS_GRAPH:0 "Bombers History Graph\n  If you have the §YClassified Intelligence upgrade§! \n  can see Agency status"
- 
+
  INTEL_THRESHOLD_HEADER_ARMY:0 "§HArmy Intel Reports:§!\n\n"
  ARMY_LEDGER_THRESHOLD_SUPPLY_TRANSFER_ROUTE:0 "Supply Routes on Map"
  ARMY_LEDGER_THRESHOLD_SUPPLY_TRANSFER_ROUTE_TOOLTIP:1 "Supply Routes with Detailed Tooltips"
@@ -211,7 +211,7 @@
  ARMY_LEDGER_THRESHOLD_RESEARCHED_AND_CURRENT_TREE:1 "Ongoing Army Doctrine and Tech Research"
  ARMY_LEDGER_THRESHOLD_IDEAS:0 "Army Ministers and Laws"
  ARMY_LEDGER_THRESHOLD_STAFF_AND_RESEARCH:0 "Military Staff and Research"
- 
+
  INTEL_THRESHOLD_HEADER_NAVY:0 "§HNavy Intel Reports:§!\n\n"
  NAVY_LEDGER_THRESHOLD_FUZZY_TOTAL_FLEET_COUNT:1 "Approximate Total Fleet Count"
  NAVY_LEDGER_THRESHOLD_TOTAL_FLEET_COUNT:0 "Fleet Count"
@@ -259,7 +259,7 @@
  AIR_LEDGER_THRESHOLD_RESEARCHED_AND_CURRENT_TREE:1 "Ongoing Air Doctrine and Tech Research"
  AIR_LEDGER_THRESHOLD_IDEAS:0 "Air Ministers and Laws"
  AIR_MAPICON_SHOW_ALL_AIR_PORTS:0 "Airport Locations"
- 
+
  LEDGER_CHART_TOTAL_FACTORY:0 "§GTotal Factories:§! $NUM|H$"
  LEDGER_CHART_DAMAGED_FACTORY:0 "§RDamaged Factories:§! $NUM|H$"
  LEDGER_CHART_PRODUCED_CONVOYS:0 "§GProduced Convoys:§! $NUM|H$ (until today $UNTIL_TODAY|H$)"
@@ -279,7 +279,7 @@
  LEDGER_CIV_GRAPH_SHOW_BOMBERS:0 "§HShow graph for produced & lost bombers§!"
  LEDGER_CIV_GRAPH_SHOW_TRUCKS:0 "§HShow graph for stockpiled trucks§!"
  LEDGER_CIV_GRAPH_SHOW_TRAINS:0 "§HShow graph for stockpiled trains§!"
- 
+
  INTEL_LEDGER_RAIDS_DETECT_ON_LAUNCH:0 "Incoming raids are detected when launched ($CATEGORIES|H$)"
  INTEL_LEDGER_RAIDS_DETECT_HALFWAY_PREPARATION:0 "Incoming raids are detected halfway to being ready to launch ($CATEGORIES|H$)"
  INTEL_LEDGER_RAIDS_DETECT_EARLY_PREPARATION:0 "Incoming raids are detected during early preparation ($CATEGORIES|H$)"

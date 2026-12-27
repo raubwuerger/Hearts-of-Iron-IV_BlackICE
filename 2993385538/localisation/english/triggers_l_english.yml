@@ -623,6 +623,8 @@
  TRIGGER_IS_LEADING_ARMY_IN_PROVINCE:0 "Is leading army in $NAME|H$"
  TRIGGER_IS_NOT_LEADING_ARMY_IN_PROVINCE:0 "Is not leading army in $NAME|H$"
  TRIGGER_IS_NOT_LEADING_ARMY_GROUP:0 "Is not leading army group"
+ TRIGGER_IS_DEPLOYED: "Is deployed"
+ TRIGGER_IS_NOT_DEPLOYED: "Is not deployed"
  TRIGGER_HAS_NOT_ATTACHE:0 "Has no Attaches from other countries"
  TRIGGER_HAS_ATTACHE:0 "Has Attache from another country"
  TRIGGER_HAS_NOT_ATTACHE_FROM:0 "Does not have Attache from $COUNTRY|H$"
@@ -640,6 +642,8 @@
  TRIGGER_LESS_THAN_TEMPERATURE:0 "Temperature less than $NUM|H0$"
  TRIGGER_FIGHTING_ON_TERRAIN:0 "Fighting on terrain: $TYPE|H$"
  TRIGGER_FIGHTING_NOT_ON_TERRAIN:0 "Not Fighting on terrain: $TYPE|H$"
+ TRIGGER_FIGHTING_IN_STRATEGIC_REGION: "Fighting in strategic region: $REGION|H$"
+ TRIGGER_NOT_FIGHTING_IN_STRATEGIC_REGION: "Not fighting in strategic region: $REGION|H$"
  TRIGGER_IS_CAPITAL:0 "Is a capital state"
  TRIGGER_IS_NOT_CAPITAL:0 "Is not a capital state"
  TRIGGER_MANPOWER_IN_DEPLOYMENT_QUEUE:0 "manpower in deployment queue"
@@ -698,10 +702,10 @@
  TRIGGER_HAS_NOT_ACTIVE_RESISTANCE:0 "Does not have Active Resistance"
  TRIGGER_HAS_WAR_OCCUPIED_TAG_IS:0 "Occupied Country is @$TAG$$COUNTRY|H$"
  TRIGGER_HAS_NOT_OCCUPIED_TAG_IS_NOT:0 "Occupied Country is not @$TAG$$COUNTRY|H$"
- TRIGGER_HAS_OCCUPATION_MODIFIER:0 "Has Occupation Modifier §H"$MODIFIER$"§!"
- TRIGGER_HAS_NOT_OCCUPATION_MODIFIER:0 "Does not have Occupation Modifier §H"$MODIFIER$"§!"
- TRIGGER_HAS_CORE_OCCUPATION_MODIFIER:0 "Has Occupation Modifier §H"$MODIFIER$"§! in $OCCUPIED_COUNTRY|H$"
- TRIGGER_HAS_NOT_CORE_OCCUPATION_MODIFIER:0 "Does not have Occupation Modifier §H"$MODIFIER$"§! in $OCCUPIED_COUNTRY|H$"
+ TRIGGER_HAS_OCCUPATION_MODIFIER:0 "Has Occupation Modifier §H\"$MODIFIER$\"§!"
+ TRIGGER_HAS_NOT_OCCUPATION_MODIFIER:0 "Does not have Occupation Modifier §H\"$MODIFIER$\"§!"
+ TRIGGER_HAS_CORE_OCCUPATION_MODIFIER:0 "Has Occupation Modifier §H\"$MODIFIER$\"§! in $OCCUPIED_COUNTRY|H$"
+ TRIGGER_HAS_NOT_CORE_OCCUPATION_MODIFIER:0 "Does not have Occupation Modifier §H\"$MODIFIER$\"§! in $OCCUPIED_COUNTRY|H$"
  TRIGGER_OCCUPATION_LAW:0 "Current Occupation Law is $MODIFIER|H$"
  TRIGGER_OCCUPATION_LAW_NOT:0 "Current Occupation Law is not $MODIFIER|H$"
  TRIGGER_OPERATIVE_LEADER_MISSION_IS:0 "Current Operative's mission is $MISSION|H$"
@@ -860,37 +864,39 @@
  TRIGGER_IS_EMBARGOED_BY:0 "Is embargoed by $COUNTRY|H$"
  TRIGGER_IS_NOT_EMBARGOING:0 "Is not embargoing $COUNTRY|H$"
  TRIGGER_IS_EMBARGOING:0 "Is embargoing $COUNTRY|H$"
+ TRIGGER_HAS_NO_VOLUNTEERS_IN_TARGET: "Does not have volunteers in $COUNTRY|H$"
+ TRIGGER_HAS_VOLUNTEERS_IN_TARGET: "Has volunteers in $COUNTRY|H$"
  TRIGGER_UNIT_IS_NOT_RESERVES:0 "Division template is not reserve priority"
  TRIGGER_UNIT_IS_RESERVES:0 "Division template is reserve priority"
  TRIGGER_UNIT_HAS_NOT_BATTALION_TEMPLATE:0 "Template does not contain $TYPE$"
  TRIGGER_UNIT_HAS_BATTALION_TEMPLATE:0 "Template contains $TYPE$"
- 
+
  #BICE
  icebreaker_happened: "Icebreaker has happened"
  sealion_has_happened: "Operation Sealion has happened"
  fall_of_france:0 "France has Fallen"
  fall_of_france_tt:0 "France has Fallen"
  is_controlled_by_china_occupier_not_MEN_tt:0 "Is occupied by [JAP.GetName] or a subject, other than [MEN.GetName]"
- 
+
  #Ministers
  TRIGGER_HAS_NOT_IDEA_TARIFFS:0 "Does not have tariffs law $IDEA|H$"
  TRIGGER_HAS_IDEA_TARIFFS:0 "Has tariffs law $IDEA|H$"
 
  TRIGGER_HAS_IDEA_INTERIOR_MINISTER:0 "Has interior minister $IDEA|H$"
  TRIGGER_HAS_NOT_IDEA_INTERIOR_MINISTER:0 "Does not have interior minister $IDEA|H$"
- 
+
  TRIGGER_HAS_IDEA_INTEL_MINISTER:0 "Has head of intelligence $IDEA|H$"
  TRIGGER_HAS_NOT_IDEA_INTEL_MINISTER:0 "Does not have head of intelligence $IDEA|H$"
- 
+
  TRIGGER_HAS_IDEA_ECONOMIC_MINISTER:0 "Has economic minister $IDEA|H$"
  TRIGGER_HAS_NOT_IDEA_ECONOMIC_MINISTER:0 "Does not have economic minister $IDEA|H$"
 
  TRIGGER_HAS_IDEA_DOMESTIC_MINISTER:0 "Has domestic minister $IDEA|H$"
  TRIGGER_HAS_NOT_IDEA_DOMESTIC_MINISTER:0 "Does not have domestic minister $IDEA|H$"
- 
+
  TRIGGER_HAS_IDEA_INFLUENCE_MINISTER:0 "Has influencer $IDEA|H$"
  TRIGGER_HAS_NOT_IDEA_INFLUENCE_MINISTER:0 "Does not have influencer $IDEA|H$"
- 
+
  #Laws
  #Manpower
  TRIGGER_HAS_IDEA_AGE_LAWS:0 "Has manpower law $IDEA|H$"
@@ -917,10 +923,10 @@
  TRIGGER_HAS_IDEA_OFFICER_TRAINING_STANDARDS:0 "Has officer training law $IDEA|H$"
  TRIGGER_HAS_NOT_IDEA_OFFICER_TRAINING_STANDARDS:0 "Does not have officer training law $IDEA|H$"
  #Cadet Training
- TRIGGER_HAS_IDEA_CADET_TRAINING_STANDARDS:0 "Has cadet training law $IDEA|H$" 
+ TRIGGER_HAS_IDEA_CADET_TRAINING_STANDARDS:0 "Has cadet training law $IDEA|H$"
  TRIGGER_HAS_NOT_IDEA_CADET_TRAINING_STANDARDS:0 "Does not have cadet training law $IDEA|H$"
  #Labor Laws
- TRIGGER_HAS_IDEA_LABOR_LAWS:0 "Has labor law $IDEA|H$" 
+ TRIGGER_HAS_IDEA_LABOR_LAWS:0 "Has labor law $IDEA|H$"
  TRIGGER_HAS_NOT_IDEA_LABOR_LAWS:0 "Does not have labor law $IDEA|H$"
 
 
@@ -986,10 +992,10 @@
 
  TRIGGER_HAS_RESOURCES_RIGHT:0 "$COUNTRY|H$ has all the rights to $RESOURCES|H$"
  TRIGGER_HAS_NOT_RESOURCES_RIGHT:0 "$COUNTRY|H$ does not have all the rights to $RESOURCES|H$"
- 
+
  TRIGGER_IS_ONE_STATE_ISLAND: "Is one island"
  TRIGGER_IS_ONE_NOT_STATE_ISLAND: "Is not one island"
- 
+
  TRIGGER_MIO_ANY_ORGANIZATION_STARTS: "Any military industrial organization"
  TRIGGER_MIO_ALL_ORGANIZATION_STARTS: "All military industrial organization"
  TRIGGER_MIO_HAS_ORGANIZATION: "Has military industrial organization $NAME|H$"
@@ -1020,8 +1026,8 @@
  TRIGGER_MIO_IS_VISIBLE: "Is visible"
  TRIGGER_MIO_IS_NOT_AVAILABLE: "Is not available"
  TRIGGER_MIO_IS_AVAILABLE: "Is available"
- 
- 
+
+
  TRIGGER_IS_SPECIAL_PROJECT_COMPLETED: "Has completed special project $PROJECT|H$"
  TRIGGER_IS_NOT_SPECIAL_PROJECT_COMPLETED: "Has not completed special project $PROJECT|H$"
  TRIGGER_IS_SPECIAL_PROJECT_BEING_RESEARCHED: "Is researching special project $PROJECT|H$"
@@ -1045,7 +1051,7 @@
  TRIGGER_IS_SAME_CONTINENT_AS: "$COUNTRY|H$ is on the same continent"
  TRIGGER_IS_NOT_SAME_CONTINENT_AS: "$COUNTRY|H$ is not on the same continent"
  TARGET_TRIGGER_COUNT_PREFIX: "At least $COUNT|H$ of "
- 
+
  TRIGGER_VALUE_LESS_THAN: "less than $VALUE|~2H$"
  TRIGGER_VALUE_LESS_THAN_OR_EQUAL: "less than or equal to $VALUE|~2H$"
  TRIGGER_VALUE_EQUAL: "equal to $VALUE|~2H$"
@@ -1072,13 +1078,12 @@
  GOAL_T_TRIGGER_B: "Divisions in faction ($LEFT|0H$) greater than $RIGHT|0H$"
  TRIGGER_EQUIPMENT_CURRENT_VALUE: " (current stockpile: $CURRENT|H$)"
  TRIGGER_ENERGY_RATIO: "Energy Ratio"
- 
+
  HAS_PRODUCED_200_TANKS: "At least §Y200§! Tanks produced"
- 
+
  TRIGGER_GENERAL_CAPTURED: "Is in captivity"
  TRIGGER_GENERAL_NOT_CAPTURED: "Is not in captivity"
  TRIGGER_ANY_GENERAL_CAPTURED: "At least one of our Commanders is in captivity"
  TRIGGER_NO_GENERAL_CAPTURED: "None of our Commanders are in captivity"
  TRIGGER_HAS_GENERAL_CAPTURED_BY: "Has any Commander captured by $COUNTRY|H$"
  TRIGGER_HAS_NOT_GENERAL_CAPTURED_BY: "Does not have any Commander captured by $COUNTRY|H$"
- 

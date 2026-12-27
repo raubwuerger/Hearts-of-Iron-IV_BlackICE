@@ -403,7 +403,7 @@
  VIC_battle_cruiser_2_desc:0 "The Dunkerques were designed to counter the German Deutschland-class pocket battleships. They were the apex of a series design studies from the mid 1920's to early 1930's. Authorized in the 1931 and 1934 naval programs, they were similar to the British Nelson-class battleships, with all of their main turrets concentrated forward. This resulted in a shorter belt armor and thus a smaller ship to fit into the Naval Treaties limitations."
  VIC_battleship_1:0 "Courbet Class"
  VIC_battleship_1_desc:0 "The Courbet-class battleships were the first super-dreadnoughts built for the French Navy before and during the First World War. Authorized in the 1910 and 1911 naval programs, they saw limited service during World War I, but were active during WW2. Though they had thicker armor and stronger guns than the previous Dante class battleships, they were still inferior to contemporary USN and RN battleships. They displaced just over 22,000 tons and their only modernizations before WW2 were an improved AA armament and improved boilers."
- #VIC_battleship_1b: "Bretagne Class" 
+ #VIC_battleship_1b: "Bretagne Class"
  VIC_battleship_2:0 "Richelieu Class"
  VIC_battleship_2_desc:0 "The Richelieu-class battleships were the last battleships commissioned into the French Navy. They were an improved design of the Dunkerque and authorized under the 1935 and 1938 naval programs. They had excellent AA armament, speed and range, which made it an excellent capital ship. Out of the four ordered, only two were launched and one was completed before the Fall of France. There were numerous attempts to finish the remaining ships using different designs, proposed for use as anti-aircraft battleships, battleship-carrier hybrids, or full scale carriers."
  VIC_battleship_3:0 "Gascogne Class"
@@ -437,7 +437,7 @@
  YUG_light_cruiser_1_desc:0 "The old German cruiser SMS Niobe was sold in 1925 to the young Royal Yugoslavian Navy and extensively rebuilt. Equipped with modern AA and the heaviest guns in the Navy, Dalmacija served primarily as a gunnery training ship."
     ##### VANILLA END #####
  ## NAVAL ASSETS ##
- 
+
  seaplane_tender:0 "Seaplane Tender"
  legacy_ships_folder:0 "Old Naval Technology"
  legacy_ships_folder_desc:0 "Obsolete Ships"
@@ -557,7 +557,7 @@
  escort_carrier_2_desc:0 "Escort Carriers are small, slow and vulnerable but cheap to produce.  Suited primarily for escorting convoys and submarine defense."
  light_carrier:0 "Light Carrier"
  escort_carrier:0 "Escort Carrier"
-  
+
  ### Pre-war naval technology (largely WW1)
  battleship_pdn:0 "Pre-Dreadnought"
  battleship_pdn_desc:0 "Pre-Dreadnoughts hearken back to the late 19th and early 20th century, before the lessons of the Battle of Tsushima led to capital ships having one size of main armament, and increasing substantially in speed and size. However, while slow, these vessels still have armament that can be dangerous to anything smaller than a modern battleship."
@@ -604,7 +604,7 @@
  light_cruiser_aa:0 "Anti-Air Cruiser"
  light_cruiser_aa_desc:0 "Light Cruiser with better anti-air armament to shoot down attacking airplanes. Ideal for escorting bigger capital ships when lacking air superiority or aircraft carriers as escorts are not available."
  #destroyer_leader:0 "Destroyer Leader"
- #destroyer_leader_desc:0 "Destroyer Leaders are enlarged Destroyers but still smaller than Light Cruiser carrying out the same duties as such. Its better armament and armor protection should help to fight off Destroyers and increase its chance to withstand even Light Cruisers, at least for a while." 
+ #destroyer_leader_desc:0 "Destroyer Leaders are enlarged Destroyers but still smaller than Light Cruiser carrying out the same duties as such. Its better armament and armor protection should help to fight off Destroyers and increase its chance to withstand even Light Cruisers, at least for a while."
  heavy_cruiser:0 "Heavy Cruiser"
  heavy_cruiser_desc:0 "A large armored cruiser with moderate cost, high speed and decent main battery and anti-air capabilities to escort bigger capital ships. Some heavy cruisers also carry a couple of seaplanes for fleet reconnaissance and scouting duties and therefore have higher surface and submarine detection."
  aviation_cruiser:0 "Aviation Cruiser"
@@ -622,7 +622,7 @@
  armored_carrier:0 "Armored Carrier"
  armored_carrier_desc:0 "Armored Carrier are bigger and better protected Fleet Carriers. Its armored flight deck will let them withstand more damage while carrying out the same operations as Fleet Carrier."
  light_carrier_desc:0 "Light Carrier are smaller version of Fleet Carrier with a slower speed and reduced carrier airgroup. Light Carriers are ideal for escorting and providing Air Support Coverage for bigger capital ships."
- escort_carrier_desc:0 "Escort Carrier are very slow and cheap aircraft carrier relying on capital ship escort. Its small carrier airgroup is ideal to provide air coverage for amphibious landing or simply ferry airplanes overseas." 
+ escort_carrier_desc:0 "Escort Carrier are very slow and cheap aircraft carrier relying on capital ship escort. Its small carrier airgroup is ideal to provide air coverage for amphibious landing or simply ferry airplanes overseas."
  predreadnought:0 "Pre-Dreadnought"
  predreadnought_desc:0 "A relic of a bygone era, the Pre-Dreadnought was the core of fleets half a century ago."
  battleship:0 "Battleship"
@@ -647,7 +647,7 @@
  sh_battleship_desc:0 "The largest capital ship with the biggest guns and strongest armor that money can buy. Such an expensive investment deserves proper support of smaller screening ships."
  convoy_1:0 "Transport Ship"
  convoy_1_desc:0 "Transport ships are used for international trade of goods and resources (representing cargo ships). They are also used to ferry troops around and for performing naval invasions (representing troop ships)."
- 
+
  ## Naval Upgrades ##
  ship_gun_upgrade:0 "Gun"
  ship_gun_upgrade_desc:0 "It's important to have a gun that keep up with enemy armor strength and can penetrate."
@@ -683,28 +683,6 @@
  sub_anti_air_upgrade_desc:0 "More guns putting lead in the air means more enemy planes shot down!"
  ship_deckspace_upgrade:0 "Deck space"
  ship_deckspace_upgrade_desc:0 "More room to carry and launch carrier-capable airplanes"
- plane_gun_upgrade:0 "Ammo Capacity"
- plane_gun_upgrade_desc:0 "More ammunition to stay in the fight longer"
- cv_plane_gun_upgrade:0 "Ammo Capacity"
- cv_plane_gun_upgrade_desc:0 "More ammunition to stay in the fight longer"
- plane_engine_upgrade:0 "Engine"
- plane_engine_upgrade_desc:0 "Higher speed gives a plane an advantage when it comes to positioning and target selection. Important for interceptors."
- plane_range_upgrade:0 "Fuel Capacity"
- plane_range_upgrade_desc:0 "A plane with better range can reach more strategic areas for missions"
- cv_plane_range_upgrade:0 "Fuel Capacity"
- cv_plane_range_upgrade_desc:0 "A plane with better range can reach more strategic areas for missions"
- plane_reliability_upgrade:0 "Maintenance"
- plane_reliability_upgrade_desc:0 "Regular checks and maintenance, as well as improved weapon parts to keep aircraft combat-worthy and increase mission endurance"
- plane_naval_upgrade:0 "Attack"
- plane_naval_upgrade_desc:0 "More carry capacity of anti-ship weapons."
- cv_plane_naval_upgrade:0 "Attack"
- cv_plane_naval_upgrade_desc:0 "More carry capacity of anti-ship weapons."
- plane_tac_bomb_upgrade:0 "Bombing"
- plane_tac_bomb_upgrade_desc:0 "Bigger bomb bay to deliver more payload."
- plane_cas_upgrade:0 "Attack"
- plane_cas_upgrade_desc:0 "Improved weapons for attacking ground targets"
- plane_bomb_upgrade:0 "Bomb Sight"
- plane_bomb_upgrade_desc:0 "Install bomb sight to improve accuracy."
  ### BICE MtG Submarines ###
  ship_hull_submarine_coastal:0 "Coastal Submarine (CSS)"
  ship_hull_submarine_coastal_desc:0 "A far cry from the crude boats of the Great War, the modern submarine is more capable than ever before and can threaten even the biggest ship for a very moderate cost."
@@ -716,4 +694,4 @@
  ship_hull_submarine_coastal_1_desc:0 "Better armed and more stable, new submarine designs are made to take advantage of advancements in naval tactics and have longer range, being able to attack distant convoy routes."
  ship_hull_submarine_coastal_2_desc:0 "The role of the submarine in the fleet outside of convoy attacks is still under debate. Achieving a balance between combination of speed, range and weaponry will be key to the necessary model."
  ship_hull_submarine_coastal_3_desc:0 "Increased test depth and efficient layouts will be features of the modern submarines, taking advantage of field experience to select appropriate armaments and engines."
- ## EOF ##
+ ### EOF ###

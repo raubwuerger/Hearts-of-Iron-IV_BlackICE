@@ -98,15 +98,11 @@
  jet_strat_bomber:0 "Strategic Jet Bomber"
  jet_strat_bomber_equipment:0 "Strategic Jet Bomber"
  jet_strat_bomber_equipment_desc:0 "Strategic Bombers attack enemy buildings and infrastructure, starving them of precious industry."
- transport_plane:0 "Air Transport Wing"
+ transport_plane:0 "Air Transport"
  transport_plane_desc:0 "Delivers paratroopers to their destination."
- GER_transport_plane:0 "Lufttransportgeschwader"
- GER_transport_plane_desc:0 "Delivers paratroopers to their destination."
- USA_transport_plane:0 "Air Transport Wing"
- USA_transport_plane_desc:0 "Delivers paratroopers to their destination."
  guided_missile:0 "Rocket"
  fighter_equipment:0 "Fighter"
- 
+
  flying_boat:0 "Flying Boat"
  flying_boat_equipment:0 "Flying Boat"
  flying_boat_equipment_desc:0 "Flying boats are large, water-based aircraft that perform sea reconnaissance and naval attacks. While their slow speed makes them vulnerable, they are often highly armed and armored, and can carry a large payload."
@@ -129,7 +125,7 @@
  fighter_equipment_1944:0 "Fighter 1944"
  fighter_equipment_1944_short:0 "Fighter 1944"
  fighter_equipment_1944_desc:0 "While our previous generations of fighter plane have proven worthy, any advantage gained by a better design should be taken. This aircraft will be the pinnacle platform of piston-engined fighter that will have excellent power, high agility, deadly weaponry and good range."
- 
+
  heavy_fighter_equipment:0 "Heavy Fighter"
  heavy_fighter_equipment_1936:0 "Heavy Fighter 1936"
  heavy_fighter_equipment_1936_short:0 "Heavy Fighter 1936"
@@ -195,12 +191,12 @@
  CAS_equipment_1944:0 "Close Air Support 1944"
  CAS_equipment_1944_short:0 "CAS 1944"
  CAS_equipment_1944_desc:0 "The ever increasing capability of target AA and enemy interceptors require further evolution of our CAS aircraft. The new design incorporates increased engine power, airframe improvements for increased diving capability and protection, as well as even greater payloads."
-  
- 
+
+
  jet_cas_equipment_1946:0 "Jet Close Air Support 1946"
  jet_cas_equipment_1946_short:0 "Jet Close Air Support 1946"
  jet_cas_equipment_1946_desc:0 "Jet Engines used for CAS proves devastating to enemy formations"
- 
+
  jet_fighter_equipment_1946:0 "Jet Fighter 1946"
  jet_fighter_equipment_1946_short:0 "Jet Fighter 1946"
  jet_fighter_equipment_1946_desc:0 "Previous increases in speed pale in comparison to the introduction of the first jet fighters. While we have yet to learn how to best construct planes for these engines, regular fighter planes cannot compete."
@@ -253,31 +249,31 @@
  interceptor_equipment_1936:0 "Interceptor 1936"
  interceptor_equipment_1936_short:0 "Interceptor 1936"
  interceptor_equipment_1936_desc:0 "Interceptors are fighter aircraft designed to almost exclusively attack enemy aircraft."
- 
+
  interceptor_equipment_1940:0 "Interceptor 1940"
  interceptor_equipment_1940_short:0 "Interceptor 1940"
  interceptor_equipment_1940_desc:0 "Interceptors are fighter aircraft designed to almost exclusively attack enemy aircraft."
- 
+
  interceptor_equipment_1944:0 "Interceptor 1944"
  interceptor_equipment_1944_short:0 "Interceptor 1944"
  interceptor_equipment_1944_desc:0 "Interceptors are fighter aircraft designed to almost exclusively attack enemy aircraft."
- 
+
  mr_fighter:0 "Multi-Role Fighter"
  mr_fighter_equipment:0 "Multi-Role Fighter"
  mr_fighter_equipment_desc:0 "Fighters designed to act as traditional Interceptors while also engaging in ground combat."
- 
+
  mr_fighter_equipment_1936:0 "Multi-Role Fighter 1936"
  mr_fighter_equipment_1936_short:0 "Multi-Role Fighter 1936"
  mr_fighter_equipment_1936_desc:0 "Fighters designed to act as traditional Interceptors while also engaging in ground combat."
- 
+
  mr_fighter_equipment_1940:0 "Multi-Role Fighter 1940"
  mr_fighter_equipment_1940_short:0 "Multi-Role Fighter 1940"
  mr_fighter_equipment_1940_desc:0 "Fighters designed to act as traditional Interceptors while also engaging in ground combat."
- 
+
  mr_fighter_equipment_1944:0 "Multi-Role Fighter 1944"
  mr_fighter_equipment_1944_short:0 "Multi-Role Fighter 1944"
  mr_fighter_equipment_1944_desc:0 "Fighters designed to act as traditional Interceptors while also engaging in ground combat."
- 
+
  quad_engine_bomber_equipment:0 "Heavy Bomber"
  quad_engine_bomber_equipment_desc: "Strategic Bombers attack enemy buildings and infrastructure, starving them of precious industry."
  cas_equipment:0 "Close Air Support"
@@ -295,36 +291,36 @@
  twin_cas_equipment_1944:0 "Twin-Engine CAS 1944"
  twin_cas_equipment_1944_short:0 "Twin-Engine CAS 1944"
  twin_cas_equipment_1944_desc:0 "The ever increasing capability of target AA and enemy interceptors require further evolution of our CAS aircraft. The new design incorporates increased engine power, airframe improvements for increased diving capability and protection, as well as even greater payloads."
- 
+
  fast_bomber:0 "Fast Bomber"
  fast_bomber_equipment:0 "Fast Bomber"
  fast_bomber_equipment_desc: "Fast Bombers have their focus on light payload and high speed. The enemy won't know what him them"
  fast_bomber_equipment_1936:0 "Fast-Bomber 1936"
  fast_bomber_equipment_1936_short:0 "Fast-Bomber 1936"
  fast_bomber_equipment_1936_desc:0 "Fast Bombers have their focus on light payload and high speed. The enemy won't know what him them"
- 
+
  fast_bomber_equipment_1940:0 "Fast-Bomber 1940"
  fast_bomber_equipment_1940_short:0 "Fast-Bomber 1940"
- 
- 
+
+
  fast_bomber_equipment_1944:0 "Fast-Bomber 1944"
  fast_bomber_equipment_1944_short:0 "Fast-Bomber 1944"
  fast_bomber_equipment_1944_desc:0 "Fast Bombers have their focus on light payload and high speed. The enemy won't know what him them"
- 
+
  suicide_craft_equipment:0 "Suicide Craft"
  lt_bomber_equipment:0 "Light Bomber"
  lt_bomber_equipment_1936:0 "Light-Bomber 1936"
  lt_bomber_equipment_1936_short:0 "Light-Bomber 1936"
  lt_bomber_equipment_1936_desc:0 "Light-Bombers are used by countries which lack the industrial power to produce proper Heavy Bombers"
- 
+
  lt_bomber_equipment_1940:0 "Light-Bomber 1940"
  lt_bomber_equipment_1940_short:0 "Light-Bomber 1940"
  lt_bomber_equipment_1940_desc:0 "Light-Bombers are used by countries which lack the industrial power to produce proper Heavy Bombers"
- 
+
  lt_bomber_equipment_1944:0 "Light-Bomber 1944"
  lt_bomber_equipment_1944_short:0 "Light-Bomber 1944"
  lt_bomber_equipment_1944_desc:0 "Light-Bombers are used by countries which lack the industrial power to produce proper Heavy Bombers"
- 
+
  jet_cas_equipment:0 "Jet Close Air Support"
 
  scout_plane:0 "Scout Plane"
@@ -366,7 +362,7 @@
  #BEL_tac_bomber_equipment_1940_short:0 "R-PZL 37"
  #BEL_jet_fighter_equipment_1940:0 "SABCA Hunter"
  #BEL_jet_fighter_equipment_1940_short:0 "Hunter"
- #Czech 
+ #Czech
  CZE_CAS_equipment_1936:0 "Aero Vodochody A.101"
  CZE_CAS_equipment_1936_short:0 "Aero A.101"
  CZE_fighter_equipment_1933:0 "Avia B-34.1"
@@ -410,7 +406,7 @@
  ROM_nav_bomber_equipment_1936_short:0 "SM.S.55"
  ROM_nav_bomber_equipment_1940:0 "Heinkel He-111"
  ROM_nav_bomber_equipment_1940_short:0 "He-111"
- #Holland 
+ #Holland
  HOL_heavy_fighter_equipment_1936:0 "Fokker G.I 'Wasp'"
  HOL_heavy_fighter_equipment_1936_short:0 "G.I 'Wasp'"
  HOL_heavy_fighter_equipment_1940:0 "Fokker G.I 'Mercury'"
@@ -475,7 +471,7 @@
  #Spain
  SPA_fighter_equipment_1940:0 "Hispano Aviación HA-1112"
  SPA_fighter_equipment_1940_short:0 "HA-1112"
- #Sweden 
+ #Sweden
  SWE_fighter_equipment_1933:0 "Gloster Gladiator"
  SWE_fighter_equipment_1933_short:0 "J-8"
  SWE_cv_fighter:0 "Gloster Gladiator"
@@ -711,30 +707,8 @@
  TUR_pre_war_mr_equipment:0 "Imported Multi-Role"
  TUR_pre_war_mr_equipment_1:0 "Curtiss Hawk II/III"
  TUR_pre_war_mr_equipment_1_short:0 "Hawk II/III Fighter-Bomber"
- 
+
  ## Air Upgrades ##
- plane_fighter_bomb_upgrade:0 "Rockets & Bombs"
- plane_fighter_bomb_upgrade_desc:0 "Improving ordnance racks for better ground attack capabilities"
- plane_drop_tank_upgrade:0 "Drop Tank"
- plane_drop_tank_upgrade_desc:0 "Adding disposable drop tanks to increase range.\nRequires §YAssembly Line Production§! for level 1."
- plane_light_cannons_upgrade:0 "Light Cannons"
- plane_light_cannons_upgrade_desc:0 "Adding cannons up to 37mm to improve firepower"
- plane_anti_air_rocket_upgrade:0 "Air-to-Air Rockets"
- plane_anti_air_rocket_upgrade_desc:0 "Adding single-shot air-to-air rockets.\nRequires §YAir-to-Air Rockets§! Special Project for level 1."
- plane_torpedo_upgrade:0 "Torpedo"
- plane_torpedo_upgrade_desc:0 "Adding a torpedo for naval attack capability"
- plane_bubble_canopy_upgrade:0 "Canopy"
- plane_bubble_canopy_upgrade_desc:0 "Better pilot visibility for improved threat spotting and tracking.\nRequires §YLarge Fighter Factories§! and §YChemical Industry III§! for level 1."
- plane_turret_defence_upgrade:0 "Defense Turrets"
- plane_turret_defence_upgrade_desc:0 "Adding defensive turrets to drive off intercepting enemies"
- plane_airframe_upgrade:0 "Airframe"
- plane_airframe_upgrade_desc:0 "Improving airframe durability and aerodynamics"
- plane_radar_upgrade:0 "Airborne Radar"
- plane_radar_upgrade_desc:0 "Adding plane-based radar for navigation and spotting foes first.\nRequires §YImproved Centimetric Radar§! for level 1.\nRequires §YAdvanced Centimetric Radar§!  for level 2."
- plane_bomb_capacity_upgrade:0 "Bomb Bay Tank"
- plane_bomb_capacity_upgrade_desc:0 "Using part of the Bomb Bay for fuel, at the cost of payload"
- plane_heavy_cannons_upgrade:0 "Heavy Cannons"
- plane_heavy_cannons_upgrade_desc:0 "Adding cannons up to 75mm to improve ground attack capabilities"
  gun_50x3_s4_upgrade:0 "Guns"
  gun_50x3_s4_upgrade_desc:0 "Additional weapons will increase the attack power of our aircraft."
  oboe_s8_upgrade:0 "Oboe"
@@ -783,7 +757,7 @@
  gun_23x2_s4_upgrade_desc:0 "More powerful weapons will make it easier to destroy enemy aircraft."
  gun_bfg_s6_upgrade:0 "Large Cannon"
  gun_bfg_s6_upgrade_desc:0 "A 75 mm anti-tank cannon will drastically impair performance, but it will increase our aircraft's ground attack."
- schragemusik_45x2_s8_upgrade:0 "Schräge Musik" 
+ schragemusik_45x2_s8_upgrade:0 "Schräge Musik"
  schragemusik_45x2_s8_upgrade_desc:0 "Installing two heavy machine guns in a Schräge Musik installation. Later we can upgrade them to 20 mm cannon."
  redesign_102_s8_upgrade:0 "Ki-102c"
  redesign_102_s8_upgrade_desc:0 "Redesigning the airframe."
@@ -945,7 +919,7 @@
  medium_airframe_desc:0 "Medium Airframe based planes"
  heavy_airframe:0 "Heavy Airframe"
  heavy_airframe_desc:0 "Heavy Airframe based planes"
- 
+
 
  MEX_fighter_equipment_1933:0 "TNCA 'Tololoche' 3-E-130"
  MEX_fighter_equipment_1933_short:0 "Tololoche"
@@ -963,14 +937,14 @@
  MEX_fighter_equipment_1944_short:0 "Huitzilopochtli"
  MEX_cv_fighter_equipment_1944:0 "TNCA 'Huitzilopochtli' Carrier Fighter"
  MEX_cv_fighter_equipment_1944_short:0 "Huitzilopochtli (p.)"
- 
+
  MEX_heavy_fighter_equipment_1936:0 "TNCA 'Celia' Heavy Fighter"
  MEX_heavy_fighter_equipment_1936_short:0 "Celia Fighter"
  MEX_heavy_fighter_equipment_1940:0 "Lascurain-Salinas Heavy Fighter"
  MEX_heavy_fighter_equipment_1940_short:0 "Salinas Fighter"
  MEX_heavy_fighter_equipment_1944:0 "Lascurain 'Aura' Heavy Fighter"
  MEX_heavy_fighter_equipment_1944_short:0 "Aura Fighter"
- 
+
  MEX_CAS_equipment_1936:0 "Spartan 'Zeus' 8W"
  MEX_CAS_equipment_1936_short:0 "Zeus"
  MEX_cv_CAS_equipment_1936:0 "Spartan 'Zeus' 8W (p.)"
@@ -983,7 +957,7 @@
  MEX_CAS_equipment_1944_short:0 "Tonatiuh"
  MEX_cv_CAS_equipment_1944:0 "TNCA 'Tonatiuh' Carrier Bomber"
  MEX_cv_CAS_equipment_1944_short:0 "Tonatiuh (p.)"
- 
+
  MEX_tac_bomber_equipment_1933:0 "TNCA 'Azcárate' O-E-1"
  MEX_tac_bomber_equipment_1933_short:0 "Azcárate"
  MEX_tac_bomber_equipment_1936:0 "TNCA 'Celia' Medium Bomber"
@@ -999,7 +973,7 @@
  MEX_strat_bomber_equipment_1940_short:0 "Salinas Heavy Bomber"
  MEX_strat_bomber_equipment_1944:0 "Lascurain 'Aura' Heavy Bomber"
  MEX_strat_bomber_equipment_1944_short:0 "Aura Heavy Bomber"
- 
+
  MEX_nav_bomber_equipment_1936:0 "Mariscraft MA-260"
  MEX_nav_bomber_equipment_1936_short:0 "MA-260"
  MEX_cv_nav_bomber_equipment_1936:0 "Mariscraft MA-260 (p.)"
@@ -1024,11 +998,12 @@
  tech_air_engine_semimodern_desc:0 "Our aircraft need an even more powerful engine. We must push the capabilities of piston engine design to their limits."
  tech_air_engine_jet:0 "Jet Engine"
  tech_air_engine_jet_desc:0 "The first practical jet engines are within our grasp. While they are expensive and not all that reliable, even now the potential performance is extremely impressive."
+ tech_air_engine_jet_tt: "Unlocks Research of §YJet Aircraft§!"
  tech_air_engine_jet_improved:0 "Improved Jet Engine"
  tech_air_engine_jet_improved_desc:0 "A series of improvements to early jet engines, increasing both their power and reliability."
  tech_air_engine_motorjet:0 "Motorjet Engine"
  tech_air_engine_motorjet_desc:0 "Secondo Campini has been developing what he calls a thermojet for several years. This method of propulsion could lead to high performance aircraft that do not need the same level of advanced materials and construction as traditional jet engines."
- 
+
  explosive_ammo:0 "$mega_gun_emplacement$"
- 
-## EOF ##
+
+### EOF ###

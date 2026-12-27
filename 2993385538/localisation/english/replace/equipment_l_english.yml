@@ -9,58 +9,62 @@
  POL_infantry_uniforms_2_short:9 "Mundur wz. 40"
  POL_infantry_uniforms_3:9 "Mundur wz. 44"
  POL_infantry_uniforms_3_short:9 "Mundur wz. 44"
- 
- POL_infantry_equipment_0:9 "Karabin wz. 98"
- POL_infantry_equipment_0_short:9 "Kb wz. 98"
- POL_infantry_equipment_1:9 "Karabinek wz. 29"
- POL_infantry_equipment_1_short:9 "Kbk wz. 29"
- POL_infantry_equipment_2:9 "Karabin samopowtarzalny wz. 38M"
- POL_infantry_equipment_2_short:9 "Kbsp wz. 38M"
- POL_infantry_equipment_3:9 "Karabin samopowtarzalny wz. 43"
- POL_infantry_equipment_3_short:9 "Kbsp wz. 43"
- 
- POL_handheld_at_equipment_0:9 "Karabin przeciwpancerny wz. 35 \"Urugwai\""
- POL_handheld_at_equipment_0_short:9 "Kb ppanc wz. 35"
 
- POL_SMG_equipment_0:9 "Thompson wz. 28"
- POL_SMG_equipment_0_short:9 "Thompson wz. 28"
+ POL_infantry_equipment_0:9 "Karabin wz. 98a 'Mauser'"
+ POL_infantry_equipment_0_short:9 "Karabin wz. 98a"
+ POL_infantry_equipment_1:9 "Karabinek wz. 29"
+ POL_infantry_equipment_1_short:9 "Karabinek wz. 29"
+ POL_infantry_equipment_2:9 "Karabin samopowtarzalny wz. 38M"
+ POL_infantry_equipment_2_short:9 "Karabin  wz. 38M"
+ POL_infantry_equipment_3:9 "Karabin samopowtarzalny wz. 43"
+ POL_infantry_equipment_3_short:9 "Karabin wz. 43"
+
+ POL_handheld_at_equipment_0:0 "Karabin przeciwpancerny wz. 35 \"Urugwai\""
+ POL_handheld_at_equipment_0_short:0 "Karabin ppanc wz. 35"
+ POL_handheld_at_equipment_1:0 "PIAT"
+ POL_handheld_at_equipment_1_short:0 "PIAT"
+ POL_handheld_at_equipment_2:0 "M1 Bazooka"
+ POL_handheld_at_equipment_2_short:0 "M1 Bazooka"
+
+ POL_SMG_equipment_0:9 "Pistolet maszynowy wz. 39"
+ POL_SMG_equipment_0_short:9 "PM wz. 39 'Mors'"
  POL_SMG_equipment_0_desc:9 "SMG equipped Infantry units with close combat focus and rough terrain training.These units sacrifce heavy weapons for close range firepower. "
- POL_SMG_equipment_1:9 "Pistolet maszynowy wz. 39 \"Mors\""
- POL_SMG_equipment_1_short:9 "Pm wz. 39"
+ POL_SMG_equipment_1:9 "PM Sten"
+ POL_SMG_equipment_1_short:9 "PM Sten"
  POL_SMG_equipment_1_desc:9 "SMG equipped Infantry units with close combat focus and rough terrain training.These units sacrifce heavy weapons for close range firepower. "
- POL_SMG_equipment_2:9 "Pistolet maszynowy \"STEN\""
- POL_SMG_equipment_2_short:9 "Pm STEN"
+ POL_SMG_equipment_2:9 "Pistolet maszynowy 'Błyskawica'"
+ POL_SMG_equipment_2_short:9 "PM Błyskawica"
  POL_SMG_equipment_2_desc:9 "SMG equipped Infantry units with close combat focus and rough terrain training.These units sacrifce heavy weapons for close range firepower. "
- POL_SMG_equipment_3:9 "Pistolet maszynowy \"Błyskawica\""
- POL_SMG_equipment_3_short:9 "Pm Błyskawica"
+ POL_SMG_equipment_3:9 "Pistolet maszynowy 'Bechowiec'"
+ POL_SMG_equipment_3_short:9 "PM Bechowiec"
  POL_SMG_equipment_3_desc:9 "SMG equipped Infantry units with close combat focus and rough terrain training.These units sacrifce heavy weapons for close range firepower. "
- 
- POL_assault_rifle_equipment_0:9 "Błyskawica II Assault Rifle"
- POL_assault_rifle_equipment_0_short:9 "Błyskawica II"
+
+ POL_assault_rifle_equipment_0:9 "Teterycz Assault Rifle"
+ POL_assault_rifle_equipment_0_short:9 "Teterycz AR"
  POL_assault_rifle_equipment_0_desc:9 ""
- 
+
  POL_HMG_equipment_0:9 "Reczny karabin maszynowy wz. 28"
  POL_HMG_equipment_0_short:9 "Rkm wz. 28"
  POL_HMG_equipment_1:9 "Ciezki karabin maszynowy wz. 30a"
  POL_HMG_equipment_1_short:9 "Ckm wz. 30a"
  POL_HMG_equipment_2:9 "Ciezki karabin maszynowy Typ C"
  POL_HMG_equipment_2_short:9 "Ckm Typ C"
- 
+
  #POL_mortar_equipment_0:9 "Moździerz 81mm wz. 31"
  POL_mortar_equipment_0_short:9 "Moździerz 81mm wz. 31"
  #POL_mortar_equipment_1:9 "Granatnik 47mm wz. 36"
  POL_mortar_equipment_1_short:9 "Granatnik 47mm wz. 36"
  #POL_mortar_equipment_2:9 "Moździerz 120mm wz. 40 ST"
  POL_mortar_equipment_2_short:9 "Moździerz 120mm wz. 40"
- 
+
  #POL_infantrygun_equipment_0:9 "Armata 75mm wz. 1902/26"
  POL_infantrygun_equipment_0_short:9 "Armata 75mm wz. 1902/26"
- 
- POL_motorized_equipment_2:9 "Polski-Fiat 621 Infantry Trucks"
- POL_motorized_equipment_2_short:9 "Polski-Fiat 621"
+
+ POL_motorized_equipment_2:9 "Fiat 621 Infantry Truck"
+ POL_motorized_equipment_2_short:9 "Fiat 621"
  POL_motorized_equipment_2_desc:9 "Motorizing infantry is the second stage towards the mechanization of an army. Civilian trucks are readily adaptable to military uses of transporting soldiers, towing guns, and carrying equipment and supplies. This greatly increases the strategic mobility of infantry units, which would otherwise rely on marching."
- POL_motorized_equipment_1:9 "Ursus 303 Infantry Trucks"
- POL_motorized_equipment_1_short:9 "Ursus 303"
+ POL_motorized_equipment_1:9 "Ursus A Infantry Truck"
+ POL_motorized_equipment_1_short:9 "Ursus A"
  POL_motorized_equipment_1_desc:9 "Motorizing infantry is the second stage towards the mechanization of an army. Civilian trucks are readily adaptable to military uses of transporting soldiers, towing guns, and carrying equipment and supplies. This greatly increases the strategic mobility of infantry units, which would otherwise rely on marching."
 
  POL_mechanized_equipment_1:9 "PZInż 222 Mechanized Equipment"
@@ -69,7 +73,7 @@
  POL_mechanized_equipment_2_short:9 "PZInż 342"
  POL_mechanized_equipment_3:9 "Sochaczewski Carrier Mechanized Equipment"
  POL_mechanized_equipment_3_short:9 "Sochaczewski Carrier"
- 
+
  POL_mechanized_hmg_0:9 "PZInż 222 z ckm wz. 30a Mech-MG"
  POL_mechanized_hmg_0_short:9 "PZInż 222 z ckm wz. 30a"
  POL_mechanized_mortar_0:9 "PZInż 222 z moździerzem 81mm wz. 31 Mech-Mortar"
@@ -78,7 +82,7 @@
  POL_mechanized_at_0_short:9 "PZInż 222 z armata ppanc. wz. 36"
  POL_mechanized_aa_0:9 "PZInż 222 z armata plot. wz. 36 Mech-AA"
  POL_mechanized_aa_0_short:9 "PZInż 222 z armata plot. wz. 36"
- 
+
  #POL_mechanized_at_0:9 "TKW 2 Mech-AT"
  #POL_mechanized_at_0_short:9 "TKW 2"
  #POL_mechanized_aa_0:9 "Humber Mark IA Mech-AA"
@@ -87,48 +91,48 @@
  #POL_mechanized_hmg_0_short:9 "TKW 1"
  #POL_mechanized_mortar_0:9 "TKD Mech-mortar"
  #POL_mechanized_mortar_0_short:9 "TKD"
- 
+
  POL_recon_mot_equipment_0:9 "Sokól 600"
  POL_recon_mot_equipment_0_short:9 "Sokól 600"
- 
+
  POL_artytractor_equipment_0:9 "C7P Artillery Tractor"
  POL_artytractor_equipment_0_short:9 "C7P"
  POL_artytractor_equipment_0_desc:9 "Large tractors and tracked vehicles for moving very heavy equipment such as heavy artillery"
  POL_artytruck_equipment_0:9 "C2P Tractor Transport"
  POL_artytruck_equipment_0_short:9 "C2P"
- 
+
  POL_artillery_equipment_0:9 "75mm armata wz. 1897"
  POL_artillery_equipment_0_short:9 "75mm armata wz. 1897"
  POL_artillery_equipment_1:9 "105mm wz.29"
  POL_artillery_equipment_1_short:9 "105mm wz.29"
- 
+
  POL_medartillery_equipment_0:9 "105mm dalekonośna armata polowa wz. 29"
  POL_medartillery_equipment_0_short:9 "105mm armata polowa wz. 29"
- 
+
  POL_Hvartillery_equipment_0:9 "155mm haubica wz. 1917"
  POL_Hvartillery_equipment_0_short:9 "155mm haubica wz. 1917"
  POL_Hvartillery_equipment_1:9 "155mm dalekonośna armata wz. 40"
  POL_Hvartillery_equipment_1_short:9 "155mm armata wz. 40"
- 
+
  POL_artillery_coastal:9 "152mm armata wz. 30"
  POL_artillery_coastal_short:9 "152mm armata wz. 30"
- 
+
  POL_anti_tank_equipment_1:9 "37mm armata przeciwpancerna wz. 36"
  POL_anti_tank_equipment_1_short:9 "37mm armata przeciwpancerna wz. 36"
  POL_anti_tank_equipment_2:9 "47mm armata przeciwpancerna wz. 39"
  POL_anti_tank_equipment_2_short:9 "47mm armata przeciwpancerna wz. 39"
- 
+
  POL_anti_air_equipment_1:9 "Najciezszy karabin maszynowy wz.30"
  POL_anti_air_equipment_1_short:9 "Nkm wz. 30"
  POL_anti_air_equipment_3:9 "40mm armata przeciwlotnicza wz. 36"
  POL_anti_air_equipment_3_short:9 "40mm armata przeciwlotnicza wz. 36"
- 
+
  POL_HVanti_air_equipment_2:9 "75mm armata przeciwlotnicza wz. 39"
  POL_HVanti_air_equipment_2_short:9 "75mm armata przeciwlotnicza wz. 39"
- 
+
  POL_spotter_planes_equipment_0:9 "LWS-3 Mewa Artillery Spotter"
  POL_spotter_planes_equipment_0_short:9 "LWS-3 Mewa"
- 
+
  POL_tankette_equipment_0:9 "TK2 Tankette"
  POL_tankette_equipment_0_short:9 "TK2"
  POL_tankette_equipment_1:9 "TKF Tankette"
@@ -148,12 +152,14 @@
  POL_motorized_AC_equipment_09_short:9 "Samochód pancerny wz. 31"
  POL_motorized_AC_equipment_099:9 "Samochód pancerny wz. 34"
  POL_motorized_AC_equipment_099_short:9 "Samochód pancerny wz. 34"
- 
- POL_motorized_lia_equipment_01:9 "Polski Fiat 508 Lazik"
- POL_motorized_lia_equipment_01_short:9 "Fiat 508 Lazik"
- POL_motorized_lia_equipment_02:9 "PZInz 303"
- POL_motorized_lia_equipment_02_short:9 "PZInz 303"
-  
+
+ POL_motorized_lia_equipment_01:9 "Polski Fiat 518"
+ POL_motorized_lia_equipment_01_short:9 "Fiat 518"
+ POL_motorized_lia_equipment_02:9 "Polski Fiat 508 łazik"
+ POL_motorized_lia_equipment_02_short:9 "Fiat 508 łazik"
+ POL_motorized_lia_equipment_03:9 "PZInz 303"
+ POL_motorized_lia_equipment_03_short:9 "PZInz 303"
+
  POL_light_tank_equipment_1:9 "4TP Light Tank"
  POL_light_tank_equipment_1_short:9 "4TP"
  POL_light_tank_equipment_2:9 "R35 Light Tank"
@@ -162,28 +168,136 @@
  POL_light_tank_equipment_3_short:9 "7TP"
  POL_light_tank_equipment_4:9 "9TP Light Tank"
  POL_light_tank_equipment_4_short:9 "9TP"
- 
+
  POL_cavalry_tank_equipment_0:9 "10TP Cruiser Tank"
  POL_cavalry_tank_equipment_0_short:9 "10TP"
  POL_cavalry_tank_equipment_1:9 "14TP Cruiser Tank"
  POL_cavalry_tank_equipment_1_short:9 "14TP"
  POL_cavalry_tank_equipment_2:9 "T-39 Cruiser Tank"
  POL_cavalry_tank_equipment_2_short:9 "T-39"
- 
+
  POL_medium_tank_equipment_1:9 "22TP"
  POL_medium_tank_equipment_1_short:9 "22TP"
  POL_medium_tank_equipment_2:9 "23TP"
  POL_medium_tank_equipment_2_short:9 "23TP"
- POL_medium_tank_equipment_3:9 "25TP"
- POL_medium_tank_equipment_3_short:9 "25TP"
  POL_medium_tank_equipment_3:9 "25TP PZInz"
  POL_medium_tank_equipment_3_short:9 "25TP PZInz"
- POL_medium_tank_equipment_4_short:9 "25TP Habich"
  POL_medium_tank_equipment_4:9 "25TP Habich"
+ POL_medium_tank_equipment_4_short:9 "25TP Habich"
 
  POL_infantry_tank_equipment_0:9 "Vickers Mk.E dw"
  POL_infantry_tank_equipment_0_short:9 "Mk.E dw"
  POL_infantry_tank_equipment_1:9 "Matilda II"
  POL_infantry_tank_equipment_1_short:9 "Matilda II"
- 
+ UNLOCK_SUBUNIT_EFFECT: "Enables Unit: $NAME|H$"
+### AIR
+
+ POL_heavy_fighter_equipment_1940:0 "PZL.38"
+ POL_heavy_fighter_equipment_1940_short:0 "PZL.38"
+ POL_heavy_fighter_equipment_1940_desc:0 "PZL.38"
+ POL_heavy_fighter_equipment_1944:0 "PZL.48"
+ POL_heavy_fighter_equipment_1944_short:0 "PZL.48"
+ POL_heavy_fighter_equipment_1944_desc:0 "PZL.48"
+
+ POL_fighter_equipment_1933:0 "PZL P.11"
+ POL_fighter_equipment_1933_short:0 "PZL P.11"
+ POL_fighter_equipment_1933_desc:0 "While fighter aircraft underwent many changes through the Great War, and since, the bi-plane design is becoming obsolete. We must begin to translate civilian technological advances into military applications."
+ POL_fighter_equipment_1936:0 "PZL.24"
+ POL_fighter_equipment_1936_short:0 "PZL.24"
+ POL_fighter_equipment_1936_desc:0 "Light airframes been revolutionized with the introduction of radial engines, monoplane designs and all metal skin construction. This design is our attempt at creating our first modern fighter plane."
+ POL_fighter_equipment_1940:0 "PZL.50"
+ POL_fighter_equipment_1940_short:0 "PZL.50"
+ POL_fighter_equipment_1940_desc:0 "The pace of fighter advancements is astounding, and as such, we must continue to incorporate the technology as well as improve upon existing concepts. Our new fighter design must be capable of high speed, high performance at altitude and the best range possible. Additionally, it must be very well armed."
+ POL_fighter_equipment_1944:0 "PZL.56"
+ POL_fighter_equipment_1944_short:0 "PZL.56"
+ POL_fighter_equipment_1944_desc:0 "PZL.56"
+
+ POL_interceptor_equipment_1936:0 "RWD-25"
+ POL_interceptor_equipment_1936_short:0 "RWD-25"
+ POL_interceptor_equipment_1936_desc:0 "RWD-25"
+ POL_interceptor_equipment_1940:0 "PZL.45"
+ POL_interceptor_equipment_1940_short:0 "PZL.45"
+ POL_interceptor_equipment_1940_desc:0 "PZL.45"
+ POL_interceptor_equipment_1944:0 "PZL.55"
+ POL_interceptor_equipment_1944_short:0 "PZL.55"
+ POL_interceptor_equipment_1944_desc:0 "PZL.55"
+
+ POL_mr_fighter_equipment_1936:0 "PZL P.11g"
+ POL_mr_fighter_equipment_1936_short:0 "PZL P.11g"
+ POL_mr_fighter_equipment_1936_desc:0 "PZL P.11g"
+ POL_mr_fighter_equipment_1940:0 "Hurricane MK I"
+ POL_mr_fighter_equipment_1940_short:0 "Hurricane MK I"
+ POL_mr_fighter_equipment_1940_desc:0 "Hurricane MK I"
+ POL_mr_fighter_equipment_1944:0 "P-39 Aircobra"
+ POL_mr_fighter_equipment_1944_short:0 "P-39 Aircobra"
+ POL_mr_fighter_equipment_1944_desc:0 "P-39 Aircobra"
+
+ POL_CAS_equipment_1933:9 "Brequet XIX"
+ POL_CAS_equipment_1933_short:9 "Brequet XIX"
+ POL_CAS_equipment_1933_desc:9 "BR.19"
+ POL_CAS_equipment_1936:0 "PZL.23"
+ POL_CAS_equipment_1936_short:0 "PZL.23"
+ POL_CAS_equipment_1936_desc:0 "PZL.23"
+ POL_CAS_equipment_1940:0 "PZL.46"
+ POL_CAS_equipment_1940_short:0 "PZL.46"
+ POL_CAS_equipment_1940_desc:0 "PZL.46"
+ POL_CAS_equipment_1944:0 "PZL.47 Łosoś"
+ POL_CAS_equipment_1944_short:0 "PZL.47 Łosoś"
+ POL_CAS_equipment_1944_desc:0 "PZL.47 Łosoś"
+
+ POL_twin_cas_equipment_1940:0 "Mosquito MK IV"
+ POL_twin_cas_equipment_1940_short:0 "Mosquito MK IV"
+ POL_twin_cas_equipment_1940_desc:0 "Mosquito MK IV"
+ POL_twin_cas_equipment_1944:0 "P-38 Lightining"
+ POL_twin_cas_equipment_1944_short:0 "P-38 Lightining"
+ POL_twin_cas_equipment_1944_desc:0 "P-38 Lightining"
+
+ POL_nav_bomber_equipment_1936:0 "LWS-5"
+ POL_nav_bomber_equipment_1936_short:0 "LWS-5"
+ POL_nav_bomber_equipment_1936_desc:0 "LWS-5"
+ POL_nav_bomber_equipment_1940:0 "PBY Catalina"
+ POL_nav_bomber_equipment_1940_short:0 "PBY Catalina"
+ POL_nav_bomber_equipment_1940_desc:0 "PBY Catalina"
+ POL_nav_bomber_equipment_1944:0 "Spearfish"
+ POL_nav_bomber_equipment_1944_short:0 "Spearfish"
+ POL_nav_bomber_equipment_1944_desc:0 "Spearfish"
+
+ POL_lt_bomber_equipment_1936:0 "LWS-4"
+ POL_lt_bomber_equipment_1936_short:0 "LWS-4"
+ POL_lt_bomber_equipment_1936_desc:0 "LWS-4"
+ POL_lt_bomber_equipment_1940:0 "LWS-6"
+ POL_lt_bomber_equipment_1940_short:0 "LWS-6"
+ POL_lt_bomber_equipment_1940_desc:0 "LWS-6"
+ POL_lt_bomber_equipment_1944:0 "LWS-8"
+ POL_lt_bomber_equipment_1944_short:0 "LWS-8"
+ POL_lt_bomber_equipment_1944_desc:0 "LWS-8"
+
+
+ POL_tac_bomber_equipment_1933:0 "Fokker F.VIIB/3M"
+ POL_tac_bomber_equipment_1933_short:0 "Fokker F.VIIB/3M"
+ POL_tac_bomber_equipment_1933_desc:0 "Fokker F.VIIB/3M"
+ POL_tac_bomber_equipment_1936:0 "PZL.37A"
+ POL_tac_bomber_equipment_1936_short:0 "PZL.37A"
+ POL_tac_bomber_equipment_1936_desc:0 "PZL.37A"
+ POL_tac_bomber_equipment_1940:0 "PZL.37B"
+ POL_tac_bomber_equipment_1940_short:0 "PZL.37B"
+ POL_tac_bomber_equipment_1940_desc:0 "PZL.37B"
+ POL_tac_bomber_equipment_1944:0 "PZL.49"
+ POL_tac_bomber_equipment_1944_short:0 "PZL.49"
+ POL_tac_bomber_equipment_1944_desc:0 "PZL.49"
+
+ POL_strat_bomber_equipment_1940:0 "Wellington MK II"
+ POL_strat_bomber_equipment_1940_short:0 "Wellington MK II"
+ POL_strat_bomber_equipment_1940_desc:0 "Wellington MK II"
+ POL_strat_bomber_equipment_1944:0 "Lancaster"
+ POL_strat_bomber_equipment_1944_short:0 "Lancaster"
+ POL_strat_bomber_equipment_1944_desc:0 "Lancaster"
+
+ POL_transport_plane_equipment_1:0 "Fokker F.VIIB/3M"
+ POL_transport_plane_equipment_1_short:0 "Fokker F.VIIB/3M"
+ POL_transport_plane_equipment_1_desc:0 "Fokker F.VIIB/3M"
+
+ POL_jet_fighter_equipment_1946:0 "TS-11 Iskra"
+ POL_jet_fighter_equipment_1946_short:0 "TS-11 Iskra"
+ POL_jet_fighter_equipment_1946_desc:0 "TS-11 Iskra"
  ##EOF##

@@ -29,7 +29,8 @@ INDUSTRIAL_ORG_DETAIL_WINDOW_DELETE_QUEUE_DESCRIPTION: "§HDelete Saved Queue§!
 INDUSTRIAL_ORG_DETAIL_WINDOW_DELETE_SPECIFIC_QUEUE_DESCRIPTION: "§HDelete Saved Queue§!\n§RClick to delete the saved trait queue permanently§!."
 INDUSTRIAL_ORG_DETAIL_WINDOW_IMPORT_FROM_OTHER_MIO_TOOLTIP: "Import valid traits from trait queue for another Military Industrial Organization: $ORG|Y$."
 INDUSTRIAL_ORG_DETAIL_WINDOW_OPEN_QUEUE_BUTTON_WITH_ITEMS: "$INDUSTRIAL_ORG_DETAIL_WINDOW_OPEN_QUEUE_BUTTON$ ($NUMBER_ITEMS$)"
-INDUSTRIAL_ORG_QUEUE_WINDOW_INSTRUCTION: "When this Organization has trait points, the first available trait in this queue will be completed.\n§GShift + Click§! on a trait to §Yadd it to this queue§!.\n§GDrag & Drop§! to §Ychange the queue order§!."
+INDUSTRIAL_ORG_QUEUE_WINDOW_DESCRIPTION: "When this Organization has trait points, the first available trait in this queue will be completed."
+INDUSTRIAL_ORG_QUEUE_WINDOW_INSTRUCTION: "§GClick§! on a trait to §Yadd it to this queue§!, §GRight-Click§! to §Yremove it§!\n§GDrag & Drop§! to §Ychange the queue order§!."
 INDUSTRIAL_ORG_QUEUE_WINDOW_ITEM: "§GCompleted§!"
 IINDUSTRIAL_ORG_QUEUE_WINDOW_ITEM_DRAGDROP: "§GDrag & Drop§! to change order in queue"
 INDUSTRIAL_ORG_QUEUE_WINDOW_REMOVE_TOOLTIP: "Remove from Queue"
@@ -52,6 +53,7 @@ INDUSTRIAL_ORG_LIST_WINDOW_ASSIGN_TO_PROD_LINE_TOOLTIP: "§GClick§! to §Yassig
 INDUSTRIAL_ORG_LIST_WINDOW_ASSIGN_TO_SHIP_REFIT_TOOLTIP: "§GClick§! to §Yassign§! to ship refit."
 INDUSTRIAL_ORG_LIST_WINDOW_ASSIGN_TO_VARIANT_TOOLTIP: "§GClick§! to §Yassign§! to this equipment variant."
 INDUSTRIAL_ORG_LIST_WINDOW_ASSIGN_TO_RESEARCH_TOOLTIP: "§GClick§! to §Yassign§! to this technology."
+INDUSTRIAL_ORG_LIST_WINDOW_RIGHT_CLICK_ASSIGN_TO_RESEARCH_TOOLTIP: "§GRight-Click§! to §Yassign§! to this technology without using §YResearch Bonus§! ($TIME_TEXT$)"
 INDUSTRIAL_ORG_LIST_WINDOW_UNASSIGN_DESIGN_TEAM_TOOLTIP: "§GClick§! to §Runassign§! from this design."
 INDUSTRIAL_ORG_LIST_WINDOW_UNASSIGN_MANUFACTURER_TOOLTIP: "§GClick§! to §Runassign§! from this production line."
 
@@ -147,9 +149,11 @@ INDUSTRIAL_ORG_EMPTY_RESEARCH: "Research without a §HMilitary Industrial Organi
 INDUSTRIAL_ORG_EMPTY_GENERIC: "Do not use a §HMilitary Industrial Organization§!"
 
 INDUSTRIAL_ORG_RESEARCH_TOOLTIP: "§GClick§! to research"
-INDUSTRIAL_ORG_RESEARCH_TOOLTIP_MIO: "§GClick§! to research\n§GShift + Click§! to research without a Military Industrial Organization"
-INDUSTRIAL_ORG_RESEARCH_TOOLTIP_MIO_ALREADY_ASSIGNED: "§GClick§! to research\n§GShift + Click§! to research with $ORG|H$"
-INDUSTRIAL_ORG_DELAYED_TOOLTIP_PRODUCE: "§GClick§! to start producing\n§GShift + Click§! to produce without a Military Industrial Organization"
+INDUSTRIAL_ORG_RIGHT_CLICK_RESEARCH_TOOLTIP: "§GRight-Click§! to research without using §YResearch Bonus§! ($TIME_TEXT$)"
+INDUSTRIAL_ORG_RESEARCH_TOOLTIP_MIO: "§GClick§! to research\n§GShift+Click§! to research without a Military Industrial Organization"
+INDUSTRIAL_ORG_RIGHT_CLICK_RESEARCH_TOOLTIP_MIO: "§GShift+Right-Click§! to research without a Military Industrial Organization and without using §YResearch Bonus§! ($TIME_TEXT$)"
+INDUSTRIAL_ORG_RESEARCH_TOOLTIP_MIO_ALREADY_ASSIGNED: "§GClick§! to research\n§GShift+Click§! to research with $ORG|H$"
+INDUSTRIAL_ORG_DELAYED_TOOLTIP_PRODUCE: "§GClick§! to start producing\n§GShift+Click§! to produce without a Military Industrial Organization"
 
 INDUSTRIAL_ORG_PP_GENERATION_COST: "$ORGANIZATION_NAME$: $VALUE|2+=$"
 
@@ -167,8 +171,9 @@ INDUSTRIAL_ORG_UNLOCK_TRAIT_POPUP_UPGRADE_VARIANTS_TOOLTIP_DELAYED: "Equipment t
 INDUSTRIAL_ORG_UNLOCK_TRAIT_POPUP_NOT_VALID_ANYMORE_TOOLTIP: "§RUnlocking this Trait is not valid anymore§!"
 
 INDUSTRIAL_ORG_TRAIT_TOOLTIP_UNLOCK_: "§GClick§! to §Ycomplete trait§!"
-INDUSTRIAL_ORG_TRAIT_TOOLTIP_ADD_TO_QUEUE_UNLOCK: "§GShift + Click§! to §Yadd trait to completion queue§!"
-INDUSTRIAL_ORG_TRAIT_TOOLTIP_REMOVE_FROM_QUEUE_UNLOCK: "§GShift + Click§! to §Yremove trait from completion queue§!"
+INDUSTRIAL_ORG_TRAIT_TOOLTIP_ADD_TO_QUEUE_UNLOCK: "§GClick§! to §Yadd trait to completion queue§!"
+INDUSTRIAL_ORG_TRAIT_TOOLTIP_SHIFT_CLICK_ADD_TO_QUEUE_UNLOCK: "§GShift+Click§! to §Yadd trait to completion queue§!"
+INDUSTRIAL_ORG_TRAIT_TOOLTIP_REMOVE_FROM_QUEUE_UNLOCK: "§GRight-Click§! to §Yremove trait from completion queue§!"
 INDUSTRIAL_ORG_TRAIT_TOOLTIP_NOT_ENOUGH_FUNDS: "§RTraits can only be completed by gaining funds from assigning to Research or Production lines.§!"
 INDUSTRIAL_ORG_TRAIT_TOOLTIP_ORGANIZATION_AVAILABLE: "§GThe Military Industrial Organization is available§!"
 INDUSTRIAL_ORG_TRAIT_TOOLTIP_ORGANIZATION_NOT_AVAILABLE: "§RThe Military Industrial Organization is not available§!"
@@ -552,7 +557,7 @@ JAP_yokosuka_organization: "$yokosuka$"
 JAP_kawasaki_organization: "$kawasakiair$"
 JAP_sasebo_naval_arsenal_organization: "$sasebo_naval_arsenal$"
 JAP_nagoya_arsenal_organization: "Nagoya Arsenal"
- 
+
 JAP_tokyo_arsenal_organization: "$tokyo_arsenal$"
 JAP_osaka_army_arsenal_artillery_organization: "$osaka_army_arsenal$"
 JAP_nissan_organization: "$nissan$"
@@ -563,7 +568,7 @@ JAP_kawanishi_aircraft_company_organization: "Kawanishi Aircraft Company"
 JAP_kawasaki_dockyards_organization: "Kawasaki Dockyards"
 JAP_kawasaki_dockyards_org_name: "Carrier-Focused Raiding Fleet"
 JAP_mitsubishi_kobe_shipyard_organization: "Mitsubishi Kobe Shipyard"
- 
+
 ### TRAITS ###
 
  JAP_mio_trait_rapid_counterflooding_system: "Rapid Counterflooding System"
@@ -602,7 +607,7 @@ JAP_mitsubishi_kobe_shipyard_organization: "Mitsubishi Kobe Shipyard"
  JAP_mio_trait_special_government_contracts_nissan_trait: "$JAP_mio_trait_special_government_contracts_mitsubishi_trait$"
 
  JAP_mio_trait_special_government_contracts_nakajima_trait: "$JAP_mio_trait_special_government_contracts_mitsubishi_trait$"
-
+ JAP_mio_trait_extra_strength_duralumin: "Extra Strength Duralumin"
 
 ### INITIAL TRAITS ###
 JAP_hitachi_organization_initial: "Mobile Fire Support"
@@ -864,7 +869,7 @@ GER_mio_trait_aerodynamic_research_insitute_taken_flag: "$generic_has_already_co
 ###################
 
 #### ORGANIZATIONS ####
-ITA_fiat_organization: "Ansaldo"
+ITA_fiat_organization: "FIAT Ansaldo"
 ITA_crda_organization: "$crda$"
 ITA_cantiere_oto_organization: "$ITA_cantiere_oto$"
 ITA_navalmeccanica_organization: "$ITA_navalmeccanica$"
@@ -883,6 +888,7 @@ ITA_lancia_organization: "$lancia$"
 ITA_breda_organization: "$breda$"
 ITA_brescia_arsenal_organization: "$ITA_brescia_arsenal$"
 ITA_officine_meccaniche_organization: "$ITA_officine_meccaniche$"
+ITA_ansaldo_shipyards_organization: "Ansaldo Shipyards"
 
 ### TRAITS ###
 ITA_fiat_initial: "Italian Arsenal"
@@ -1286,7 +1292,7 @@ has_invited_mio_tt: "§Y[ROOT.owner.GetNameWithFlag]§! has invited §Y[ROOT.Get
 POL_pzl_organization: "Państwowe Zakłady Lotnicze"
 POL_pws_organization: "Podlaska Wytwórnia Samolotów"
 POL_pzinz_organization: "Państwowe Zakłady Inżynierii"
-POL_fb_organization: "Fabryka Broni "Łucznik" – Radom"
+POL_fb_organization: "Fabryka Broni \"Łucznik\" – Radom"
 POL_lrl_organization: "Lilpop, Rau i Loewenstein"
 POL_stocznia_gdynia_organization: "Stocznia Gdynia"
 POL_smpa_organization: "SMPA"

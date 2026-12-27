@@ -36,17 +36,22 @@
  FOCUS_FILTER_TUR_TRADITIONALISM:0 "Traditionalism"
  FOCUS_FILTER_TRACTORS:0 "Tractors"
  FOCUS_FILTER_ANGER: "Allied Anger"
- 
+ FOCUS_FILTER_COMPLETED_BY_EVENT: "Completed Through Events"
+ FOCUS_FILTER_HISTORICAL: "Historical"
+ FOCUS_FILTER_BALANCE_OF_POWER: "Balance of Power"
+ FOCUS_FILTER_SWI_MILITARY_READINESS: "Military Readiness"
+ FOCUS_FILTER_INTERNATIONAL_TRADE: "International Trade"
+ FOCUS_FILTER_ESPIONAGE: "Espionage"
+
 
 
  FOCUS_OWNED_NEEDED:0 "Acquiring an §Yowned§! state will prioritize it over §Y[This.GetName]§!"
  FOCUS_HOME_AREA_NEEDED:0 "Acquiring a §Yhome area§! state will prioritize it over §Y[This.GetName]§!"
- 
+
  FOCUS_DOCKYARD_COASTAL_NEEDED:0 "Acquiring a §Ycoastal§! state will have this focus add §Y[?add] $dockyard$§!"
- FOCUS_ARMS_FACTORY_STATE_NEEDED:0 "Acquiring a §Ystate§! to have this focus add §Y[?add] $arms_factory$§!"
+ FOCUS_ARMS_FACTORY_STATE_NEEDED:0 "Acquiring a §Ystate§! will have this focus add §Y[?add] $arms_factory$§!"
  FOCUS_INDUSTRIAL_COMPLEX_STATE_NEEDED:0 "Acquiring a §Ystate§! will have this focus add §Y[?add] $industrial_complex$§!"
  FOCUS_INFRASTRUCTURE_STATE_NEEDED:0 "Acquiring a §Ystate§! will have this focus add §Y[?add] $infrastructure$§!"
- 
+
  FOCUS_BUILDING_STATE_NEEDED:0 "Acquiring a §Ystate§! will have this focus add §Y[?add] [?building.GetTokenLocalizedKey]§!"
  FOCUS_BUILDING_COASTAL_NEEDED:0 "Acquiring a §Ycoastal§! state will have this focus add §Y[?add] [?building.GetTokenLocalizedKey]§!"
- 

@@ -70,7 +70,7 @@
  AIRWING_MISSION_SET_REINF_LIMIT_RCLICK:0 "§GRight-click to set the limit to the current number of airplanes§!"
  AIRWING_MISSION_CANCEL_MISSIONS_IN_REGION:0 "Cancel missions in this region."
  AIRWING_MISSION_CLICK_TO: "§GClick§! to change to $NEXT|H$"
- AIRWING_MISSION_RIGHT_CLICK_TO: "§GRight click§! to change to $PREVIOUS|H$" 
+ AIRWING_MISSION_RIGHT_CLICK_TO: "§GRight click§! to change to $PREVIOUS|H$"
  AIRWING_MISSION_DAY_SINGLE: "§Hday§!"
  AIRWING_MISSION_NIGHT_SINGLE: "§Hnight§!"
  AIRWING_MISSION_DAY_NIGHT_SINGLE: "§Hday§! and §Hnight§!"
@@ -395,6 +395,8 @@
  AIR_VIEW_AIR_SPEED_LOWER:0 "Our average §HSpeed§! is §Rlower§! than theirs"
  AIR_VIEW_AIR_SPEED_EQUAL:0 "Our average §HSpeed§! is the §Hsame§! as theirs"
  AIR_VIEW_FILTER_CLICK:0 "§GClick§! to toggle view of this mission.\n§GShift+click§! to only view this."
+ AIR_VIEW_FILTER_VIEW_ALL: "§GCtrl+Click§! to view all missions"
+ AIR_VIEW_FILTER_VIEW_NONE: "§GCtrl+Click§! to view no missions"
  AIR_VIEW_DETECTION:0 "$VAL|%0$"
  SELECT_BOMBING_PRIORITIES:0 "§HSelect strategic air priorities§!"
  AIR_VIEW_DETECTION_HEADER_OUR:0 "§HOur Air Detection§!"
@@ -461,4 +463,3 @@
  OPEN_DESIGNER_VIEW_NOT_FOREIGN:0 "§GClick§! to open this variant in the equipment designer. Foreign variants cannot be edited."
  HOLD_ROCKET_WINGS: "§TStop launching in region.§!"
  START_SAM_WINGS: "§TStart launching in region.§!"
- 

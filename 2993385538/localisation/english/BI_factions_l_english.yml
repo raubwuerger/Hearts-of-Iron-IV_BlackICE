@@ -4,14 +4,14 @@
  FOCUS_FILTER_NAVY_FACTION_GOAL_FILTER: "Naval Dominance"
  FOCUS_FILTER_AIR_FACTION_GOAL_FILTER: "Air Dominance"
  FOCUS_FILTER_CP_FACTION_GOAL_FILTER: "Strategic Goals"
- 
+
  COLLECTION_COUNTRIES_AMERICAS: "Countries in North & South America"
  COLLECTION_COUNTRIES_AMERICAS_DEMOCRACY: "American Countries that are Democratic or have at least §G75%§! support for combined democratic parties"
  COLLECTION_LON_LOVES_OR_FACTION_MEMBERS: "League of Nations Members that are in our Faction or have an opinion of 50 or higher"
  COLLECTION_FACTION_NUCLEAR_FACILITY: "At least §Y1§! Faction Member controls a §Y$nuclear_facility$§!"
- 
+
  guarantee_cost_reduction_25: "Guarantee Cost Reduction 30%"
- 
+
  strengthen_china_goal_name: "Strengthen China"
  strengthen_china_goal_desc: "The Republic of China has proven a valuable ally and testing ground for new weapons, our position on the global stage will improve as China prospers"
  china_ww1s: "China has at least 30 §H$ww1_doctrine$§! (§g[?CHI.modifier@ww1_doctrine_level]§!)"
@@ -45,7 +45,7 @@
  air_support_goal_name: "Expand CAS Squadrons"
  air_support_goal_desc: "With control of the skies we can move to control the battlefield through extensive air support."
  strat_bombers_goal_name: "Strategic Bombing Campaign"
- 
+
  faction_food_goal: "at least [?food_required|Y0] £resources_strip|10 in §Y[Root.GetFactionName]§!"
  faction_bauxite_goal: "at least [?bauxite_required|Y0] £resources_strip|7 in §Y[Root.GetFactionName]§!"
  faction_iron_goal: "at least [?iron_required|Y0] £resources_strip|9 in §Y[Root.GetFactionName]§!"
@@ -60,21 +60,21 @@
  faction_goal_capital_trigger_temp: "Produced more than $RIGHT|Y0$ Capital Ships in §Y[Root.GetFactionName]§!"
  faction_goal_carrier_trigger: "Produced more than $RIGHT|Y0$ Carriers in §Y[Root.GetFactionName]§! (Currently: $LEFT|0$)"
  faction_goal_carrier_trigger_temp: "Produced more than $RIGHT|Y0$ Carriers in §Y[Root.GetFactionName]§!"
- 
+
  faction_goal_fighter_trigger: "Produced more than $RIGHT|Y0$ Fighter Aircraft in §Y[Root.GetFactionName]§! (Currently: $LEFT|0$)"
  faction_goal_fighter_trigger_temp: "Produced more than $RIGHT|Y0$ Fighter Aircraft in §Y[Root.GetFactionName]§!"
  faction_goal_cas_trigger: "Produced more than $RIGHT|Y0$ CAS Aircraft in §Y[Root.GetFactionName]§! (Currently: $LEFT|0$)"
  faction_goal_cas_trigger_temp: "Produced more than $RIGHT|Y0$ CAS Aircraft in §Y[Root.GetFactionName]§!"
  faction_goal_strat_trigger: "Produced more than $RIGHT|Y0$ Strategic Bombers in §Y[Root.GetFactionName]§! (Currently: $LEFT|0$)"
  faction_goal_strat_trigger_temp: "Produced more than $RIGHT|Y0$ Strategic Bombers in §Y[Root.GetFactionName]§!"
- 
+
  faction_goal_cic_trigger: "Gained at least $RIGHT|Y0$ Civilian Factories in §Y[Root.GetFactionName]§! (Currently: $LEFT|0$)"
  faction_goal_cic_trigger_temp: "Gained at least $RIGHT|Y0$ Civilian Factories in §Y[Root.GetFactionName]§!"
  faction_goal_air_assembly_trigger: "Gained at least $RIGHT|Y0$ Air Assembly Plants in §Y[Root.GetFactionName]§! (Currently: $LEFT|0$)"
  faction_goal_air_assembly_trigger_temp: "Gained at least $RIGHT|Y0$ Air Assembly Plants in §Y[Root.GetFactionName]§!"
  faction_goal_mic_trigger: "Gained at least $RIGHT|Y0$ Military Factories in §Y[Root.GetFactionName]§! (Currently: $LEFT|0$)"
  faction_goal_mic_trigger_temp: "Gained at least $RIGHT|Y0$ Military Factories in §Y[Root.GetFactionName]§!"
- 
+
  AT_LEAST_1_CAPITAL: "§YEvery Faction Member§! with at least §Y1 Capital Ship§!"
  AT_LEAST_1_CARRIER: "§YEvery Faction Member§! with at least §Y1 Carrier§!"
  AT_LEAST_250_FACTORIES: "§YEvery Faction Member§! that controls at least §Y250 Factories§!:"
@@ -107,10 +107,6 @@
  the_allies_goal_name: "Hold Ground"
  the_allies_desc: "We must defend the world from unprovoked aggression"
  COLLECTION_FACTION_OWNED_STATES: "Faction Owned States"
- COLLECTION_FACTION_MEMBERS: "Faction Members"
  COLLECTION_FACTION_OWNED_CONTROLLED_STATES: "Faction Owned & Controlled States"
  ADD_1_MIC_IN_CAPITAL: "Add §Y1 Military Factory§! in the Capital"
  SCIENTIST_ADD_XP: "Add [?xp_gain|Y0] Experience to all active Scientists"
- 
- 
- 

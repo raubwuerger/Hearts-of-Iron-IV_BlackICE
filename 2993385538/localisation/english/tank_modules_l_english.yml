@@ -25,7 +25,7 @@
  EQ_MOD_CAT_tank_radio_module_TITLE:0 "Radio"
  EQ_MOD_CAT_tank_secondary_turret_TITLE:0 "Secondary Turret"
  EQ_MOD_CAT_tank_non_tracked_suspension_type_TITLE:0 "Non-tracked Suspension"
- 
+
  ### EQUIPMENT MODULE SLOTS ###
  EQ_MOD_SLOT_main_armament_slot_TITLE:0 "Main Armament"
  EQ_MOD_SLOT_turret_type_slot_TITLE:0 "Turret"
@@ -38,7 +38,7 @@
  EQ_MOD_SLOT_special_type_slot_4_TITLE:0 "Special Features"
 
  ### EQUIPMENT MODULES ###
- 
+
  tank_gasoline_engine:0 "Gasoline Engine"
  tank_gasoline_engine_desc:0 "An Engine running on gasoline will be faster for a given Engine Size, but the fuel will be much more prone to catching fire."
  tank_diesel_engine:0 "Diesel Engine"
@@ -422,7 +422,7 @@
  heavy_flame_tank:0 "Heavy Flame Tank Company"
  heavy_flame_tank_desc:0 "A company of heavy, flamethrower-equipped vehicles to provide support in assaulting cities and fortifications."
 
- 
+
  light_tank_amphibious_chassis_desc:0 "A light tank equipped with floatation devices and a propeller."
  medium_tank_amphibious_chassis_desc:0 "A medium tank equipped with floatation devices and a propeller."
  heavy_tank_amphibious_chassis_desc:0 "A heavy tank equipped with floatation devices and a propeller."

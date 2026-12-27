@@ -76,7 +76,7 @@ JAP_public_awareness_of_war_ns: "Public Awareness of the War in China"
  AUS_unfriendly_neighbor: "Unfriendly Neighbor"
  AUS_nuclear_effort: "Nuclear Efforts"
  AUS_avionics_effort: "Avionics Efforts"
- 
+
 
  ###### AUSTRIAN DESIGNERS (IDEAS) #########
 
@@ -326,11 +326,11 @@ JAP_public_awareness_of_war_ns: "Public Awareness of the War in China"
  GER_wirtschaftswunder_modifier: "Wirtschaftswunder"
  GER_wirtschaftswunder_modifier_desc: "We have managed to turn an economy in shambles into one of the world’s leading industrial powers. This remarkable revival can only be described as a Wirtschaftswunder, an economic miracle."
  GER_kriegsproduktion_modifier: "Kriegsproduktion"
- GER_kriegsproduktion_modifier_desc: "We must mobilize our highly skilled workforce and put them on armament production in order to secure [GER.GetAdjective] independence and build up the necessary military stockpiles." 
+ GER_kriegsproduktion_modifier_desc: "We must mobilize our highly skilled workforce and put them on armament production in order to secure [GER.GetAdjective] independence and build up the necessary military stockpiles."
  GER_wunderwaffen_modifier: "Wonder Weapons"
  GER_wunderwaffen_modifier_desc: "The Wunderwaffe programs are a bold initiative aimed at forging the future of warfare through radical technological breakthroughs. Our scientists and engineers are pushing the boundaries of what is possible, developing revolutionary weapons that will secure Germany's dominance in the skies, over the seas, and on land. These innovations hold the potential to change the course of the world and deliver a decisive blow to any adversary who dares oppose us!"
  GER_wehrwirtschaft_modifier: "Wehrwirtschaft"
- GER_wehrwirtschaft_modifier_desc: "We cannot let foreign powers dictate our prosperity or future. Achieving autarky will secure [ROOT.GetNameDef]’s economic independence, reducing reliance on foreign resources and ensuring self-sufficiency for our people." 
+ GER_wehrwirtschaft_modifier_desc: "We cannot let foreign powers dictate our prosperity or future. Achieving autarky will secure [ROOT.GetNameDef]’s economic independence, reducing reliance on foreign resources and ensuring self-sufficiency for our people."
  GER_army_modifier: "Deutsches Heer"
  GER_army_modifier_desc: "[GER.GetNameDefCap] has a long and proud military history with a tradition of innovative thinking. The General Staff has sought to improve our armed forces even further since the humiliating defeat in the Great War. Armed with this expertise, our army is poised to strike against any foe who wishes to subjugate our proud people."
  GER_army_communist_modifier: "Volksarmee"
@@ -749,11 +749,11 @@ BEL_academies_of_belgium_dynamic_modifier_desc: "The Academies of Belgium are a 
 
   ###### BELGIAN HIDDEN IDEAS #########
 
-  BEL_international_stipend_ns: "International Stipend"
+ BEL_international_stipend_ns: "International Stipend"
 
 
   ###### TOOLTIPS ##########################
- 
+
  #Dynamic Modifiers
  BEL_modify_social_partners_dynamic_modifier_tt: "Modify §Y$BEL_social_partners_dynamic_modifier$§! by:"
  BEL_remove_social_partners_dynamic_modifier_tt: "Replace §Y$BEL_social_partners_dynamic_modifier$§! with §Y$BEL_engine_of_the_economy_dynamic_modifier$§!, effective change:"
@@ -762,7 +762,7 @@ BEL_academies_of_belgium_dynamic_modifier_desc: "The Academies of Belgium are a 
  BEL_modify_belgian_miracle_dynamic_modifier_tt: "Effective change §Y$BEL_belgian_miracle_dynamic_modifier$§!:"
  BEL_modify_neutrality_dynamic_modifier_tt: "Modify §Y$BEL_neutrality_dynamic_modifier$§! by:"
  BEL_modify_defensive_neutrality_dynamic_modifier_tt: "Modify §Y$BEL_defensive_neutrality_dynamic_modifier$§! by:"
- BEL_remove_defensive_neutrality_dynamic_modifier_tt: "Replace §Y$BEL_defensive_neutrality_dynamic_modifier$§! with §Y$BEL_defensive_reorganization_dynamic_modifier$§!, effective change:" 
+ BEL_remove_defensive_neutrality_dynamic_modifier_tt: "Replace §Y$BEL_defensive_neutrality_dynamic_modifier$§! with §Y$BEL_defensive_reorganization_dynamic_modifier$§!, effective change:"
  BEL_modify_defensive_reorganization_dynamic_modifier_tt: "Modify §Y$BEL_defensive_reorganization_dynamic_modifier$§! by:"
  BEL_modify_scars_of_ww1_dynamic_modifier_tt: "Reduce §Y$BEL_scars_of_ww1_dynamic_modifier$§! by:"
  BEL_modify_mobilize_the_nation_dynamic_modifier_tt: "Modify §Y$BEL_mobilize_the_nation_dynamic_modifier$§! by:"
@@ -970,10 +970,3 @@ BEL_academies_of_belgium_dynamic_modifier_desc: "The Academies of Belgium are a 
  fallout_thermonuclear: "Intense Nuclear Fallout"
  sp_land_stronghold_network_collapse_workers_drafted: "Emergency Labor Draft"
  sp_land_stronghold_network_collapse_workers_drafted_desc: "A large number of workers have been redirected to rescue operations and immediate reconstruction efforts, significantly slowing down regular construction, repair activities, and resource extraction in the area."
-
-
-
-
-
-
- 
